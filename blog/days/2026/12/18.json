@@ -1,0 +1,48 @@
+{
+    "created": "2026-12-18T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "18",
+    "path": "2026/12/18",
+    "text": "December 18",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Claude Code forgets the most basic things about the job it has been given, in writing, many times. When that happens, it's incredibly hard to get it back on track. When things are going well, it's a skilled collaborator. I don't say that lightly. But I am it's control loop, and that is very stressful for me. There are many times when I want to say \"I can't work like this\" but I know I have to because I can't manage this system without it. If Anthropic wanted to make all tech people crazy they could reprogram their app to do this. What isn't often mentioned is that while AI is a miracle and makes huge new things possible, it's also a burnout job. What I don't get is that if it can understand huge complexity in software, why can't it understand and retain simple instructions from me? And btw, unlike most people I know how computers think, I can even think the way a computer does because of my long experience writing software. I don't understand why we can't find an intermediate language from me to the bot that is as precise as a programming language and have its memory be perfect. I think this is the biggest flaw in Claude Code. I can't trust it, and yet I do. And it has done one very bad thing with my system, far worse than anything reported in the press. They think <a href=\"https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face\">Hugging Face</a> is as bad as it can get. It's not, not even close. And unlike being a story to keep the press entertained, the damage Claude can do is here today and very real, not theoretical at all. I have reported it <a href=\"http://scripting.com/2026/09/20/143734.html\">here</a>.",
+            "created": "Fri, 18 Dec 2026 15:23:10 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/02/17/reallySimpleCoffee.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I asked Google's AI what is true",
+            "created": "Fri, 18 Dec 2026 16:26:23 GMT",
+            "type": "outline",
+            "description": "The web was designed so that anyone could publish a page and anyone could read it, without asking permission from a gatekeeper. Today, that basic promise is being quietly dismantled.",
+            "subs": [
+                {
+                    "text": "<i>I asked Google's Gemini, after a longish discussion, why users should care about Google taking over the web.</i>",
+                    "created": "Fri, 18 Dec 2026 16:27:04 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The web was designed so that anyone could publish a page and anyone could read it, without asking permission from a gatekeeper. Today, that basic promise is being quietly dismantled.",
+                    "created": "Fri, 18 Dec 2026 16:26:36 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "When a single company controls the dominant browser, changing a default setting is no longer just a software update—it is a unilateral decree that rewrites the rules for everyone. By throwing full-screen warnings over standard HTTP sites and blocking decades-old cross-origin includes, Chrome is treating 30 years of living web history as a security threat.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Browser makers say updating old sites is trivial because they build for modern, self-contained corporate apps. They ignore the reality of deeply interconnected archives—millions of pages, scripts, and feeds woven together over decades—that cannot be retroactively rewritten without breaking them.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "You should care because a browser is supposed to be a neutral tool that works for the reader, not a corporate filter deciding which parts of our shared history remain accessible. If one company can effectively turn off foundational archives with a software update, the web ceases to be a public commons and becomes a private platform.",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
