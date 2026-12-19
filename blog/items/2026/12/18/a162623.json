@@ -1,0 +1,31 @@
+{
+    "text": "I asked Google's AI what is true",
+    "created": "Fri, 18 Dec 2026 16:26:23 GMT",
+    "type": "outline",
+    "description": "The web was designed so that anyone could publish a page and anyone could read it, without asking permission from a gatekeeper. Today, that basic promise is being quietly dismantled.",
+    "subs": [
+        {
+            "text": "<i>I asked Google's Gemini, after a longish discussion, why users should care about Google taking over the web.</i>",
+            "created": "Fri, 18 Dec 2026 16:27:04 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "The web was designed so that anyone could publish a page and anyone could read it, without asking permission from a gatekeeper. Today, that basic promise is being quietly dismantled.",
+            "created": "Fri, 18 Dec 2026 16:26:36 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "When a single company controls the dominant browser, changing a default setting is no longer just a software update—it is a unilateral decree that rewrites the rules for everyone. By throwing full-screen warnings over standard HTTP sites and blocking decades-old cross-origin includes, Chrome is treating 30 years of living web history as a security threat.",
+            "flInCalendar": true
+        },
+        {
+            "text": "Browser makers say updating old sites is trivial because they build for modern, self-contained corporate apps. They ignore the reality of deeply interconnected archives—millions of pages, scripts, and feeds woven together over decades—that cannot be retroactively rewritten without breaking them.",
+            "flInCalendar": true
+        },
+        {
+            "text": "You should care because a browser is supposed to be a neutral tool that works for the reader, not a corporate filter deciding which parts of our shared history remain accessible. If one company can effectively turn off foundational archives with a software update, the web ceases to be a public commons and becomes a private platform.",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
