@@ -1,0 +1,35 @@
+{
+    "created": "2025-11-13T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "13",
+    "path": "2025/11/13",
+    "text": "November 13",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Good morning. I like how things are going in FeedLand and WordLand today. The dots are starting to connect.",
+            "created": "Thu, 13 Nov 2025 14:17:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "You will probably see a series of test posts here, as the day goes on.         ",
+            "created": "Thu, 13 Nov 2025 14:54:42 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's what I'm doing. I want to get all my blog posts together in one place. I still want to use <a href=\"https://docserver.scripting.com/drummer/electricDrummer.opml\">Electric Drummer</a> to write stuff for scripting.com, there's a whole system built around it being where it is. But, I want all the posts on <a href=\"http://scripting.com/\">scripting</a> to also appear on the <a href=\"https://daveverse.org/\">daveverse</a> site, so that the first version of my discourse module can be simple to create, debug and use. So I've got the first half working, I've got a script that hooks in via <a href=\"https://github.com/scripting/feedlandSocket\">WebSockets to FeedLand</a> and is notified every time Scripting News updates. It mirrors the updates to a site on WordPress (for testing) and once it works, I'll have it send the stuff to daveverse. That part remains to be done. Not sure if it'll be a desktop app or a server-based app. But now I need a break. ;-)  ",
+            "created": "Thu, 13 Nov 2025 16:56:41 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2020/09/25/sorry.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Some pre-dinner testing. This was correctly recognized as a new item. And I've made another change, this should be picked up as well. ",
+            "created": "Thu, 13 Nov 2025 21:43:57 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
