@@ -1,0 +1,7 @@
+{
+    "text": "I'm looking into the problems in feedlanddatabase I <a href=\"http://scripting.com/2025/11/17.html#a174327\">mentioned</a> yesterday. I bet it'll turn out there are a bunch of issues that have been there for a long time, but don't show up in the user interface of the product. I'm still developing good techniques for debugging Node.js server apps. Recently, I've developed new tools that make these bugs show themselves, like <a href=\"https://socketdemo.feedland.com/\">socketdemo</a>. I added some new capabilities to it in the JavaScript console that make the updates visible. If you open the console in the debugger while it's running you'll see what I'm talking about, <a href=\"http://scripting.com/images/2025/11/18/console.png\">screen shot</a>. Sometimes to debug a problem that doesn't have a UI you have to give it a UI. ",
+    "created": "Tue, 18 Nov 2025 16:32:06 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2023/05/17/theBrain.png",
+    "flInCalendar": true
+}
