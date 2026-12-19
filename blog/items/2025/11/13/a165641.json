@@ -1,0 +1,7 @@
+{
+    "text": "Here's what I'm doing. I want to get all my blog posts together in one place. I still want to use <a href=\"https://docserver.scripting.com/drummer/electricDrummer.opml\">Electric Drummer</a> to write stuff for scripting.com, there's a whole system built around it being where it is. But, I want all the posts on <a href=\"http://scripting.com/\">scripting</a> to also appear on the <a href=\"https://daveverse.org/\">daveverse</a> site, so that the first version of my discourse module can be simple to create, debug and use. So I've got the first half working, I've got a script that hooks in via <a href=\"https://github.com/scripting/feedlandSocket\">WebSockets to FeedLand</a> and is notified every time Scripting News updates. It mirrors the updates to a site on WordPress (for testing) and once it works, I'll have it send the stuff to daveverse. That part remains to be done. Not sure if it'll be a desktop app or a server-based app. But now I need a break. ;-)  ",
+    "created": "Thu, 13 Nov 2025 16:56:41 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2020/09/25/sorry.png",
+    "flInCalendar": true
+}
