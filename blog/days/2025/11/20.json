@@ -1,0 +1,23 @@
+{
+    "created": "2025-11-20T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "20",
+    "path": "2025/11/20",
+    "text": "November 20",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I'm working today in the internals of FeedLand, specifically the code that determines if an item has changed. When we check a feed, we check each item, if the item already exists, we look at each of the values stored for the item compared with their new values in the feed, and if any have changed, we broadcast the message that the item has changed. I'm doing a complete review of this, based on actual data, and found there were a fair number of places we were calling a change, when nothing that mattered had changed. Now I'm debating whether or not a <i>pubDate</i> change should be seen as an item change. My initial thought when we were working on RSS, was that the pubDate should <i>never</i> change. In the real world of publishing I don't think the publication date changes. Right? Of course some feeds do change the pubDate because that's the <i>art of feeds</i> (sorry for the sarcasm). But I don't think FeedLand should call that a change. Wondering what other feed developers do? So I asked ChatGPT. This is incredibly valuable <a href=\"https://chatgpt.com/share/691f3cff-6998-8012-b505-8734bf11630f\">research</a>. One thing I learned is that people use <i>atom:updated.</i> It's true RSS 2.0 has no item that says when an item updated. Anyway net-net, the consensus is that a change in pubDate is not a change. I don't think I'm going to make it immutable though. ",
+            "created": "Thu, 20 Nov 2025 15:51:04 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2022/10/24/rssCoffeeMug.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "The new <a href=\"https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence\">Amazon Alexa with AI</a> has the same basic problem of all AI bots, it acts as if it's human, with a level of intimacy that you really don't want to think about, because Alexa is in your house, with you, listening, all the time. Calling attention to an idea that there's a psuedo-human spying on you is bad. Alexa depends on the opposite impression, that it's just a computer. I think AI's should give up the pretense that they're human, and this one should be first. ",
+            "created": "Thu, 20 Nov 2025 14:39:30 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
