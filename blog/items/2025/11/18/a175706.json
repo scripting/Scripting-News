@@ -1,0 +1,6 @@
+{
+    "text": "A feed that <a href=\"https://en.wikipedia.org/wiki/Aaron_Swartz\">Aaron Swartz</a> put up early in RSS times was a <a href=\"http://www.aaronsw.com/2002/feeds/pgessays.rss\">feed of Paul Graham essays</a>. The feed items have no guid or pubDate. The way FeedLand is coded right now for detecting changes, it sees all these items as updating every time we read the feed. Okay we have to make it a little bit smarter. <i>Done.</i>",
+    "created": "Tue, 18 Nov 2025 17:57:06 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
