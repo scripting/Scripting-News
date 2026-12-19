@@ -1,0 +1,66 @@
+{
+    "created": "2025-11-29T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "29",
+    "path": "2025/11/29",
+    "text": "November 29",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "WordPress RSS feed issue",
+            "created": "Sat, 29 Nov 2025 16:52:03 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I've assumed that all WordPress sites hosted on wordpress.com or running JetPack would have data about the site id, and for each item, the post id. It turns out it's not that simple?",
+                    "created": "Sat, 29 Nov 2025 16:52:54 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "A couple of examples:",
+                    "created": "Sat, 29 Nov 2025 16:55:01 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "<a href=\"https://daveverse.org/feed/\">daveverse.org/feed/</a> -- has these elements",
+                            "created": "Sat, 29 Nov 2025 16:55:09 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://scripting4.wordpress.com/feed/\">scripting5.wordpress.com/feed/</a> -- doesn't have them",
+                            "created": "Sat, 29 Nov 2025 16:55:19 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I have of course asked ChatGPT, and got a lot of wrong answers. ",
+                    "created": "Sat, 29 Nov 2025 16:57:24 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's important because this data is used to connect blog posts to the editor, for posts you can edit. It's really important that editing is accomplished by at most a single click, when you're viewing it in a reader app. ",
+                    "created": "Sat, 29 Nov 2025 16:58:35 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I should be able to click on an edit icon from the viewer to open it in the editor, assuming it's my post. ",
+                    "created": "Sat, 29 Nov 2025 17:01:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It also figures heavily in the <a href=\"http://scripting.com/2025/11/25/180612.html\">discourse</a> feature. ",
+                    "created": "Sat, 29 Nov 2025 17:01:22 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I've created a <a href=\"https://github.com/scripting/Scripting-News/issues/342\">place on GitHub</a> for comments. ",
+                    "created": "Sat, 29 Nov 2025 16:59:41 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
