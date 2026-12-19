@@ -1,0 +1,22 @@
+{
+    "created": "2025-11-21T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "21",
+    "path": "2025/11/21",
+    "text": "November 21",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Good morning sports fans!",
+            "created": "Fri, 21 Nov 2025 15:38:18 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm continuing to work on the way FeedLand detects changes in feed items. This morning I did a careful study of the function that gets a guid for an item in conjunction with ChatGPT. It would be so much easier if RSS 2.0 required an item-level &lt;guid> element, but it doesn't. That was the philosophy, all item-level values are optional. My notes are <a href=\"https://github.com/scripting/feedlandDev/issues/11#issuecomment-3563675430\">here</a>. ",
+            "created": "Fri, 21 Nov 2025 15:57:06 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
