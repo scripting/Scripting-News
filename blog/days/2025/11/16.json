@@ -1,0 +1,118 @@
+{
+    "created": "2025-11-16T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "16",
+    "path": "2025/11/16",
+    "text": "November 16",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Follow this on Mastodon at @scripting@daveverse.org.",
+            "created": "Sun, 16 Nov 2025 15:55:33 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's a <a href=\"http://scripting.com/images/2025/11/16/daveverseScreenShot.png\">screen shot</a> of what the \"daveverse\" home page looks like. It's got all the stuff from scripting.com. It's not a perfect rendering of my Old School blog, I have more features, but it's pretty good. I'll be testing this out and thinking about it now, as we go forward. But here's the milestone: I have a WordPress place to hook into now that has pretty much everything I write outside the \"tiny little text boxes\". What I write in WordLand or Drummer, the two places I write for real. The rest of it is throw away nonsense, a waste of time. No one reads anything, everyone fighting for attention. ",
+            "created": "Sun, 16 Nov 2025 15:44:58 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/11/16/tltb.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I was going to tell you how much I like the Lever podcast, and wanted to recommend it, but they make it impossible to find the RSS url for the feed. The usual hacks don't seem to work. Since I'm subscribed to it on Pocket Casts, I thought I might be able to find the URL on their <a href=\"https://pocketcasts.com/\">web interface</a>, and it's possible I might have <a href=\"https://pocketcasts.com/podcast/lever-time/0b05d150-ba7d-013a-d90c-0acc26574db2\">found</a> it that way. Nope. It just points to the web page for the podcast, which did not have the RSS feed. I know they must have one. I was looking for a way to download my OPML file, would be nice if you could do it from the desktop. ",
+            "created": "Sun, 16 Nov 2025 15:34:49 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We ought to be thinking about a filtering system for feed readers based on instructions written by users, and shared on the web, to be parsed by our AI. Design your personal algorithm with an AI engine. Share the good ones with your friends, and have it work on the web, in any feed reader. There are ways to do that. If you're working on such a project, <a href=\"https://github.com/scripting/Scripting-News/issues/337\">let's hook it up</a> to FeedLand. It does a lot of feed reading, and has a nice API for downstream feed readers. It's a good place for an AI-based filter.",
+            "created": "Sun, 16 Nov 2025 14:23:46 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "More Pluribus spoilage",
+            "created": "Sun, 16 Nov 2025 13:56:55 GMT",
+            "type": "outline",
+            "metaImage": "http://scripting.com/images/2025/11/16/zosia.png",
+            "subs": [
+                {
+                    "text": "Spoilers follow. Like <a href=\"https://doc.searls.com/2025/11/16/sun-day/\">Doc</a>, I have trouble getting into TV series, but not <a href=\"https://en.wikipedia.org/wiki/Pluribus_(TV_series)\">Pluribus</a>, probably because it came from the <a href=\"https://en.wikipedia.org/wiki/Vince_Gilligan\">showrunner</a> of Breaking Bad and Better Call Saul, two series that I have watched from beginning to end at least three times. ",
+                    "created": "Sun, 16 Nov 2025 13:57:07 GMT",
+                    "image": "https://imgs.scripting.com/2025/11/15/pluribus.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The star of Pluribus, <a href=\"https://en.wikipedia.org/wiki/Rhea_Seehorn\">Rhea Seahorn</a>, was my favorite in <a href=\"https://en.wikipedia.org/wiki/Better_Call_Saul\">Better Call Saul</a>, as Kim Wexler. So I expected a continuation of those shows, and in some sense Pluribus <i>is</i> much like them, but the main character Carol, is nothing like Kim -- who is by far the coolest character in any of the shows, and that's saying a lot. ",
+                    "created": "Sun, 16 Nov 2025 14:01:07 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "That's okay because the <i>sweetest</i> character yet in a Vince Gilligan comedy (all these shows are comedies btw, even though the plots are super heavy), is Carol's sidekick, Zosia, played by <a href=\"https://en.wikipedia.org/wiki/Karolina_Wydra\">Karolina Wydra</a>. She's basically the voice of the Others, but the illusion is so alluring, one character in the show has already (understandably) fallen in love with her. And we know that Carol has formed an attachment too, despite her best efforts to hate her. ;-)",
+                    "created": "Sun, 16 Nov 2025 14:02:46 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW, this post is the first one that's cross-posted to the <a href=\"https://daveverse.org/2025/11/16/3096/\">daveverse site</a>. There still are some things to fix, but this is a nice piece of software. Basically implements what I've been calling <a href=\"https://daytona.scripting.com/search?q=%22inbound%20rss%22\">Inbound RSS</a>, not for a social web app, rather for WordPress (which in my mind is becoming more of a social web system every day).",
+                    "created": "Sun, 16 Nov 2025 14:12:13 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "My Discourse System (MDS)",
+            "created": "Sun, 16 Nov 2025 19:42:15 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "<i>I wrote this as a <a href=\"https://doc.searls.com/2025/11/16/sun-day/#comment-45208\">comment</a> on Doc's blog. </i>",
+                    "created": "Sun, 16 Nov 2025 19:42:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Doc, I’m working on a discourse system that works better than comments, imho. One thing it does is lets me use the full fidelity of the web instead of forcing me to type in yet another Inadequate Text Box (ITB) with none of the features of my blog editor.",
+                    "created": "Sun, 16 Nov 2025 19:42:24 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I’m working on a Unified Text Theory (UTT) for the web. Instead of scattering Stupid Little Text Boxes (SLTBs) all over creation, let’s come up with a nice text router, that means our writing can be in one place, but through the magic of pointers, can appear to be in many places. (Actually there's nothing magical about it, pointers are very basic computer technology, when I learned to program on a <a href=\"https://en.wikipedia.org/wiki/PDP-11_architecture\">PDP-11</a> in 1977 it very much had pointers.)",
+                    "created": "Sun, 16 Nov 2025 19:42:49 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It’s mostly a matter of GOST (an acronym for Getting Our Shit Together).",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "All this is a preamble to say that my comment on your post can be read here.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://daveverse.org/2025/11/16/3096/\">https://daveverse.org/2025/11/16/3096/</a>",
+                    "created": "Sun, 16 Nov 2025 19:49:16 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It’s also on scripting.com.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "See how that works. You can’t really tell where it is, but if I make a change to it, somehow the change appears everywhere.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And I’m using my favorite editor to write. Not the dinky one provided by the web browser.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And of course this should be on my blog too. Damn. I’m still doing it.  ",
+                    "created": "Sun, 16 Nov 2025 19:43:51 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
