@@ -1,0 +1,79 @@
+{
+    "created": "2025-11-24T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "24",
+    "path": "2025/11/24",
+    "text": "November 24",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://en.wikipedia.org/wiki/Pocket_Casts\">Pocket Casts</a> has come up with a <a href=\"https://blog.pocketcasts.com/2025/11/24/playlists-a-new-way-to-organize-your-listening/\">new feature</a> called Playlists. I was able to figure out how to use it in a few minutes using their <a href=\"https://pocketcasts.com/playlists\">web app</a>. Questions. Is there an open format behind this feature? Can I create a playlist outside of Pocket Casts? Can I use a PC playlist in another app? Pocket Casts comes from Automattic so I would expect the answers to be yes, given how committed they are to the web, and how podcasting is <a href=\"http://scripting.com/2025/11/24/141418.html\">of the web</a>. The most logical open format to use here would be imho <a href=\"https://cyber.harvard.edu/rss/rss.html\">RSS 2.0</a>.",
+            "created": "Mon, 24 Nov 2025 13:51:50 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/11/24/pocketCastsLogo.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Yesterday I put up a <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfzstxxYJ18HMnst6ndlRRQX7cH1bs5CJNKYRjUpz4q2UEEaQ/viewform\">form</a> asking for the addresses of people who have WordPress sites that have the ActivityPub feature turned on. Only got four responses so far. But it's good to see what people are doing. For example <a href=\"https://mastodon.social/@evanprodromou@evanp.me\">Evan Prodroumou</a> is using it, and his Mastodon posts are blog posts. I smiled when I saw this. Nicely done. Loop closed. ",
+            "created": "Mon, 24 Nov 2025 15:14:00 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The feed validator <a href=\"https://validator.w3.org/feed/\">operated</a> by the W3C is kind of frozen in time, and imho has a very odd perspective on things. So I tried using <a href=\"https://github.com/scripting/Scripting-News/issues/338\">ChatGPT as a feed validator</a>, and it was totally up to the job. ",
+            "created": "Mon, 24 Nov 2025 13:48:18 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Hello this is just a test. I'm creating a new post which will then be cross-posted to \"daveverse\" site. Both Scripting News and daveverse should show up in the blogroll on scripting.com. ",
+            "created": "Mon, 24 Nov 2025 16:11:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Of the web",
+            "created": "Mon, 24 Nov 2025 14:14:18 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I've been using the term <a href=\"https://daytona.scripting.com/search?q=%22of%20the%20web%22\">of the web</a>, starting in a <a href=\"http://scripting.com/2025/11/17.html#a132112\">piece</a> I wrote last Monday. Now it's time to explain more about what it means because I used the term in the context of <a href=\"https://en.wikipedia.org/wiki/Pocket_Casts\">Pocket Casts</a> in an <a href=\"http://scripting.com/2025/11/24.html#a135150\">earlier post</a>.  ",
+                    "created": "Mon, 24 Nov 2025 14:04:27 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "For a piece of software, being <i>of the web</i> means that it is built to share data with other apps, ones that receive data as input, as a feed reader consumes feeds, or generate output for other apps, e.g. software used to publish feeds. Or competitive apps, that do roughly the same thing another app does, and want to be able to receive the user's data, or better, <i>share</i> the users' data so they can use both apps (we shouldn't settle for less than this, imho). ",
+                    "created": "Mon, 24 Nov 2025 14:14:35 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<i>Of the web</i> means you're signed on to letting users move data wherever it makes sense to them to. ",
+                    "created": "Mon, 24 Nov 2025 14:15:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "These days people use the term \"web\" to mean basically something you can view in a web browser. But that does not mean it is <i>of</i> the web. If Bluesky for example were of the web, it would mean you could add a feature to it without rewriting the whole thing. ",
+                    "created": "Mon, 24 Nov 2025 14:16:08 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This fantastic web is what the silos destroyed, starting with Twitter in 2006. They made the software simpler to use because all the feed reader developers were trying to wall off this part of the web for themselves. Going to WordCamp was invigorating for me, because the people I met there were very much of the web as far as I could tell. And they were young enough to not have been part of the initial web, they've never had the experience of plug and play between apps. I want desperately to develop a small web playground for us to explore all the possibilities. ",
+                    "created": "Mon, 24 Nov 2025 14:16:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There's a reason the web is called the web. Visualize what it's capable of doing as a web. It's not just a word, it's concept, a very important one. ",
+                    "created": "Mon, 24 Nov 2025 14:16:52 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: I looked around the web for illustrations of a spider's web but they're all too orderly too symetric. The point of a web in real life, the kind that spiders make, is they are chaotic and ad hoc. Like the web we make on the internet. ",
+                    "created": "Mon, 24 Nov 2025 14:22:19 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
