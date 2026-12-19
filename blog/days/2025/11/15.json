@@ -1,0 +1,74 @@
+{
+    "created": "2025-11-15T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2025/11/15",
+    "text": "November 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Today's song: <a href=\"https://www.youtube.com/watch?v=AeZRYhLDLeU\">Folsom Prison Blues</a>.",
+            "created": "Sat, 15 Nov 2025 15:13:59 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Interesting thought with a small <a href=\"https://daytona.scripting.com/search?q=pluribus\">Pluribus</a> spoiler. We should all think of our AI pseudo-people with as much disdain as Carol has for the \"people\" who watch over her. They aren't people, in either case. In Pluribus they give you the hint in everything they say. It's not \"I think this\" it's <i>we.</i> I'd like my chatbot friends to use similar language. Never behave like a person. That should be as forbidden. We'll regret not controlling this, I think. ",
+            "created": "Sat, 15 Nov 2025 16:40:56 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/11/15/pluribus.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Tim Bray did an <a href=\"https://www.tbray.org/ongoing/When/202x/2025/11/13/Kendzior-Case-Study\">analysis</a> of how the Sarah Kendzior suspension on Bluesky would have played out in the MastoVerse.  ",
+            "created": "Sat, 15 Nov 2025 15:06:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I have been thinking, for years now, why not reconceive the discourse system on the social web to factor out moderation. It is the web, so anyone can add a feature any time without having to rewrite the whole web. I've been trying ideas out for years, but people preferred silos. Hoping now there are enough people to start a bootstrap. Won't be much of a discourse system if people don't course. :smile:",
+            "created": "Sat, 15 Nov 2025 15:35:58 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2019/09/25/blackLab.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "More testing stuffffff",
+            "created": "Sat, 15 Nov 2025 16:15:09 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "With any luck this will be the last of the tests for this particular feature. ",
+                    "created": "Sat, 15 Nov 2025 16:15:22 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If this continues to work, tomorrow or Monday I'll switch it over to cross-posting to daveverse instead of the throw-away test site. ",
+                    "created": "Sat, 15 Nov 2025 16:15:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Below are the debugging messages I used today. Nothing really happening here. ;-)",
+                    "created": "Sat, 15 Nov 2025 16:16:11 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "This is one of those days I am pretty sure I have <i>nothing</i> to write but as I get going I'll remember stuff. Maybe. As you've probably surmised I'm still working on tests. These are called regression tests. Yesterday I got the whole thing running, but knew I still had to move things around, and turn some features off that weren't needed. So every time I do one of those things that could shake things up, I have to try it again to make sure I didn't break it. This is the <a href=\"https://scripting4.wordpress.com/2025/11/15/477/\">page</a> I have to look at for the result. The cool thing is that the wordpress site is starting to feel like scripting.com, the software runs that quickly. But there are a lot of bits of software running all over the place that have to work in order for it to feel that solid. ",
+                            "created": "Sat, 15 Nov 2025 13:54:46 GMT",
+                            "type": "outline",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "How did the regression test go? Wellll, I did break a bunch of stuff. But I put the pieces back in place. And with any luck this post will show up on the other end. <i>It did.</i> ",
+                            "created": "Sat, 15 Nov 2025 15:23:57 GMT",
+                            "type": "outline",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
