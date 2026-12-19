@@ -1,0 +1,6 @@
+{
+    "text": "BTW, one of the areas of breakage is in our handling of source:markdown. What changed? There are now feeds I didn't create (ie \"in the wild\")  that have source:markdown elements. This bug is 100% my doing. The feeds are fine. These are the kinds of bugs you like to find, and fix. ",
+    "created": "Tue, 18 Nov 2025 17:10:51 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
