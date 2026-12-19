@@ -1,0 +1,74 @@
+{
+    "created": "2025-11-27T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "27",
+    "path": "2025/11/27",
+    "text": "November 27",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Connecting apples and oranges on the web",
+            "created": "Thu, 27 Nov 2025 14:54:39 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "This is a really good <a href=\"https://passthejoe.wordpress.com/2025/11/26/dave-winer-is-right-mastodon-is-harder-to-host-than-wordpress/\">blog post</a>, in response to a post I wrote <a href=\"http://scripting.com/2025/11/26/152547.html#a152819\">here</a> that said among other things that a WordPress instance is easier to set up on your own server than Mastodon. ",
+                    "created": "Thu, 27 Nov 2025 14:41:48 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "At the start of the piece he said it was like comparing apples and oranges, but by the end, he was starting to see that they kind of do the same thing. I am prepared to explain that. ",
+                    "created": "Thu, 27 Nov 2025 14:54:59 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "First what they have in common is that they deal with posts, and they have more or less the same features. Mastodon for historic reasons, places limits on posts. I'm sure they could relax those limits, so I don't see this as an important difference. ",
+                    "created": "Thu, 27 Nov 2025 14:55:10 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And then there's all the traffic that comes into a Mastodon instance that doesn't come into a WordPress instance, posts from people you follow, some in response to posts you made. But there is a feed reader built into WordPress. And WordPress supports a very nice API so if you want to build on a different kind of feed management system (as I do) -- no problem, as long as it works on the web, they can connect. Again if we build on the web there are kinds of possibilities that don't exist if you build a monolithic all-in-one system like Mastodon.",
+                    "created": "Thu, 27 Nov 2025 14:55:32 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And then you might say that feed readers are slow because they poll, and people want to see messages instantly. And this is where I say there's a very well-debugged feature in WordPress that I helped them build in <a href=\"https://wordpress.com/blog/2009/11/05/rsscloud-update/\">2009</a> that make feed updates instantaneous. Yeah Google tried to FUD it, as they did so much fuckery with feeds, but it it didn't actually accomplish anything. <a href=\"https://en.wikipedia.org/wiki/RSS_Cloud\">rssCloud</a> is there, and it works, and it's absolutely instantaneous. Every WordPress site supports it as does FeedLand.",
+                    "created": "Thu, 27 Nov 2025 14:56:15 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So I figure if we connect the dots, just building on open stuff (ie the web), with WordPress and FeedLand, hooked up to each other, it would more or less do what Mastodon does. It might still be apples and oranges, but on the web, you probably <i>can</i> hook an apple up to an orange and it would probably work the first time. ;-)",
+                    "created": "Thu, 27 Nov 2025 14:57:08 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Now there will be things one can do that the other can't, and it probably will go both ways, because this way of doing social networks works somewhat differently, but the cool thing is you can see ActivityPub starting to evolve toward RSS, so I think for the first time in a long time, a very long time, we will see some real motion in Social Media Land. There hasn't been any real competition in this space in a long time, and thus it has stagnated. But with a little competition, the minds should wake up and get to work meeting the challenge.",
+                    "created": "Thu, 27 Nov 2025 14:57:37 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "One of my mottos: \"People don't listen to their friends, they listen to their competitors.\" It's still true today as it always has been. We are a species that is motivated to compete. It's deeply ingrained into who we are.  ",
+                    "created": "Thu, 27 Nov 2025 14:59:43 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: I love posts that pick up from where I started and move the ball in an interesting direction. This was one of the best things about the blogosphere of the past. It's nice to see that tradition being revived. Thanks to <a href=\"https://passthejoe.wordpress.com/\">Steven Rosenberg</a>. :-)",
+                    "created": "Thu, 27 Nov 2025 15:00:50 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PPS: Someone should edit the <a href=\"https://en.wikipedia.org/wiki/RSS_Cloud\">Wikipedia page</a> about rssCloud. First they should format the name correctly. Second they say it was superceded by something the W3C did. I asked ChatGPT a straight question, did WebSub supercede rssCloud, and here's <a href=\"https://github.com/scripting/Scripting-News/issues/341\">the answer</a>. Unequivocally false. Not only that the two protocols are very fundamentally different. ",
+                    "created": "Thu, 27 Nov 2025 15:12:01 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PPPS: This is one of the reasons I say Wikipedia has a much bigger trust issue than ChatGPT. It frequently transmits fake news or hallucinations like this, due to how it's edited. I expect to see lies on a Wikipedia page, and despite what you read about AIs, they're in my experience much more reliable. It's easy for a Wikipedia page to be hijacked by interested parties, as it was, no doubt, this time. For some reason the AIs seem to factor out the noise, somehow. Or maybe it's just that people haven't figured out how to spam it yet. ",
+                    "created": "Thu, 27 Nov 2025 15:40:11 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
