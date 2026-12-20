@@ -1,0 +1,44 @@
+{
+    "text": "opmlProjectEditor format",
+    "created": "Sun, 01 Mar 2026 14:33:12 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "Some time in 2013 I started editing all my JavaScript projects in the Frontier outliner, and in doing so I designed a format that could contain a whole project. And it worked, I continued building it, and to this day I edit all my projects in this format. It does a lot of work for me automatically, making it possible for me to build more complex stuff. ",
+            "created": "Sun, 01 Mar 2026 14:12:58 GMT",
+            "image": "https://imgs.scripting.com/2019/05/16/weTryHarder.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "It turns out you can put a lot of code into an outline on today's computers. The outliner in Frontier was designed to perform well on a 1990 Macintosh with 1MB of memory, so you have to do a lot of writing to overload it. ",
+            "created": "Sun, 01 Mar 2026 14:47:40 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I am doing a project with Claude.ai which I'm editing of course in OPE format. So I had to teach it how they work so I could give it one of these files, and it would not only be able to understand it, it could make mods and send it back to me in the same format, and with the code more or less formatted the way I like (still working on that). ",
+            "created": "Sun, 01 Mar 2026 14:35:11 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Yesterday we started the project. I asked Claude to document the format which I called opmlProjectEditor format, which I am now publishing for future reference by myself, other AI bots, and anyone else interested in this. ",
+            "created": "Sun, 01 Mar 2026 14:36:20 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's a <a href=\"https://gist.github.com/scripting/098f65350dce691f95a65fbbe6570366\">link</a> to the opmlProjectEditor docs on GitHub. ",
+            "created": "Sun, 01 Mar 2026 14:45:00 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I started a <a href=\"https://this.how/opmlProjectEditor/\">this.how page</a> so I can add more links as this develops. ",
+            "created": "Sun, 01 Mar 2026 14:48:45 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Every source.opml file in <a href=\"https://github.com/scripting?tab=repositories\">my projects</a> on GitHub is in this format. Here's an <a href=\"https://github.com/scripting/wpEditorDemo/blob/main/source.opml\">example file</a> in OPML, and here's a <a href=\"https://drummer.land/?url=https://raw.githubusercontent.com/scripting/wpEditorDemo/refs/heads/main/source.opml\">link</a> that opens the file in Drummer to give you an idea what it's like to work in this format. ",
+            "created": "Sun, 01 Mar 2026 14:53:15 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
