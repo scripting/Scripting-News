@@ -1,0 +1,53 @@
+{
+    "created": "2026-07-14T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "14",
+    "path": "2026/07/14",
+    "text": "July 14",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I set up <a href=\"https://demo.rss.chat/\">demo.rss.chat</a> yesterday so people can try out the software. No guarantee that this is going to run for any period of time, so don't post things there that you want to be around for a long time. ",
+            "created": "Tue, 14 Jul 2026 15:37:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://demo.rss.chat/?id=39\">demo.rss.chat</a>: \"This is a writing surface.\"",
+            "created": "Tue, 14 Jul 2026 22:10:49 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "\"rss.chat\" is meant to be like MacWrite was on early Macs, give developers something to think about and lots of prior art for them to steal. All we want in return is interop. ;-)",
+            "created": "Tue, 14 Jul 2026 17:44:19 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Claude codes. It may seem as if developers have taken over <a href=\"http://scripting.com/\">this blog</a>, because we have real business to do. So much new stuff to show. Today's \"RSS.chat\" goodie is an <a href=\"https://github.com/scripting/rss.chat/tree/main/examples/threadwalker\">example app</a> called <i>ThreadWalker</i> that crawls the network of replies under a single post, to all levels, printing them on screen in neat hierarchic form. It was written and documented by Claude. I reviewed the code, and looks good, and honestly doesn't look like anything I would write (not bad, just different). It could be used as a starter system that says when someone replied to something you wrote, or something deeper in the tree. All this is done by reading RSS feeds. This is where we begin to explore what's possible when you use a famous and familiar format like RSS 2.0 as the basis for a social network.",
+            "created": "Tue, 14 Jul 2026 12:12:39 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/07/14/lukeSkywalker.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "If Bernie Sanders or AOC knew what we were doing here they would be turning somersaults. The tech right now is too esoteric. When they can join a community that works like this does, with full text, and the ability to communicate from one pod to another. Pod actually is a good name for what I have in mind, that and karass.",
+            "created": "Tue, 14 Jul 2026 17:04:16 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Someone on Masto who I blocked used a nasty <a href=\"https://en.wikipedia.org/wiki/AI_slop\">word</a> to descript \"rss.chat\". Let me be really clear here, this is an act of authorship by me. Claude is helping, a lot -- I doubt if I could have done this without its help, certainly not in the amount of time it has taken so far. And Claude could not have done it without me driving. It's basically good at a few things, but this is new territory, even I am feeling my way through this project. In many parts we have lots of prior art, but in how the whole thing hangs together, this is new territory. Having Claude is like having a car would be to someone who couldn't drive. All of a sudden you can go places. It takes a while to learn how to use that power, and so far the learning has not come close to leveling off. You couldn't find someone better in the world to do this project, and I'm working on this every day. ",
+            "created": "Tue, 14 Jul 2026 16:49:37 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Speaking of AI, someone at Amazon decided I needed the new AI version of Alexa. I hate it. It's slow and it always makes the same mistake when I start breakfast. I say \"Alexa WNYC\" to which it responds, after a few seconds, I will now play you a mix of your favorite songs From Amazon Music.\" So first thing in the morning I have to tell this stranger in my freaking kitchen no I meant WNYC, which it then turns me over to. I learned on FB that if you tell it to go away it will, after a short discussion about how much you will be missing. Yeah sure, go away, goodbye, please no more of this. ",
+            "created": "Tue, 14 Jul 2026 17:30:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
