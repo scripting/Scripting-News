@@ -1,0 +1,17 @@
+{
+    "created": "2026-09-17T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "17",
+    "path": "2026/09/17",
+    "text": "September 17",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Milestone in Atlantis development, the new version of Frontier that runs on modern OSes. I'm going to start showing what's going on in the development of the product. To kick off, here's a <a href=\"https://imgs.scripting.com/2026/09/17/partreleasescreen.png\">screen shot</a> of my blogroll displaying the latest new part. The updates flow through an RSS 2.0 feed, which is new for Frontier. It used to require a server that managed updates and responded to XML-RPC calls. But once RSS was part of the web, it was a better protocol for releasing code parts. Truly a milestone. There will be lots more little things we can do now that we couldn't do before. But under it all -- it's Frontier. ",
+            "created": "Thu, 17 Sep 2026 14:45:01 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/09/12/plato.png",
+            "flInCalendar": true
+        }
+    ]
+}
