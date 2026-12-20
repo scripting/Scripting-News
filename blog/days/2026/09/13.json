@@ -1,0 +1,41 @@
+{
+    "created": "2026-09-13T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "13",
+    "path": "2026/09/13",
+    "text": "September 13",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "It is probably the closest to <a href=\"https://en.wikipedia.org/wiki/First_contact_(science_fiction)\">First Contact</a> with an intelligent alien life form that our species will ever have. ",
+            "created": "Sun, 13 Sep 2026 20:26:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "On a good day working with Claude is like working with my old UW-Madison programmer friend <a href=\"https://daytona.scripting.com/search?q=%22Gary%20Sevitsky%22\">Gary Sevitsky</a> from the 70s.",
+            "created": "Sun, 13 Sep 2026 15:23:33 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I've been writing about Atlantis on various social media sites in the last few days. Published the long piece I wrote <a href=\"http://scripting.com/2026/09/12/131527.html\">yesterday</a> on Facebook and X, both of which allow long posts. Wasn't going to try that on Mastodon or Bluesky, which have character limits (I know Mastodon doesn't technically have a limit, but in practice it does). And I am reaching old school Frontier enthusiasts, and realize I need a feed they can follow to stay up on the news. For now the one place to follow is <a href=\"http://scripting.com/rss.xml\">rss.xml</a> on scripting.com. If your reader can't deal with http, let me know. ",
+            "created": "Sun, 13 Sep 2026 14:45:00 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2023/05/05/heavenCanWaitSmall.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Claude has started asking me how Claude is doing. It's clear that the Claude I talk to knows nothing about this. I appreciate this, and hope if I said it wasn't working well with me, it would try to fix it? Not sure. Anyway this is what I just wrote, and felt it was worth blogging. \"it's working with me the way i want to, and it appears to be learning and getting better at it, though i think that could be my imagination. also just as likely that i'm learning how to work the way it likes to work.\"",
+            "created": "Sun, 13 Sep 2026 14:12:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "With Claude Code you don't have to write system scripts to get data about your data. Claude makes that fully transparent. For example, I just asked Claude to get me a list of all the parts I've changed since the last release of frontier.root. So far all the releases have been internal, between Claude and myself. After the job was done, and I had the list in hand, I asked Claude to show me the <a href=\"https://gist.github.com/scripting/06b7dc714456e2baf283ab17c3a68af1\">script it wrote</a> to do the work. It was not written in my coding style which is fine, I wasn't meant to see this. In all the years I've been programming we've never come up with a syntax that was anything close to the simplicity of math. It's easy to describe the algorithm mathematically, but look at all the explaining it had to do it in JS. ",
+            "created": "Sun, 13 Sep 2026 13:58:42 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
