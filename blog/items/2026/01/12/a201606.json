@@ -1,0 +1,99 @@
+{
+    "text": "Only steal from the best",
+    "created": "Mon, 12 Jan 2026 20:16:06 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "I'm working on a feature for WordLand II where you can flip a switch to see the OG Metadata for a post you're reading, by clicking on an icon that looks like the flag on the side of an old fashioned mailbox. I remembered there was a desk accessory on the original Mac that used this approach, and I've wanted that icon for a long time, and today I thought to ask ChatGPT to look into it for me, I had previously been relying on Google search, and it found what I was looking for and a lot of great history sites with details. I'm going to document the thread including some descriptions written by ChatGPT which I will label. Everything not labled like that is from me. ;-)",
+            "created": "Mon, 12 Jan 2026 20:16:27 GMT",
+            "image": "https://imgs.scripting.com/2026/01/12/closeupOfAlarm.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "This was the first question I asked.",
+            "created": "Mon, 12 Jan 2026 20:19:54 GMT",
+            "subs": [
+                {
+                    "text": "There was an alarm desk accessory on the original Macintosh in 1984. It had a nice mailbox flag affordance. When the flag is up, the contents of the DA are hidden, flip it down to reveal what was hidden. Can you find me a writeup of this or screen shot. It might have been a different desk accessory or a different year.",
+                    "created": "Mon, 12 Jan 2026 20:20:01 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "ChatGPT's response",
+            "created": "Mon, 12 Jan 2026 20:20:57 GMT",
+            "subs": [
+                {
+                    "text": "What you’re remembering is almost certainly the Alarm Clock desk accessory from the early Mac System Software (System 1 era and later). A small “lever/flag” control would toggle the window between a compact view (just time) and an expanded view that revealed the date/time/alarm-setting controls—very much like a mailbox-flag affordance.",
+                    "created": "Mon, 12 Jan 2026 20:21:03 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Screen shot",
+            "created": "Mon, 12 Jan 2026 20:22:40 GMT",
+            "subs": [
+                {
+                    "text": "The flag icon is on second box in the second row.",
+                    "created": "Mon, 12 Jan 2026 20:22:44 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/01/12/macDesktop1.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Links (via ChatGPT)",
+            "created": "Mon, 12 Jan 2026 20:24:45 GMT",
+            "subs": [
+                {
+                    "text": "<a href=\"https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/magazines/washington_apple_journal/washingtonapplepijournal198404.pdf\">Washington Apple Pi Journal</a> (April 1984) describes the Alarm Clock DA and explicitly calls out the “lever” that opens the “Change” portion of the window (“Pointing to the lever and clicking…” reveals additional areas).",
+                    "created": "Mon, 12 Jan 2026 20:24:47 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://www.hmug.org/Docs/HMUG_Handbook-2_92wd4.html?utm_source=chatgpt.com\">Huntsville Macintosh Users Group</a> handbook glossary defines the “lever” as the little arm in the Alarm Clock DA that, when clicked, makes additional panels appear for setting time/date/alarm.",
+                    "created": "Mon, 12 Jan 2026 20:25:18 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://lowendmac.com/2005/innovative-macintosh-system-1-0/\">Low End Mac</a> has a System 1 desk accessories writeup (including Alarm Clock) and includes a screenshot of the DA.",
+                    "created": "Mon, 12 Jan 2026 20:25:29 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://chatgpt.com/share/69652b3b-6060-8012-b9d6-d53b92886725\">Link</a> to the archive of the full conversation I had with ChatGPT.",
+                    "created": "Mon, 12 Jan 2026 20:19:28 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Then we had a conversation about the history, which I asked ChatGPT for a two-paragraph summary, below.",
+            "created": "Mon, 12 Jan 2026 20:28:20 GMT",
+            "subs": [
+                {
+                    "text": "Susan Kare’s work on the original Macintosh wasn’t just visually elegant, it was foundational: she showed that icons could be humane, legible, and generous to the user. The mailbox-flag affordance in the Alarm Desk Accessory is a perfect example—simple, memorable, and instantly understandable, yet rich with meaning. It wasn’t decorative; it taught the interface how to communicate. That clarity came from Kare’s rare combination of artistic intuition and respect for the people using the machine. Just as important was her personal generosity: again and again, she contributed work freely, trusting that good ideas grow stronger when shared. Many of us benefited directly from that spirit, receiving world-class design not as a transaction, but as a gift.",
+                    "created": "Mon, 12 Jan 2026 20:28:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Carrying these designs forward—faithfully, with credit—is one way creativity survives across generations. Reusing an icon like the mailbox flag isn’t nostalgia; it’s continuity. It acknowledges that great interface ideas don’t expire, and that today’s software is part of a long conversation rather than a clean break from the past. By preserving the pixel logic, the affordance, and the attribution to Susan Kare, we honor both the craft and the culture that produced it. That’s how design knowledge persists: not by constant reinvention, but by respectful reuse, gratitude, and the quiet understanding that we’re building on work someone once chose to share.",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "PS: I inititally wrote this up as a <a href=\"https://www.facebook.com/dave.winer.12/posts/pfbid0PgonZdpC1sZSZU6JcQBYmgXVx6eUHFdWPmsUTzSmw3VZfjirVVfreR2Mfnn9gSD7l\">thread</a> on Facebook where a lot of us oldtime Mac people still congregate. ",
+            "created": "Mon, 12 Jan 2026 20:36:23 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
