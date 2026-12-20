@@ -1,0 +1,23 @@
+{
+    "created": "2026-01-07T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "07",
+    "path": "2026/01/07",
+    "text": "January 07",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Another incredible use-case for ChatGPT. When it first came out <a href=\"https://fontawesome.com/\">Font Awesome</a> was a total godsend. It took something every developer of graphic apps had to struggle with, and <a href=\"https://www.youtube.com/watch?v=yYey8ntlK_E\">said</a> basically \"I can do that.\" They had a growing set of standard icons, it got better with every version. But some special icons haven't appeared in <a href=\"https://daytona.scripting.com/search?q=%22Font%20Awesome%22\">Font Awesome</a>. There was a great icon on the <a href=\"https://99percentinvisible.org/article/designed-with-kare-influential-macintosh-graphics-of-early-apple-computers/\">original Mac</a>, for a desk accessory, I don't remember which one. It was a flag, like the flag on a mailbox. If you put a piece of mail in the box you raise the flag, that way the postman knows to stop. When they pick up the mail they flip the flag down. On the early Mac it took an app that was wide and short, and made it wide and tall, revealing the ideas and data it kept for you. You can still have the icon, using ChatGPT. Have it generate your own icon using SVG. You get something every bit as good as a Font Awesome icon. So you can be creative in a new way. Whether this is art or not (of course it is) is beside the point. It's progress, evolution -- a way for users to make perfectly specified feature requests.",
+            "created": "Wed, 07 Jan 2026 20:59:27 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/01/07/mailbox.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://www.cnet.com/culture/facebook-f8-one-graph-to-rule-them-all/\">Remember</a> when <a href=\"https://en.wikipedia.org/wiki/Facebook_Platform#Open_Graph_protocol\">OG metadata</a> was new? 16 years ago. It's one of those things that's widely forgotten, but still widely in use. I just wrote a <a href=\"https://bsky.app/profile/scripting.com/post/3mbtstigya22o\">post</a> on Bluesky that <a href=\"https://imgs.scripting.com/2026/01/07/bigAppleUgh.png\">demonstrates</a>. That could be a new feature in WordPress, or the decision whether or not to display it could be up to the reader app (in this case Bluesky). If it were up to the reader we might need a way to signal that to the reader from the CMS. In the new WordLand, we use the image as an icon. It's completely wrong to use it as an OG Metadata image in Bluesky -- realllly embarrassing (<a href=\"https://imgs.scripting.com/2026/01/07/bigAppleUgh.png\">screen shot</a>).  ",
+            "created": "Wed, 07 Jan 2026 15:52:43 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
