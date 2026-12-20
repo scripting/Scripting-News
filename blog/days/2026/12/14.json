@@ -1,0 +1,40 @@
+{
+    "created": "2026-12-14T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "14",
+    "path": "2026/12/14",
+    "text": "December 14",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "If there are further outages, it's possible I will still be able to edit my <a href=\"https://dave.bonbon.md/index.md\">new BonBon blog</a>. You don't need to run BonBon to read it, you can access it from Chrome or another HTML web browser <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.bonbon.md%2Findex.md\">via this URL</a>. I think it's nicer to read this way. And it's likely to get nicer.",
+            "created": "Mon, 14 Dec 2026 23:32:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We've fallen behind in the rollout of <a href=\"http://scripting.com/2026/12/12/154328.html\">Edit This Page</a> in the Markdown web. We'll get back on track with your support. ",
+            "created": "Mon, 14 Dec 2026 22:49:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://github.com/scripting/appServer/issues/5\">Important</a>: If you're running an app that uses <a href=\"https://github.com/scripting/appServer\">daveAppServer</a> package, you should update the app asap. That was the hole we fixed in this update. FeedLand uses this package. The new version is 0.8.9. ",
+            "created": "Mon, 14 Dec 2026 19:06:04 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We're not all the way back yet. Still a lot of apps offline. We're going to have to slow down for a day or two, I have other commitments. ",
+            "created": "Mon, 14 Dec 2026 19:05:20 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Well this is a moment. I am writing a blog post on my blog. Normally nothing unusual about that, but today is different. ",
+            "created": "Mon, 14 Dec 2026 18:27:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
