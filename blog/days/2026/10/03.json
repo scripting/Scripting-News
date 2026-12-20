@@ -1,0 +1,76 @@
+{
+    "created": "2026-10-03T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "03",
+    "path": "2026/10/03",
+    "text": "October 03",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Once again the app that bridges from <a href=\"http://scripting.com/\">scripting.com</a> to <a href=\"https://daveverse.org/\">daveverse.org</a> went down for a couple of days. Just noticed it, kicked the server to get it running again, and all is good, except a couple of pieces show up today that were really posted on Thursday or Friday. The problem as often is the case goes back to <a href=\"https://github.com/scripting/pagePark\">PagePark</a>, the server that runs my <a href=\"https://daytona.scripting.com/search?q=heroku\">Heroku</a>-like server crashed and it doesn't work well from then on, even after it's automatically restarted. Then the thing to do is to reboot the server. It doesn't happen often but when it does it makes the server behave badly. It's up and running again. One day I'll get a few days to fix the problems in PP. ",
+            "created": "Sat, 03 Oct 2026 22:27:53 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2017/09/11/paulBunyon.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"http://scripting.com/davenet/2001/01/08/whatIsIntegrity.html#3\">2001</a>: \"Like a boat, a human being has integrity if he or she is what he or she appears to be. That's why integrity commands us to disclose conflicts, so that what we say, and who we appear to be, are in synch. Change the appearance if necessary.\"  ",
+            "created": "Sat, 03 Oct 2026 15:10:57 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you're psyched about what the polls say about the midterms, remember that Hillary Clinton was the <a href=\"https://www.pewresearch.org/short-reads/2016/11/09/why-2016-election-polls-missed-their-mark/\">overwhelming favorite</a> to win in 2016, based on polling. ",
+            "created": "Sat, 03 Oct 2026 15:13:12 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "RSS tip #2",
+            "created": "Sat, 03 Oct 2026 22:56:49 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "People really liked the <a href=\"https://x.com/davewiner/status/2105699322742309013\">RSS tip</a> I posted the other day, so here's another one, also related to the channel-level title element. ",
+                    "created": "Sat, 03 Oct 2026 22:57:01 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Consider the screen shot below, and the <i>Thinking about...</i> blog.",
+                    "created": "Sat, 03 Oct 2026 22:57:09 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Part of a blogroll with limited info about a great blogger, Timothy Snyder. ",
+                    "created": "Sat, 03 Oct 2026 23:01:42 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/10/03/chooseYourFeedTitleWithThought.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I can't tell from the title who's speaking, whereas with the two feeds above it I know it's Brian Lehrer and Kottke, and below, an excellent local site called The Overlook.",
+                    "created": "Sat, 03 Oct 2026 22:57:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Now it's a shame that it doesn't say who's doing the thinking because it's someone who is on a roll right now, historian <a href=\"https://en.wikipedia.org/wiki/Timothy_Snyder\">Timothy Snyder</a>. So the title pretty much has to say his name, if it's going to look good in a list of other bloggers. ",
+                    "created": "Sat, 03 Oct 2026 22:57:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW, just listened to Snyder on the <a href=\"https://podcasts.apple.com/us/podcast/the-prof-g-pod-with-scott-galloway/id1498802610\">Scott Galloway podcast</a>, another thinker who I've just started listening to. With the two of them together, you will learn a lot. ",
+                    "created": "Sat, 03 Oct 2026 22:58:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So remember the title sometimes is the only handle a reader has to figure out what it is. Choose it carefully and make sure it looks good in a tight space like the one shown below. ",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you have questions about how to make your RSS 2.0 feeds work better, please add note below. If I don't know maybe someone else does.",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
