@@ -1,0 +1,6 @@
+{
+    "text": "Programming tip. If your app has globals, create an object called globals, and put all of them in there. Someday you may want to swap in one set of globals for another, this makes it easy.",
+    "created": "Sun, 28 Jun 2026 13:08:31 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
