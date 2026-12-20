@@ -1,0 +1,22 @@
+{
+    "created": "2026-03-25T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "25",
+    "path": "2026/03/25",
+    "text": "March 25",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "WordPress can now <a href=\"https://wordpress.com/blog/2026/03/20/ai-agent-manage-content/\">connect via MCP</a> for both reading and writing. This sounds like a possible alternative for the <a href=\"https://www.npmjs.com/package/wpcom\">wpcom api</a> that we're building on in \"WordLand\". Sometimes it feels like everything is being reinvented. If the world would just stand still for a moment we might be able to do some building.  I wonder how the advent of AI is affecting how WordPress is being developed. I know it's changing everything here. ",
+            "created": "Wed, 25 Mar 2026 13:19:30 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Meanwhile I have to tend to the past. I had a server go down the other day, and haven't been able to get it running again. It's a very old one, the first I used PagePark for hosting the apps. So I'd rather not have to dig into whatever it is that's keeping it from running. This morning I moved the test app for XML-RPC, <a href=\"https://daytona.scripting.com/search?q=%22betty.userland.com%22\">betty.userland.com</a>, to another server, so <a href=\"http://scripting.com/code/xmlrpcdebugger/\">this page</a> now works again. ",
+            "created": "Wed, 25 Mar 2026 13:24:54 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
