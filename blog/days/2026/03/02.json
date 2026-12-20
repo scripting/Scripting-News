@@ -1,0 +1,92 @@
+{
+    "created": "2026-03-02T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "02",
+    "path": "2026/03/02",
+    "text": "March 02",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Very happy to welcome my old friend, <a href=\"https://jpalfrey.blog/\">John Palfrey</a>, back to the web. His <a href=\"https://jpalfrey.blog/2026/03/01/notes-from-ai-action-summit-in-delhi-india-february-2026/\">first new piece</a> is about his experience at the <a href=\"https://en.wikipedia.org/wiki/AI_Action_Summit\">AI Action Summit</a> in February, in Delhi. I added his feed to my <a href=\"https://blogroll.social/\">blogroll</a> on scripting.com. He was executive director at Berkman when I was there in the early 00s, now heads up the MacArthur Foundations. It feels like the old band is getting back together. ;-)",
+            "created": "Mon, 02 Mar 2026 15:03:13 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I tuned into the Fediforum",
+            "created": "Mon, 02 Mar 2026 16:11:00 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I like the way they organized today's <a href=\"https://fediforum.org/2026-03-growing-open-social-web/\">Fediforum conference</a>. (They call it an unconference. I use the term to mean something very different, and we used it first <a href=\"http://bloggercon.scripting.com/iv/format.html\">at BloggerCon</a>.)",
+                    "created": "Mon, 02 Mar 2026 17:40:00 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "They asked for \"position papers,\" and chose a set of them to be presented.",
+                    "created": "Mon, 02 Mar 2026 17:40:09 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Inbetween, they had a set of virtual tables where six people could join and have a conversation.",
+                    "created": "Mon, 02 Mar 2026 17:40:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It wasn't boring. And that's the first requirement for a conference. ",
+                    "created": "Mon, 02 Mar 2026 17:40:46 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Some of my takeaways from the meetup.",
+                    "created": "Mon, 02 Mar 2026 22:39:42 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Getting more people to use Bluesky and AT Proto was the topic. I don't know how to do that, and I don't think there's anything developers can do to make it happen. I think both products are what they will continue to be. ",
+                            "created": "Mon, 02 Mar 2026 22:39:50 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "What's needed is to get all the various systems to interop. There must be a definition of what a text message is. Since we're trying to make the social web, I recommend looking to the web for the definition of what a text object is. I would go with a subset of the web. I outlined the features in the <a href=\"https://textcasting.org/\">textcasting</a> doc I wrote a few years ago. I am using Markdown in my software, and it seems like a lot of other people feel this is a good subset to use.",
+                            "created": "Mon, 02 Mar 2026 22:40:48 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Bluesky will never be a distributed system because it has features that depend on being centralized. That's okay, perfection isn't needed. ",
+                            "created": "Mon, 02 Mar 2026 22:42:12 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Even better would be to have all systems support both inbound and outbound RSS, then they can do whatever they want internally, and users can participate using any blog and any feed reader. And independent developers can go crazy trying out all kinds of variants. That's how it works in WordLand 2 coming real soon now. :smile:",
+                            "created": "Mon, 02 Mar 2026 22:48:09 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "More people will use a system when it's fun and/or interesting and they can't wait to see what else happened there. Like watching <a href=\"https://www.google.com/search?sca_esv=5977621399439e78&rlz=1C5CHFA_enUS743US747&sxsrf=ANbL-n7loTV77UCB20pm-wzEHExAakwyvg:1772491719254&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpmAsnXCN5UBx17opt8eaTX47lCFidmFdeJvh0OH1RjLNtIFBa9EcEL0lI0HhixtkO9OakUc75m4BXNPumdg2XhGLgvUsTBaZg1cGTlkpwQzalbi-KeMVAJyeEARF6pw79oHHeJv6NnKxCx9W7TnJcY_qexDjL68PQgFPh5gMxZmLG9eLzPtA-07fE0QrhfhTUWfQ75A&q=alysa+liu+videos&sa=X&ved=2ahUKEwjrjayapoKTAxXC1fACHd89D54QtKgLegQIFRAB&biw=1597&bih=1049&dpr=2\">Alysa Liu videos</a> now. People don't <i>think</i> about what they want, they just want it. That's what Twitter was like when it started. Unfortunately you can't start it again, if you want people to want it, you have do something new. ",
+                            "created": "Mon, 02 Mar 2026 22:44:41 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "I talk too much. That's the downside of having an interesting conference. At a boring one where people give PowerPoint type talks,  I can listen, form my opinions, write a blog post that no one reads and get back to work on my projects. ",
+                            "created": "Mon, 02 Mar 2026 22:46:05 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "One day I'd love to go to one of these meetings and find people I can work with. You can be sure I'll let you know when that happens. Last conference I went to where that happened was at WordCamp Canada last October, but that wasn't about the social web, it was about WordPress. ",
+                            "created": "Mon, 02 Mar 2026 22:46:42 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "I got to talk with <a href=\"https://en.wikipedia.org/wiki/Mike_Masnick\">Mike Masnick</a>. I don't understand why he has a board seat at Bluesky and promotes it as a decentralized system. He's a highly credible reporter at TechDirt, but you can't be part of a company you cover and report on it with credibility. And it is not now and imho never will be a distributed system. I talked with him about this, at one of the virtual groups-of-six tables, but he didn't respond. I don't like it when Bluesky misleads users and they buy it, but as bad as that is, it is predictable. A credible journalist doing it, I can't comprehend that. I am open to being convinced, but I'm kind of an expert on this stuff, so it's really going to blow my mind if I'm wrong. ",
+                            "created": "Mon, 02 Mar 2026 22:50:40 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
