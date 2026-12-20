@@ -1,0 +1,69 @@
+{
+    "created": "2026-08-15T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2026/08/15",
+    "text": "August 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Thinking out loud on a Saturday morning",
+            "created": "Sat, 15 Aug 2026 14:01:29 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Tech is very competitive, I learned, even when you give your work away, which I have been doing for a couple of decades. Maybe even especially when you give it away. ",
+                    "created": "Sat, 15 Aug 2026 13:45:54 GMT",
+                    "image": "https://imgs.scripting.com/2026/08/15/bloggerCon.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I want to work with other people, and am always making <a href=\"https://daytona.scripting.com/search?q=%22working%20together%22\">invitations</a>. When I see a product that fits in with what I'm doing my first impulse is how do we connect them? This is one of the basic great things about computers and our networks. But there must be interop between people before there can be interop between products.",
+                    "created": "Sat, 15 Aug 2026 16:25:37 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Connecting two pieces of tech is mostly mathematics, code writing, not very much in the way of manufacturing, whereas in the physical world two train lines can cross each other but can't connect because they have different <a href=\"https://en.wikipedia.org/wiki/Track_gauge\">rail spacing</a>, or run on a different kind of fuel. In software if there's a huge difference like that you can make a software bridge, as they did with <a href=\"https://en.wikipedia.org/wiki/Internet_protocol_suite\">TCP/IP</a>, and it costs a little time to convert each request twice for each transaction, but that cost is pretty close to zero. ",
+                    "created": "Sat, 15 Aug 2026 14:17:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "That's what I want, <a href=\"https://daytona.scripting.com/search?q=%22working%20together%22\">working together</a>, but what I get instead is people want to be me. They want to take over the project I'm working on, which if they understood it from my point of view is always the most ridiculous choice possible because it is impossible. So many stories to go with this. One of the most puzzling was when one of my best friends signed up to do a development project with a developer who used to work for me. Long story, but when you come down to it, he wanted to be me, not work with me. ",
+                    "created": "Sat, 15 Aug 2026 14:02:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "But I didn't want to be <a href=\"https://en.wikipedia.org/wiki/Douglas_Engelbart\">Doug Engelbart</a> or <a href=\"https://en.wikipedia.org/wiki/Ted_Nelson\">Ted Nelson</a> though I learned from them. I certainly didn't want to be Bill Gates or Steve Jobs. I probably would have liked being <a href=\"https://en.wikipedia.org/wiki/Dennis_Ritchie\">Dennis Ritchie</a> or <a href=\"https://en.wikipedia.org/wiki/Ken_Thompson\">Ken Thompson</a>.  I have ideas of things that should be done that for some reason no one else sees. I start working and sometimes they take off. Then everyone writes business plans and boom, they start up and shortly thereafter they fail. This happened with \"RSS\". I was meeting with a lot of VCs, I wanted to start a company to build two-way RSS apps and content, as we had pioneered at UserLand. Seemed like a total no-brainer. I felt I had proven I had a clue. But they invested in hired programmers so the VCs could be the vision behind the products (I guess, I don't really know know why) instead of me. ",
+                    "created": "Sat, 15 Aug 2026 14:19:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I had a colleague at <a href=\"https://daytona.scripting.com/search?q=berkman\">Berkman</a> tell me to get out of the way because he was going to take over RSS. To this day people don't get why competing with RSS was counter-productive, assuming your goal is interop. When another friend tried to take over OPML, as I was promoting it at the time on my blog and going on a roadshow to answer questions and raise interest, I was so sick of the whole thing, he wasn't the only one, btw, I just stopped promoting it and poof like magic their ventures disappeared. If they had offered friendship and interop, which they didn't, it could have worked. One of these guys even tricked Harvard into hosting an OPML conference. They assumed everyone who repped open tech was legit. ",
+                    "created": "Sat, 15 Aug 2026 14:05:28 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The thing that really pissed me off is that while this was going on, people started writing about me, literally, grammatically, in the past tense. People whose accomplishments weren't that great imho. Look at sports and entertainment, how they celebrate those who made contributions to their arts, I wonder when tech will gain that level maturity. It's childish to not respect those whose work you build on. And btw, unlike sports players, while programmer's minds do eventually lose some brilliance for coding, because it relies so heavily on memory, I've experienced that myself -- our ability to create and set standards doesn't have an actual expiration date. If you want to keep creating at 40, 50, 60 even 70, you probably can.",
+                    "created": "Sat, 15 Aug 2026 14:08:00 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "My life has been full of all kinds of wonderful coincidences, at the exact moment I need it along comes Claude Code, and all of a sudden I can do much bigger projects than I ever could when I was in my 20s and 30s. Which I think is good, not just for me but for the whole thing. Because there are processes and concepts that belong in the toolkit of every developer that were squashed by Apple in the 90s  (I'm relearning this now as I'm working on getting Frontier running on Node.js) and now we have a chance to restore it to mostly running condition. Some features will be hard to make work, because of peculiarities in JavaScript. ",
+                    "created": "Sat, 15 Aug 2026 14:09:20 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Maybe as one of my last creative acts, I will try to hook up with a university to build bridges between generations that aren't specific to any timeframe, to making handing off a lifetime of work viable, and maybe the AI tools can facilitate that. Just thinking out loud on a Saturday morning. ",
+                    "created": "Sat, 15 Aug 2026 14:10:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW, I was talking about this with Doc Searls a couple of years ago and offered a name for the seminar series, The Exit Interview. This gave me a thought, when Berkman had their reunion a couple of summers ago, they did a long video interview with me to explain how we got all the stuff running there that we did. It was going back to Berkman, even though the building is gone (which I kind of like, that's how fast things change) that summed up what had gone wrong. We were off to a fantastic start with blogging, podcasting, politics and education -- we weren't just making software and creating standards, we were involving the creative people the new medium would enable. This is something you don't find often in the tech industry. Academic freedom can be a real thing.",
+                    "created": "Sat, 15 Aug 2026 14:10:33 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
