@@ -1,0 +1,7 @@
+{
+    "text": "Yesterday I wrote a <a href=\"http://scripting.com/2026/10/06/005559.html\">piece</a> about a Markdown-only browser, that worked nicely with HTTP. Maximally minimal. I got interested in what it would take to do this, and asked ChatGPT for a <a href=\"https://gist.github.com/scripting/c81461104f079b7a017802286853c4f1\">plan</a>. I definitely don't agree with all of it, forget about the other formats, we're only interested in Markdown. No frameworks, not \"try to avoid frameworks.\" None. Maximal simplicity for the code, make it easy to follow. No hidden bullshit. If you want to implement it, please do. Let me know if you have something to try.",
+    "created": "Wed, 07 Oct 2026 20:14:43 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2026/02/23/reallySimpleRavioli.png",
+    "flInCalendar": true
+}
