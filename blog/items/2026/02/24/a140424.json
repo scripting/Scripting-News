@@ -1,0 +1,41 @@
+{
+    "text": "Really Simple Languages from AI",
+    "created": "Tue, 24 Feb 2026 14:04:24 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "It took me a while to realize..",
+            "created": "Tue, 24 Feb 2026 14:05:26 GMT",
+            "flNumberedSubs": "true",
+            "subs": [
+                {
+                    "text": "Agents are server software. ",
+                    "created": "Tue, 24 Feb 2026 14:05:29 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The things you used to write in Node.js and before that PHP and Perl, and in my case Frontier.",
+                    "created": "Tue, 24 Feb 2026 14:05:52 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I had been trying to get ChatGPT to do exactly that for months.",
+                    "created": "Tue, 24 Feb 2026 14:05:31 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "We're going to spend a while reimplementing all our server software.",
+            "created": "Tue, 24 Feb 2026 14:06:20 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It would be super helpful if the whole thing could be packaged up so we can write our servers in English or whatever our preferred <i>Really Simple</i> Language is, and have it compiled to whatever internal language it likes, and not have to learn too much new jargon.",
+            "created": "Tue, 24 Feb 2026 14:06:23 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
