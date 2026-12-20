@@ -1,0 +1,6 @@
+{
+    "text": "In the process of debugging the outage I came across some old sites that I had more or less forgotten, like the <a href=\"http://scripting.com/code/xmlrpcdebugger/\">XML-RPC debugger</a>. I converted the reference release of <a href=\"https://xmlrpc.com/\">XML-RPC</a> from Frontier to Node.js. I needed to test the result so I took a bit of time to write something that could be easily configured to test various things. I also added a JSON version, which I took the opportunity to simplify. JSON and XML are more or less the same thing with different syntax.  ",
+    "created": "Tue, 15 Dec 2026 12:22:04 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
