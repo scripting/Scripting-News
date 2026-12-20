@@ -1,0 +1,29 @@
+{
+    "created": "2026-09-26T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "26",
+    "path": "2026/09/26",
+    "text": "September 26",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://groups.google.com/a/chromium.org/g/blink-dev/c/CxL4gYZeSJA/m/yNs4EsD5AQAJ?pli=1\">The bigco's really think they own the web</a>: \"XSLT v1.0, which all browsers adhere to, was standardized in 1999. In the meantime, XSLT has evolved to v2.0 and v3.0, adding features, and growing apart from the old version frozen into browsers. This lack of advancement, coupled with the rise of JavaScript libraries and frameworks that offer more flexible and powerful DOM manipulation, has led to a significant decline in the use of client-side XSLT. Its role within the web browser has been largely superseded by JavaScript-based technologies such as JSON+React.\" In other words we don't need these features for our sites so fuck off. ",
+            "created": "Sat, 26 Sep 2026 18:41:40 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2024/06/11/nakedJenToday.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "My Frontier-created Bluesky <a href=\"https://bluesky.feediverse.org/scripting.com/rss.xml\">RSS 2.0 feed</a> is up. It will be updated every night at 11PM Eastern, murphy-willing. One thing it has that the Bluesky-managed feeds don't, titles. Makes a big difference in how it <a href=\"https://imgs.scripting.com/2026/09/26/blueskyFeedsHaveNoTitle.png\">shows up</a> in a timeline. It's an easy fix. ",
+            "created": "Sat, 26 Sep 2026 16:08:07 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://this.how/frontier/screenshots.opml?permalink=20260826153054\">Screen shot</a> of the Apps table in Frontier. Most of the apps are very old, but we added two new ones this week, for Mastodon (shown) and Bluesky, added today. There's a lot of information in the screen shots, and when I see something like that in my travels, I'll try to call it out on the new site. ",
+            "created": "Sat, 26 Sep 2026 15:27:09 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
