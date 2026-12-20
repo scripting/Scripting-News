@@ -1,0 +1,38 @@
+{
+    "text": "Frontier observations in 2026",
+    "created": "Tue, 18 Aug 2026 14:17:07 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "As I've been writing test scripts for the Frontier project, I was finding omissions or mistakes one at a time. Finally I asked Claude to research this. Where are the holes you didn't fill as we were going along? The list is surprisingly long. Then I asked it to look at other things that were left unimplemented. There were lots.  ",
+            "created": "Tue, 18 Aug 2026 14:17:21 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Claude is not really at fault for any of this. The first goal we went for is write enough of Frontier so my <a href=\"https://daytona.scripting.com/search?q=nodeEditor\">nodeEditor</a> build scripts will run. Then it took on lots of other jobs. And all that time I never thought to ask \"what haven't we implemented, or stubbed up?\" Then I did, and was shocked at how many verbs there are. I had forgotten, I'm not sure I never even knew, because it's so easy to add a whole section to a verb set, and you only see the details if you expand the table.",
+            "created": "Tue, 18 Aug 2026 14:22:29 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I want to try to draw people who were serious Frontier developers in the 90s and 00s and beyond, because there are questions that have come up about what we should bring with us. I'll start with an example. Here's an outline of the <a href=\"https://drummer.land/?url=http://scripting.com/publicfolder/frontier/examples/tcpVerbList.opml\">system.verbs.builtins.tcp table</a>. The question is -- how much of this code should be brought across from the 90s to the 20s? Obviously the DNS verbs. There aren't many and we used them all the time. FTP verbs? Borderline. We don't use FTP very much these days. We had an IM table with verbs and drivers. I remember when Jake worked on this, but I don't think it got much beyond a demo. And the very lowest-level stream-oriented TCP verbs? Well tcp.httpClient needed them, in the 90s and it was the basis for all our HTML and RSS work, our first feed reader built on that code. But HTTP support built into Node.js is pretty great in 2026. We'd be foolish to do anything but call into it. That's one of the reasons I migrated to JavaScript in 2013. There are plenty of other examples like this, and my answer is generally we'll save them for last, and if no one asks about them, we'll retire them. Figure if a platform hasn't updated in 12 years, and doesn't run on any hardware anyone ships before this transition, we have less to worry about than normal. And if need be, we always can add them back at a future date.",
+            "created": "Tue, 18 Aug 2026 14:23:24 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Another example, until late last week Claude was arguing with me about the correct use of directions in the op.go verb. This is so incredbily well <a href=\"https://docserver.scripting.com/?verb=op.go\">documented</a>, over and over in so many <a href=\"https://docserver.scripting.com/drummer/about.opml#1633535984000\">places</a>. And it knew about all of them, yet it still thought its choices for directions made more sense. The question had already been answered in the mid-80s. ",
+            "created": "Tue, 18 Aug 2026 14:35:12 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It also thought it was a language that ran in the context of a Unix OS, like Python or PHP. Yes, it could be used that way, but all of its advantages based on integration of the database, language, verb set, runtime would be missing. It's an OS of its own that runs on many OSes, now it will run anywhere Electron runs, so in the future it will have access to everything, on the desktop and the server. You could even run a headless version, we tried that for a week or so and hated it. Too limited and too slow. ",
+            "created": "Tue, 18 Aug 2026 15:34:36 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'd like to get feedback from people with experience, and honestly people who are good to work with. :-)",
+            "created": "Tue, 18 Aug 2026 14:37:46 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
