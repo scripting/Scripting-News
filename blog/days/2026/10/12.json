@@ -1,0 +1,35 @@
+{
+    "created": "2026-10-12T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "12",
+    "path": "2026/10/12",
+    "text": "October 12",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://x.com/gruber/status/2109418123548074082\">Gruber is right</a>. The only way for the others to compete with Twitter is to start innovating. Get rid of the limits. The funny thing is Twitter, the dominant leader, is moving forward and getting rid of character limits, and introducing styles and links. They're acting like the little guy while the others, Bluesky, Mastodon, Threads, aren't doing anything to be more useful. That whole market is stuck in 2006 and the myth that 140 chars somehow was magic. It wasn't. It killed the web as a writer's platform. If you want to compete with Twitter, drop your proprietary protocols, hook up to the web standards, and peer with your competitors. I wouldn't be surprised if Twitter joined you. They have the same kind of competitive spirit that successful big companies have. It's time for their competitors to not win users through guilt, rather by providing a better service. Back in the day, we hated Microsoft's plan to suffocate the web, but we admired their tenacity and the way they kept the pressure on their competitors. We've had 20 years of stagnation in social networking. Time to stop being so sensitive. Bluesky made huge promises, and they aren't happening, and that was already <i>years</i> ago. Time for Plan B. I don't really care about the others, Masto isn't going to move and Threads? Wtf is that. Inbound and outbound RSS 2.0, is the way to go. And Markdown is the way you do <a href=\"https://textcasting.org/\">text</a>. This is what matters, you all are making something that's really simple so unbearably complicated. ",
+            "created": "Mon, 12 Oct 2026 22:15:26 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/03/26/reallySimpleNetwork.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I like the web for people, sites that live and grow, like people. 100 years from now you should feel the people who lived there.",
+            "created": "Mon, 12 Oct 2026 15:33:48 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm still on my sabatical from working with Claude re Frontier, but have now started working with Claude on FeedLand, and another project, not yet named, experimental, might never see the light of day. Yesterday I worked on FeedLand and have a fix for the problem that showed up in signing on to feedland.com. It's been sitting there for quite a while. I have some mostly small fixes in mind for FeedLand, that will allow it to hook into other apps more easily, esp via WebSockets, the mostly unexplored developer superpower. The difference is I'm going slowly and carefully. Everything in my system now is new. New computer, screen, and my main writing tool for code and docs -- Frontier. And I know the heavy lifting can be done by Claude. That is Claude's superpower. ",
+            "created": "Mon, 12 Oct 2026 14:13:30 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "In Manhattan, I lived on 57th St and Eighth Ave. Best location. The Columbus Circle subway station is under the building. Whole Foods a block away. Three Starbucks one block or less from the apartment (one was on 58th on the same block).  Central Park has a six mile bike-only road (at least that's how bikers view it) and down the hill there's a much longer path along the Hudson River. Everywhere you look, a skyscraper is going up. Two were visible from my 50th floor window. New York is an amazing city because it can start up a huge gravity-defying construction project with almost no impact on the surrounding area. If I didn't know where to look I'd never see it. One of the biggest industries in the city is building the city. It's never finished. That's the way good software is too. And we just got a whole new tool for software construction, and it's like nothing we've ever had before. ",
+            "created": "Mon, 12 Oct 2026 14:18:04 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
