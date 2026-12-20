@@ -1,0 +1,6 @@
+{
+    "text": "<a href=\"https://johnjohnston.info/blog/watching-wordland-demo-2026/\">John Johnston</a>, a longtime friend of UserLand and my newer products, asks how WordLand connects with FeedLand. Two ways. 1. FeedLand has an API, still working on it, but it will be public. 2. FeedLand has an outbound <a href=\"https://github.com/scripting/feedlandSocket\">websockets interface</a>, which is already public, so any can use it as their feed reader, and get notice of new items and updates to existing items as soon as FeedLand has the info. And if the site uses rssCloud, as WordPress does and has since 2009, the notices are instantaneous. So to the extent people thought RSS is a slow protocol, it's not. It runs at the speed of the internet. And FeedLand is all about RSS, as you know. ",
+    "created": "Sat, 10 Jan 2026 21:44:55 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
