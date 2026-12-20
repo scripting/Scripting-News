@@ -1,0 +1,6 @@
+{
+    "text": "Apparently Substack does not implement <a href=\"https://en.wikipedia.org/wiki/Model_Context_Protocol\">MCP</a>, which is basically the <a href=\"https://en.wikipedia.org/wiki/XML-RPC\">XML-RPC</a> of AI. According to <a href=\"https://chatgpt.com/share/69f4aae0-1778-83ea-bf7a-9986cbb4e7e5\">ChatGPT</a> they have a limited API that some independent developers have bridged to MCP. But as you would expect from a tight silo like Substack, the API lets you read but not write. They want you to use their editor, what they don't want is to be one of 20 distributors of your writing. They want an exclusive and they get it. ",
+    "created": "Fri, 01 May 2026 13:20:10 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
