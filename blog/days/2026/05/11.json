@@ -1,0 +1,82 @@
+{
+    "created": "2026-05-11T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "11",
+    "path": "2026/05/11",
+    "text": "May 11",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Members of the WordPress community. Monday morning is a good time to check out <a href=\"https://wp.feedland.org/\">WordPress News</a> via FeedLand at <a href=\"https://wp.feedland.org/\">wp.feedland.org</a>. You can also subscribe to the <a href=\"https://feedland.social/opml?screenname=davewiner&catname=wordpress\">list of feeds</a> this site follows in your own feed reader, and if you have a WordPress news site, please post the URL <a href=\"https://github.com/scripting/Scripting-News/issues/353\">here</a> so we can send readers to <i>your blog</i> too. I think there are a lot of would-be bloggers out there that need a slight kick in the pants to get going. I'm happy to provide readers if you provide the ideas. There's a lot of power in WordPress that no one knows about. Let's help other users and developers find the good stuff. If you have questions or suggestions, here's a <a href=\"https://github.com/scripting/Scripting-News/issues/353\">new thread on GitHub</a>. ",
+            "created": "Mon, 11 May 2026 13:14:33 GMT",
+            "image": "https://imgs.scripting.com/2024/03/23/blogrollMan.png",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "It would be great if <a href=\"https://github.com/scripting/Scripting-News/issues/347#issuecomment-3651465931\">Beeper supported RSS</a> in and out. It would help encourage other messaging services to do the same, and all of a sudden we'd have lots of easy interop instead of lots of really iffy interop. If they want to do it, I'd help, for free. Just to help things flow better on the messaging web, because we reallllly need help there. ",
+            "created": "Mon, 11 May 2026 13:17:33 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Realtime Claude still evading me!",
+            "created": "Mon, 11 May 2026 14:44:53 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "A while back I was asking Claude (privately) if we could have it monitoring the messages posted to an app I'm working on. I wanted it to save them in a certain way, have it watch for messages that begin with //claude and maybe act on them somehow. I mostly just wanted to see if I could create a pipe and what its limits would be. ",
+                    "created": "Mon, 11 May 2026 14:31:17 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I asked what the max frequency is and was told it was 1 minute, meaning it would start a thread running Claude that would initialize, and it would read the file, and if there were any new items, it would process them, and then it would shut down. Barely enough to be useful, where we live we like notification within a second, but I went ahead, at least it'll be a thought-provoking demo. ",
+                    "created": "Mon, 11 May 2026 14:45:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So I wrote the software. Not much to it, a Node app that's hooked up to <a href=\"https://github.com/scripting/feedlandSocket\">FeedlandSocket</a>, and when it sees a message from me, it appends it to a <a href=\"https://jsonlines.org/\">JSONL</a> file that Claude is watching. At most one minute later it wakes up and sees the new stuff and acts on it.",
+                    "created": "Mon, 11 May 2026 14:46:09 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So I'm right there, it's all working, the JSONL file is being saved in a public place, and when I ask it to start listening to my JSONL messages I learn that the max frequency is <i>one hour,</i> rendering my work useless. This has happened before, btw. ",
+                    "created": "Mon, 11 May 2026 14:46:47 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I asked what about all the \"agentic\" stuff they hype so much, how do I do that?? I can't?? What?? Somehow I have trouble believing they're <i>all</i> telling such a big lie. I wonder if Claude understands its own architecture. ",
+                    "created": "Mon, 11 May 2026 14:47:36 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Dave: \"What is all this hype about agentic stuff. Every time I try to do something I hit a wall like this.\"",
+                    "created": "Mon, 11 May 2026 14:49:29 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Claude: \"The pitch is 'agents that run on their own'; the reality you just hit is a one-hour floor on the only scheduling path the tooling actually exposes. That's not agency, that's a batch job with extra steps. The honest read: the cloud-side scheduler is built around long-running, infrequent tasks (digest emails, nightly reports) because each run spins up a fresh sandboxed session, which is expensive. Anything that wants to react quickly to a stream of incoming items -- which is what your app actually is -- doesn't fit that model. A plain local cron on some server running every minute would do the job today and cost nothing.\"",
+                    "created": "Mon, 11 May 2026 14:49:37 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I edited Claude's response so as not to not reveal code names for products. ;-)",
+                    "created": "Mon, 11 May 2026 14:49:29 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "A silver lining -- I had never heard of <a href=\"https://jsonlines.org/\">JSONL</a>, but it sounds pretty useful, so if I can't hook up to Claude realtime, now -- I can start using JSONL, which I wll. ",
+                    "created": "Mon, 11 May 2026 14:56:11 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Comments, stories, suggestions -- <a href=\"https://github.com/scripting/Scripting-News/issues/354\">here</a>.",
+                    "created": "Mon, 11 May 2026 15:07:58 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
