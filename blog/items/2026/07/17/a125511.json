@@ -1,0 +1,7 @@
+{
+    "text": "In my experience in software development, it's good to start small with something useful, learn how it works before adding big new features. That's the basic principle of bootstrapping. I thought that Mastodon, for example, took on too big a job. Same thing for the protocol behind it, ActivityPub. If you go all the way to the end before implementing and using, you miss the target, in performance and usability, that's what I think happened there. They felt they had to do everything Twitter does. I would have gone down a different path, go back to the beginning, and at every step think if there might not be a better direction to evolve in. It was about <a href=\"https://joinmastodon.org/about?utm_source=chatgpt.com\">ten years after</a> Twitter launched that they started work on Masto. Imho they should have zigged where Twitter zagged in defining what a post is. Twitter put excessive limits on writing, of course is one of the big reasons I started \"rss.chat\" -- to go down a different path there. What if the social web <i>didn't</i> limit text? That <a href=\"https://textcasting.org/\">assumption</a> is baked into the core of rss.chat. I will consider this project a raging success if it causes Mastodon to get serious about supporting full web text. ",
+    "created": "Fri, 17 Jul 2026 12:55:11 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2022/12/23/masto.png",
+    "flInCalendar": true
+}
