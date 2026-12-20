@@ -1,0 +1,6 @@
+{
+    "text": "The source code for my <a href=\"https://github.com/scripting/podcastBuilder/\">podcast builder</a> app is <a href=\"https://github.com/scripting/podcastBuilder/\">open source</a>. Of course I use my outliner to edit the <a href=\"https://github.com/scripting/podcastBuilder/blob/main/examples/scripting/podcast.opml\">OPML file</a> for the podcast text and link in the enclosure. I recommend <a href=\"https://drummer.land/?url=https://raw.githubusercontent.com/scripting/podcastBuilder/refs/heads/main/examples/scripting/podcast.opml\">opening</a> it in Drummer. To see how the atts work, click on the suitcase icon with the cursor on the main head for each episode. The new att is enclosure, which is the URL of the audio for the podcast. Drummer automatically fills in the length and type. ",
+    "created": "Sun, 29 Mar 2026 13:56:38 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
