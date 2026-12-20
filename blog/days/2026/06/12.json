@@ -1,0 +1,160 @@
+{
+    "created": "2026-06-12T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "12",
+    "path": "2026/06/12",
+    "text": "June 12",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I want to keep my podcast subscriptions in a single OPML file so I can subscribe in three different clients using the same list.",
+            "created": "Fri, 12 Jun 2026 15:25:35 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Gift articles via Mastodon",
+            "created": "Fri, 12 Jun 2026 23:18:37 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "There's an <a href=\"https://tomkahe.com/@GiftArticles\">account</a> on Mastodon containing a flow of gift articles. ",
+                    "created": "Fri, 12 Jun 2026 23:18:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Because Mastodon supports outbound RSS, you can subscribe to it in any RSS reader.",
+                    "created": "Fri, 12 Jun 2026 23:19:16 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "But the RSS is not very good. Have a <a href=\"https://tomkahe.com/@GiftArticles.rss\">look</a>. ",
+                    "created": "Fri, 12 Jun 2026 23:19:34 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So I built a little app in my new scripting language, with the help of Claude, and boom now I can read the output of the mangled feed.",
+                    "created": "Fri, 12 Jun 2026 23:20:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I don't know what is responsible, probably has something to do with the account, and something to do with how Mastodon. But the information <i>is</i> being communicated. ",
+                    "created": "Fri, 12 Jun 2026 23:20:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://giftarticles.feedland.org/\">https://giftarticles.feedland.org/</a>",
+                    "created": "Fri, 12 Jun 2026 23:21:31 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is not finished, it needs some css and the normal structure of an HTML page. We will come back to it. ",
+                    "created": "Fri, 12 Jun 2026 23:22:00 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Using AI to sort out the noise",
+            "created": "Fri, 12 Jun 2026 14:36:41 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I am using Claude Code to create a toolset that makes it easy to write internet scripts at the same high level as Frontier. ",
+                    "created": "Fri, 12 Jun 2026 14:12:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I was looking for a little project it could do, and came up with this. ",
+                    "created": "Fri, 12 Jun 2026 14:37:41 GMT",
+                    "subs": [
+                        {
+                            "text": "I like Wikipedia, but I know it has trouble with transparency. In areas I know well I see one-sided articles that even include ads for products that totally don't belong there. Having an open system like that makes this kind of abuse impossible to manage, there's no one to do it. Esp in web standards, where people create fame for themselves basically by editing those pages, it can get really egregious. Here's a place where AI can help, it has an amazing ability to somehow sort out the truth amidst all the fighting. ",
+                            "created": "Fri, 12 Jun 2026 14:37:46 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I put together an app with the help of Claude that takes the name of a place, person or thing, and publishes a page on a static site. Each article has a date in its path, so it represents what was known about the item at the time it appeared on my blog. ",
+                    "created": "Fri, 12 Jun 2026 14:37:59 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It needs more development, like a template that says what it is, etc. ",
+                    "created": "Fri, 12 Jun 2026 14:38:35 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "For nerds, this is what the <a href=\"https://gist.github.com/scripting/1897c81d0c61536228de5bdc0e7d7c9a\">script looks like</a>, it's written in a more debugged version of the scripting language built into Drummer. Claude is good at that kind of work! There's no limit on the amount of complexity it can manage, and there's a lot of that in designing and implementing languages. ",
+                    "created": "Fri, 12 Jun 2026 14:38:48 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And here's an <a href=\"https://library.scripting.com/2026/06/12/upton-sinclair.md\">example</a> of the type of page it generates. ",
+                    "created": "Fri, 12 Jun 2026 14:38:56 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Tech industry suckage, part 2297",
+            "created": "Fri, 12 Jun 2026 13:40:03 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "One of the things that sucks about the tech industry is that the assumption is that creative work is done by employees. Imagine if music or movies worked like that. ",
+                    "created": "Fri, 12 Jun 2026 13:40:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And the employees will resist the company working with individual outsiders, the equiv of musicians in this area.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you know anything about my career imagine what a barrier this has been. Their first inclination when they see an individual or small company doing what they think they should do is -- this -- CRUSH.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's hard to escape this. <a href=\"https://library.scripting.com/2026/06/12/upton-sinclair.md\">Upton Sinclair</a> <a href=\"https://www.goodreads.com/quotes/21810-it-is-difficult-to-get-a-man-to-understand-something\">said</a> --“It is difficult to get a man to understand something, when his salary depends on his not understanding it.”",
+                    "created": "Fri, 12 Jun 2026 13:46:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you go to your boss and say Dave says we should improve what we do with RSS, and not invest in AT Proto compatibility or wait until there's some functionality on their side of the API. You're helping the competition to add more vapor to their vaporware. How is that consistent with your strategy, and btw what <i>is</i> your strategy?",
+                    "created": "Fri, 12 Jun 2026 13:46:48 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This has actually happened. And before it many years ago Microsoft unilaterally changed the logo for \"RSS\". They had the courtesy to give me a heads up, and I told them it wasn't theirs to change and a lot of thought had gone into the one we had, and the one they want to use looks like every other internet logo. They let me finish my sentence and went on with other parts of the presentation.",
+                    "created": "Fri, 12 Jun 2026 13:48:03 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Lots of other examples. It's very rare when they <i>don't</i> try to erase your work at Big Companies (or BigCo's).",
+                    "created": "Fri, 12 Jun 2026 13:48:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The problem is this -- the web needs individual developers to survive and grow. The fact that we've been suppressed by the the BigCo's has meant we haven't built out the web the way we could have if we understood that tech is more than a business model for VCs. Other creative areas managed to get past this, why didn't tech? And can we change that? I want to. ",
+                    "created": "Fri, 12 Jun 2026 13:48:49 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If one of the Big Companies decided they want a real ecosystem for an internet-level standard, and hopefully have a product with lots of users that supports it, and if it's an area I know, i'm up for at least talking about how to get an open dev community growing around it. ",
+                    "created": "Fri, 12 Jun 2026 13:49:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: I wrote this <a href=\"https://x.com/davewiner/status/2065429059421475253\">on EMX</a> and decided it also should be here. ",
+                    "created": "Fri, 12 Jun 2026 13:54:27 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
