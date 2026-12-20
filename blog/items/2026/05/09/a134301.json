@@ -1,0 +1,33 @@
+{
+    "text": "Performance work on FeedLand",
+    "created": "Sat, 09 May 2026 13:43:01 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "Just spent a couple of days working with FeedLand in Claude Code. I want to do some work on features, but first, we're looking at performance issues. There had been a longtime problem with categories that didn't have many feeds that were viewed through the news pages. Examples, the podcasts category, or the NYT category. ",
+            "created": "Sat, 09 May 2026 13:39:46 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "You can test it yourself. I was using the categories in <a href=\"https://feedland.org/?river=true&screenname=scripting\">news page</a> on feedland.org for the test.",
+            "created": "Sat, 09 May 2026 13:43:43 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "When I checked, on feedland.org all my categories on the news page displayed slowly except for All, which we had put an optimization in for in October 2025. So I worked with Claude on this yesterday, did a set of tests, and realized that the optimization we did last year, made categories with very few feeds much slower. So we put in an exception, installed the new software on feedland.org and I'm happy to report that all my tabs are fast now.",
+            "created": "Sat, 09 May 2026 13:43:37 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Now all the tabs are fast enough. I'd always like them to be faster, but all load in less than 2 seconds, most in less than 1. ",
+            "created": "Sat, 09 May 2026 13:43:43 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "The new version is not installed on feedland.com or feedland.social yet. ",
+            "created": "Sat, 09 May 2026 13:49:05 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
