@@ -1,0 +1,41 @@
+{
+    "created": "2026-09-18T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "18",
+    "path": "2026/09/18",
+    "text": "September 18",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I'm doing a difficult corner-turn today. I have Atlantis running on my old machine, the one that's still running the very old version of MacOS so I could keep running Frontier there. Yesterday I did my first attempt to move that to my new MacBook, running the latest OS. And it took a while to copy all the files, and get it right, I had to format the drive on the new machine, not the old one. And once it was all running, I realized I was running an old version of frontier.root. This is more complicated here because the root files are loaded into an SQL database. And something went wrong there. Not exactly where I wanted to be, but not surprising either. Taking lots of snapshots. One thing I don't want to happen, to be without my latest work. Knock wood. Praise Murphy. Knicks in 5.",
+            "created": "Fri, 18 Sep 2026 12:58:36 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/09/09/weedWhacker.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I want to develop a <a href=\"https://daytona.scripting.com/search?q=%22scriptable%20apps%22\">scripting interface</a> for Mastodon from Frontier. I need a test account for us to use. I have applied at two public Mastodon hosts and answered the question honestly, I want to use it to test a new scripting system, probably doesn't sound too warm and fuzzy. ",
+            "created": "Fri, 18 Sep 2026 23:59:55 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://bsky.app/profile/scripting.com/post/3mvs2hcaodk2f\">Bluesky</a>: \"Meanwhile there are serious security issues that are covered up by this hype. I’m using this tech every day, unlike the reporters, and as often happens they’re chasing the wrong story.\"",
+            "created": "Fri, 18 Sep 2026 14:06:16 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Data centers are like gas stations, but because the pumps work at the speed of light, you can put them anywhere on earth.",
+            "created": "Fri, 18 Sep 2026 13:02:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "A new snarky slogan: Knicks in 5.",
+            "created": "Fri, 18 Sep 2026 13:04:42 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
