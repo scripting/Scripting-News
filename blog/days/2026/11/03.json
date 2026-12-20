@@ -1,0 +1,34 @@
+{
+    "created": "2026-11-03T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "03",
+    "path": "2026/11/03",
+    "text": "November 03",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Frontier's debugger is back",
+            "created": "Tue, 03 Nov 2026 17:21:09 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "The Frontier debugger now works in Atlantis, the version of Frontier that runs on modern systems, the one I have been using for everyday work for a month or so. ",
+                    "created": "Tue, 03 Nov 2026 17:21:13 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I write software in the debugger, testing each addition after writing it, to see that the input produces the expected output. I also use it to see why code that has worked for 10 years now doesn't produce the expected result, ie debugging.   ",
+                    "created": "Tue, 03 Nov 2026 17:34:33 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "A UserTalk script, stopped at a breakpoint. Full size <a href=\"https://imgs.scripting.com/2026/11/03/debugtestfullsize.png\">screen shot</a>. ",
+                    "created": "Tue, 03 Nov 2026 17:32:58 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/11/03/debugtest.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
