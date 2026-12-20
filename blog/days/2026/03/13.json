@@ -1,0 +1,54 @@
+{
+    "created": "2026-03-13T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "13",
+    "path": "2026/03/13",
+    "text": "March 13",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<i>Coder</i> is derogatory term btw, as if our work was like a telegram coder, but it's understandable I guess because all the lay people see is us typing on a computer and being grouchy when they interrupt our train of thought. Coder is analogous to calling a chef a chopper. You have to understand the activity you're proposing that AI is replacing. And I find all the discussions about art very harmful -- because AI opens up graphic art to people who never thought they could do it. I bet you some absolutely fantastic artists are blossoming right now. Calling it <a href=\"https://daytona.scripting.com/search?q=%22wordle%20kitty%22\">slop</a> is just as disrespectful as calling art expressed in software \"code.\" BTW they said the same bullshit about bloggers and we know how that turned out. ",
+            "created": "Fri, 13 Mar 2026 13:52:40 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2024/09/10/kittyStamp.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I gotta say some days I start with a lot on my mind and am driven to write. This is one of those days. Maybe I'm inspired by the <a href=\"https://imgs.scripting.com/2026/03/13/mattsTorrent.png\">torrent</a> of posts by my blogger friend <a href=\"https://ma.tt/\">ma.tt</a>. Blogging can be a solitary thing or a relative thing. When you blog about something I have something to say about, I write on my blog and link back to yours, that's relative. The problem with comments in the old blogging world is that my comment resides on your blog. No more of that. I want equal stature for all writing, your comment should appear on your blog, yet still be easy to find from the other person's blog (and this is very important) with their support, it has to be something they want their readers to see. Otherwise the comment is still on your blog where your readers can see it. ",
+            "created": "Fri, 13 Mar 2026 13:56:33 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "24 years ago I had life-saving heart surgery. The treatment was not available to my grandmother who had the genes from which I inherited the condition. She died very young, but that was normal in her time, there was no treatment for this kind of disease beyond, don't exert yourself too much for the rest of your (short) life. Do you think heart surgeons are <i>less</i> useful now that we've had such amazing innovation in one freaking lifetime? Right now we're just beginning to discover new ways AI gives us the same kind of new power that bypass surgery gave to surgeons.",
+            "created": "Fri, 13 Mar 2026 13:47:10 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If we can get the web to come back, <a href=\"http://scripting.com/\">Scripting News</a> could have new relevance. The age of the silo really hurt my rep. But I think people will ultimately appreciate that I never turned by back on the web. It was either the web or the highway as far as I was concerned. I've already lived under the thumb of a corporate platform vendor. I'd rather give up than try it again. And by the web coming back, I mean when products are <i>expected</i> to interop, the way podcast clients interop. I don't care if they're forced to do it, or do it willfully, with gusto -- but I know and so do people who tried to develop on owned platforms know, that it just doesn't work if there's a BigCo in charge of your destiny. There's always an acquisition or reorg just around the corner that sacrifices your future, often for no reason other than they don't care. ",
+            "created": "Fri, 13 Mar 2026 12:59:00 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/04/15/mrNatural.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "As you know Jake Savin is getting Frontier to run on current Linux and Mac OS systems. Today he posted a wonderful <a href=\"https://imgs.scripting.com/2026/03/13/itWorked.png\">screen shot</a>. It's how Frontier's built-in web server says \"hello world.\"",
+            "created": "Fri, 13 Mar 2026 13:32:09 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We're still fixing problems created by the switch to https on the web. Reported a problem <a href=\"http://scripting.com/2026/03/12/183605.html\">yesterday</a>, was surprised to find an inconsistency in the way WordPress represents guids in its RSS feed for a post and in the API. This morning I posted <a href=\"https://github.com/Automattic/wp-calypso/issues/109266\">an issue</a> on the WordPress repo on GitHub. I don't think they can fix either approach without breakage, so they probably have to leave it as-is. I updated wpIdentity package to normalize guids it gets from the API to lowercase, so even if they change the implementation my software won't break. Another reason we're still paying for what Google decided we needed. What we <i>don't</i> need -- BigCo's f-ing with the f-ing web. ",
+            "created": "Fri, 13 Mar 2026 12:50:01 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Happy Friday The 13th! ;-) ",
+            "created": "Fri, 13 Mar 2026 12:49:36 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
