@@ -1,0 +1,50 @@
+{
+    "created": "2026-06-23T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "23",
+    "path": "2026/06/23",
+    "text": "June 23",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I took a screen shot of this <a href=\"http://scripting.com/2026/06/23/150827.html\">post</a>, gave it to Claude, asked it to write a short paragraph summary. Then I asked it to rewrite with using no more than 300 chars, the limit on Bluesky. Now I can post the summary there, but I won't, at the moment of truth I had to disclose this wasn't written by me, and it was 290 chars and there wasn't enough room for that. And here's a <a href=\"https://imgs.scripting.com/2026/06/23/claudeConversation.png\">screen shot</a> of the conversation with Claude.",
+            "created": "Tue, 23 Jun 2026 15:36:30 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The shape of the next world",
+            "created": "Tue, 23 Jun 2026 15:08:27 GMT",
+            "type": "outline",
+            "description": "There should be a million readers, and they all read the same content flows. ",
+            "subs": [
+                {
+                    "text": "There was a long <a href=\"https://bsky.app/profile/bsky.app/post/3movpwtbjgs2d\">discussion</a> last night on Bluesky about whether twitter-like apps should show blog posts in addition to tweet-size things. Should it have a character limit, allow titles, links, bold, italic, editing, enclosures, markdown, etc? This is a permathread, it's been going since 2006. I didn't contribute, because there are no new ideas at this point, except this -- there are readers and writers and they have different needs. ",
+                    "created": "Tue, 23 Jun 2026 15:01:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "As a reader sometimes I want a concise intro to the idea and I'll decide if I want to read more.",
+                    "created": "Tue, 23 Jun 2026 15:19:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "As a writer, I want to write in one place, and broadcast it out the world, and let their reading app decide for them if this is something they want to read based on whether it has a title, is over 300 chars, has links or uses styling, or if the writer doesn't disclaim editing, and the reader doesn't like editing. ",
+                    "created": "Tue, 23 Jun 2026 15:19:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We can do a lot better than the hard restrictions our reading environments force on us. It's now 20 years since the inception of Twitter, I think we know enough now to try out some new approaches. There should be a million readers, and they all read the same content flows. They can look at a post and see if it meets the reader's limits, and only show it if it does. If a post has a title and we don't want posts with titles, don't show it. Then writers could all use exactly the writing tools we like, and it wouldn't matter where you read it.",
+                    "created": "Tue, 23 Jun 2026 15:20:28 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This route has always been there, but now I think people will be open to trying out some new ideas. ",
+                    "created": "Tue, 23 Jun 2026 15:22:12 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
