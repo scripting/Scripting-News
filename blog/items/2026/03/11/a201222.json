@@ -1,0 +1,27 @@
+{
+    "text": "Claude Code notes",
+    "created": "Wed, 11 Mar 2026 20:12:22 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "Yesterday, I put another couple of hours in my from-scratch right-sized <a href=\"http://scripting.com/2026/03/09/140858.html#a132359\">Claude project</a>. I decided we should switch from a browser-based app with no server component to a Node.js app with a browser-based UI. I felt it would be substantially easier to develop as a server app, and would more easily be enhanced with a SQL database running behind it. So I learned how to do that with Claude Code. had to slap its wrist when it tried, twice, to look at and change code outside of the freaking sandbox. I was promised it never would do that. I have the server running in PagePark, which has a built-in Heroku-like system I wrote a few years ago so I could manage all my apps from a CLI app, on Unix at Digital Ocean. Then we created a nice UI running in the browser. Two hours. And how did it make me feel? <a href=\"https://mindbomb.org/\">Mind bomb</a>!",
+            "created": "Wed, 11 Mar 2026 13:03:49 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/06/04/curly.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "An important best practice is to always start fresh threads by asking the old thread to prepare a handoff.md file that I can give to the next one, so we don't have to always start over. It takes some getting used to because coding doesn't work that way. Everything about your app is in three classes, CSS, JavaScript and HTML. There's also package.json for server apps. And I always have a worknotes.md file for every project. And that's it, the runtime isn't like Claude or ChatGPT. You have to get practiced at starting fresh threads because there's only so much data the app can store for your project. Somehow having the handoff.md doc it effectively does garbage collection? And there are limits to what the \"make me a handoff\" can do for you, it does forget things between threads. I don't understand how people with large projects don't go completely crazy. ",
+            "created": "Wed, 11 Mar 2026 14:33:56 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "It is incredibly stubborn at insisting on giving you orders or deciding for itself what it will do. According to these AI's the human will isn't important, I couldn't possibly have arrived in the chat with a goal. I am blown away by what I can do, but I absolutely hate how these bots try to dominate, always, and never remembers. There should be a macro for: \"I will tell you what to do.\" ",
+            "created": "Wed, 11 Mar 2026 15:04:36 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
