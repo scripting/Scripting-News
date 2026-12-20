@@ -1,0 +1,7 @@
+{
+    "text": "I put another couple of hours in my from-scratch right-sized <a href=\"http://scripting.com/2026/03/09/140858.html#a132359\">Claude project</a>. I decided we should switch from a browser-based app with no server component to a Node.js app with a browser-based UI. I felt it would be substantially easier to develop as a server app, and would more easily be enhanced with a SQL database running behind it. So I learned how to do that with Claude Code. had to slap its wrist when it tried, twice, to look at and change code outside of the freaking sandbox. I was promised it never would do that. I have the server running in PagePark, which has a built-in Heroku-like system I wrote a few years ago so I could manage all my apps from a CLI app, on Unix at Digital Ocean. Then we created a nice UI running in the browser. Two hours. And how did it make me feel? <a href=\"https://mindbomb.org/\">Mind bomb</a>!",
+    "created": "Wed, 11 Mar 2026 13:03:49 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2025/06/04/curly.png",
+    "flInCalendar": true
+}
