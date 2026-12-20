@@ -1,0 +1,7 @@
+{
+    "text": "We now have docs  for <a href=\"https://github.com/scripting/bonBon/blob/main/docs/stylesheets.md\">stylesheets</a> and <a href=\"https://github.com/scripting/bonBon/blob/main/docs/handlers.md\">page handlers</a>. We've been saying all along that the reader has control over appearance and code, and this is how that works. Stylesheets are CSS. You can choose a stylesheet from the <a href=\"https://imgs.scripting.com/2026/11/24/popup.png\">popup</a> dialog. The change is reflected immediately in the document you're reading. You can download and install stylesheets by copying them into the <i>stylesheets</i> folder. The <i>handlers</i> folder contains JavaScript functions that handle how various file types are rendered in BonBon. We include handlers for .js and .json. They run in a sandbox, so they can't read or change files on your local system, or access the network. All of this is fully explained in docs in the BonBon repo. ",
+    "created": "Tue, 24 Nov 2026 18:45:59 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2026/11/06/bonbon.png",
+    "flInCalendar": true
+}
