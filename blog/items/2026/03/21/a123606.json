@@ -1,0 +1,39 @@
+{
+    "text": "If I were CEO of Bluesky",
+    "created": "Sat, 21 Mar 2026 12:36:06 GMT",
+    "type": "outline",
+    "description": "The web was made for small companies like Bluesky.",
+    "subs": [
+        {
+            "text": "I've written a bunch of pieces with this premise, what if I were <a href=\"http://scripting.com/davenet/1996/01/08/gottabearetha.html\">CEO of Apple</a> being the first, in January 1996, before Steve Jobs returned. This time I'm writing as if I were CEO of Bluesky, a company that just got a new interim CEO, <a href=\"https://daytona.scripting.com/search?q=%22Toni%20Schneider%22\">Toni Schneider</a>, formerly of Automattic, the company behind WordPress. This started as a comment in reply to <a href=\"https://mastodon.social/@cdevroe/116266257310730889\">Colin Devroe on Mastodon</a>, but quickly exceeded its 500 character limit. And no doubt I will expand on it over the course of the day. ",
+            "created": "Sat, 21 Mar 2026 12:36:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's the issue. AT Proto is proposing to be a better web than the collection of standards that make up the web in 2026, starting with HTTP and HTML and DNS and including Markdown, WebSockets, MP3 and RSS and probably a few others. Maybe they can come up with something better organized and with more consistent interfaces. But the web doesn't work that way. Once it embraces a method of doing something, it goes on, and doesn't reconsider. It's exactly like evolution in the natural world. ",
+            "created": "Sat, 21 Mar 2026 13:34:09 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Example: RSS was a deeply entrenched competitor when Atom came along, intending to do everything RSS did but do it differently and better. It did get some support and still does to this day, but the differences are flattened out, most feed-reading software doesn't know if the news came from RSS or Atom, the distinction is buried in low-level code.",
+            "created": "Sat, 21 Mar 2026 12:37:54 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you were to look at the size of the developer base for the web, it would be clear how steep a hill AT Proto has to climb, and why? What's in it for Bluesky except satisfaction of ego? Not a good business proposition for a startup. ",
+            "created": "Sat, 21 Mar 2026 12:39:56 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "But they can't abandon the developers who made a bet on AT Proto, so they should give it to a standards body, work with them, but at the same time work on interop with products like WordPress and support inbound and outbound RSS. Markdown would be nice too. Get rid of the character limit and support links, styling, enclosures (for podcasting) and make their posts editable. In other words they have some catching up to do re the web. That's where their leadership would be welcome instead of questioned. ",
+            "created": "Sat, 21 Mar 2026 12:40:27 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://mastodon.social/@cdevroe/116266257310730889\">Colin</a>, I don't think they should do it for you and me, they should do it as an investment in <i>their</i> future. Get in the game. The idea of creating something that stands alone is imho very un-web, and not differentiated from their competition. The web was made for small companies like Bluesky. Trying to act like a giant in a way even the biggest giants wouldn't work is not a formula for success. I think Toni and Matt would understand this.",
+            "created": "Sat, 21 Mar 2026 12:41:01 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
