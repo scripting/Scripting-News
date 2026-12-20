@@ -1,0 +1,69 @@
+{
+    "created": "2026-01-18T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "18",
+    "path": "2026/01/18",
+    "text": "January 18",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I've been trying to stay out of politics here lately (did you notice), but I don't get how Americans, no matter who they voted for, can watch what's happening in Minneapolis and not feel like we have to protect the people there from the thugs who are attacking them. And of course that's exactly how we're supposed to feel. I watched a video of a woman, a disabled army veteran, being dragged from her car by the ICEs, and hearing cop car sirens in the background, imagining, hoping -- they were coming to stop the attack. We never did find out. How can you stand for this if you're an American. Forget about Democrats or Republicans, what about you? Where did you learn to ignore the feelings you must have when you see people, fellow human beings, attacked with such cruelty? Snap out of it, if you have any empathy left, or any love for our country. Tell your representatives to step in and stop this, and no excuses, Democrat or Republican, I don't care.",
+            "created": "Sun, 18 Jan 2026 18:03:28 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2020/11/26/uncleSam.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Why now? Because there are probably still enough in the military who believe in the rule of law and will obey an act of Congress. ",
+            "created": "Sun, 18 Jan 2026 18:14:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "XML-RPC links from 2019",
+            "created": "Sun, 18 Jan 2026 15:41:52 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "In 2019, I did an overhaul of XML-RPC, and created a reference implementation in JavaScript, both client and server (Node.js). ",
+                    "created": "Sat, 17 Jan 2026 16:24:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The missing links from <a href=\"https://shownotes.scripting.com/scripting/2026/01/17/howXmlrpcStartedUp.html\">yesterday's podcast</a>.",
+                    "created": "Sun, 18 Jan 2026 15:44:03 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "XML-RPC <a href=\"https://xmlrpc.com/\">website</a>. ",
+                            "created": "Sat, 17 Jan 2026 16:23:54 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "XML-RPC <a href=\"https://github.com/scripting/xml-rpc\">GitHub repo</a>.",
+                            "created": "Sat, 17 Jan 2026 16:24:19 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://github.com/scripting/xml-rpc\">JavaScript</a> reference implementation.",
+                            "created": "Sun, 18 Jan 2026 15:44:38 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "New <a href=\"https://xmlrpc.com/docs/xml-rpc-in-json.md\">JSON encoding</a>.",
+                            "created": "Sat, 17 Jan 2026 16:24:40 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "The original website was <a href=\"http://1998.xmlrpc.com/\">preserved</a>.",
+                            "created": "Sat, 17 Jan 2026 16:26:31 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
