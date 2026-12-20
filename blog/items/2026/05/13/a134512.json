@@ -1,0 +1,6 @@
+{
+    "text": "I'm screwing around with the JSONL stuff again. I'm interested in know about any work people have done that process incoming JSONL data. I'd like to see if I'm even in the ballpark of something useful. Today I'm making it so that my app can be used in production to handle more than one stream. The key thing is it's hooked up to FeedLand via a very simple JSON interface delivered in realtime via websockets. For feeds that support rssCloud, the appearance of the new item in the JSONL feed happens a fraction of a second after it was published. That's how fast the web of 2026 is.  ",
+    "created": "Wed, 13 May 2026 13:45:12 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
