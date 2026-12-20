@@ -1,0 +1,46 @@
+{
+    "created": "2026-11-30T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "30",
+    "path": "2026/11/30",
+    "text": "November 30",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Meanwhile, <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Ffeedread.bonbonweb.org%2F%3Furl%3Dhttps%3A%2F%2Fdemo.rss.chat%2Fusers%2Fdave%2Frss.xml\">RSS.chat works with BonBon</a>. Nothing special about it, the <a href=\"https://demo.rss.chat/?id=809\">first post</a> reveals how it came to be. If you have an account on demo.rss.chat, just replace <i>dave</i> in that url with your username. If you have a question you can ask it on demo.rss.chat. <a href=\"https://imgs.scripting.com/2026/11/30/screenshotrsschatonbonbon.png\">Screen shot</a>.",
+            "created": "Mon, 30 Nov 2026 20:02:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Manton, the API master of the blogging world, meanwhile is making it so that <a href=\"https://www.manton.org/2026/11/30/ive-improved-the-markdown-everywhere.html\">micro.blog works</a> even better in the Markdown web. This is what it was like when RSS was catching on originally. Every couple of hours something else would come online that changed everything.  ",
+            "created": "Mon, 30 Nov 2026 20:14:19 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Based on <a href=\"https://github.com/scripting/BonBon/issues/28\">feedback</a> from Obsidian and Google we <a href=\"https://github.com/scripting/BonBon/issues/31\">changed</a> how BonBon uses front notes in the Markdown we generate for Scripting News and other sites so that <i>image</i> is consistent with other implementations. We also cleaned up some remaining problems with other front matter values that were't being used anywhere that we could see. It's still very early and I think it makes sense to fix problems now when they come up rather than carry them forward into the future. The goal here is to build a reference implementation of how a Markdown web client works.",
+            "created": "Mon, 30 Nov 2026 18:55:08 GMT",
+            "image": "https://imgs.scripting.com/2026/11/06/bonbon.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "New docs: <a href=\"https://github.com/scripting/BonBon/blob/main/docs/readme.md\">BonBon web reference</a>. We've had this since we started the project in October, but there was no repo at the time, and it has remained hidden, out of view. Now you can find out the theory of BonBon. This should answer a bunch of questions that have been coming up. Things rush by so quickly in this way of developing. We're going to be more systematic     this as we go forward. More people care about how to be compatible with us, and that's a <i>good</i> thing! I want to have a fantastic reference implementation for what a client app does in the Markdown web.   And at the end there's a pointer to the <a href=\"https://github.com/scripting/BonBon/blob/main/docs/bonbonSkillFromClaude.md\">skill document</a> for BonBon, something you can give to your AI software so you can ask questions that we may not have directly answered in the docs. Even better if you download the <a href=\"https://github.com/scripting/BonBon/tree/main/code\">code</a> alongside the skill doc. ",
+            "created": "Mon, 30 Nov 2026 17:20:28 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you want to catch up on what's going on here with BonBon and the Markdown web, <a href=\"https://shownotes.scripting.com/scripting/2026/11/29/theMarkdownWorldIsHuge.html\">yesterday's podcast</a> should give you a better idea. There is a big picture that can be hard to grasp one post at a time. ",
+            "created": "Mon, 30 Nov 2026 15:03:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I decided no one gives a shit, so I took this post down. ;-)",
+            "created": "Mon, 30 Nov 2026 18:58:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
