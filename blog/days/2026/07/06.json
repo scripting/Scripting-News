@@ -1,0 +1,56 @@
+{
+    "created": "2026-07-06T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "06",
+    "path": "2026/07/06",
+    "text": "July 06",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://www.youtube.com/watch?v=GQQbjpomexo\">Today's song</a>: \"July is dressed up and playing her tune.\"",
+            "created": "Mon, 06 Jul 2026 15:50:07 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://x.com/jamestalarico\">James Talarico</a>, Democrat running for Senator in Texas reminds me of <a href=\"https://x.com/photomatt\">Matt Mullenweg</a>, who also happens to be from Texas. He speaks as confidently as Obama, about the right things, wants to run our government like a freaking government. To think that's a campaign issue in the United States of America says why I did not celebrate our 250th on Saturday. I tried to imagine what it will be like when we start becoming ourselves again. ;-)",
+            "created": "Mon, 06 Jul 2026 16:00:25 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We just implement <a href=\"http://scripting.com/2025/10/09/133902.html#a133943\">Cute Paste</a> in the new product and I keep hitting a limit that it has. I love the feature, in most cases. Here I've set up an &lt;img src=\"xxx\">, the xxx reserving space for the URL that I'm now going to get. When I come back I select xxx and paste, and in its place is the full url in text, linked to itself. I laugh, no feature is free, there's always a tradeoff and sometimes it breaks something that worked before. ",
+            "created": "Mon, 06 Jul 2026 15:52:12 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The web is about interop",
+            "created": "Mon, 06 Jul 2026 13:40:45 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I'm doing a big new thing with RSS, and that's got me thinking a lot about where I want to go after the first round of new functionality. I noticed that <a href=\"https://andrewshell.org/2026/07/announcing-the-rsscloud-server-4-0-release/\">Andrew Shell</a> came out with a new version of his open source <a href=\"https://rpc.rsscloud.io/docs/quick-start\">rssCloud hub server</a>, which we use here, that now supports WebSub. So I decided to find out if it was worth supporting.",
+                    "created": "Mon, 06 Jul 2026 13:29:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There isn't very much I'd have to do beyond adding two Atom elements to my feed, and an Atom namespace declaration in the top line of the file. So it's not an easy thing to do, because I don't see the need for Atom to be required for WebSub. How did they come to that conclusion? I can only imagine -- it's not as if RSS was unknown to them (I hope).",
+                    "created": "Mon, 06 Jul 2026 13:41:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I wish the WebSub group had gotten together with RSS people and come up with a neutral way to include a link to my WebSubHub. Bub, that's just good web sense. You want the max interop asap. Make it easy for people to support what you want them to support. You put personal jealousy ahead of interop, and that should be against the law in the Land of the Web. ",
+                    "created": "Mon, 06 Jul 2026 13:42:13 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://this.how/standards/#1497798753000\">On the web our goal is interop</a>. That's it. We should have worked together. Yeah I wish you wouldn't have done it, and proof you didn't need to is that Andrew was able to build it into his server, with some help from Claude btw. ",
+                    "created": "Mon, 06 Jul 2026 13:42:20 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
