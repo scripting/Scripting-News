@@ -1,0 +1,76 @@
+{
+    "created": "2026-08-04T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "04",
+    "path": "2026/08/04",
+    "text": "August 04",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://demo.rss.chat/?id=384\">2019</a>: \"This will be remembered as the time we all waited for someone else to take the risk, not wanting to disturb our lives. The spoiled citizens of a country that fought wars without a draft, that got tax cuts in time of war, inflated our economy as we inflicted chaos on others.”",
+            "created": "Tue, 04 Aug 2026 18:44:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Last week along with a lot of other stuff, we shipped a <a href=\"https://github.com/scripting/rss.chat/blob/main/network/docs/validator.md\">validator</a> for lists and feeds that want to be compatible with RSS.chat. It works best for standards to stay strong and a validator helps that. So here are a few examples, validating <a href=\"https://valid.rss.chat/?url=https%3A%2F%2Frss.chat%2Fusers%2Fdave%2Frss.xml\">one user's feed</a>, validating the <a href=\"https://valid.rss.chat/?url=https%3A%2F%2Frss.chat%2Fusers%2Frss.xml\">everyone feed</a> for RSS.chat, which is interesting because this feed starts a lot of threads, so we navigate through that tree and check those feeds too. And validating the <a href=\"https://rss.chat/data/subs.opml\">user list</a> on RSS.chat, which is an OPML file.  And a <a href=\"https://valid.rss.chat/?url=https%3A%2F%2Fvalid.rss.chat%2Ftests%2Fmanyproblems.xml\">simple feed</a> with a few interop isses.",
+            "created": "Tue, 04 Aug 2026 12:31:27 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We're still socialists",
+            "created": "Tue, 04 Aug 2026 18:44:37 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I was into <a href=\"http://scripting.com/stories/2011/01/01/theWorldIsSocialist.html\">Ayn Rand</a> when I was a teen until I realized that the Great Man theory was a lot of bunk written for teenagers who can't believe how stupid the adults are. The teens are right about that, the adults have no idea wtf they're doing. Never did. And yet somehow the world can support most of the humans. And the reason that works is we build systems iteratively to meet the needs for everyone and when things change, they change. We're a species-oriented animal. And that means unfortunately for the dreamers among us, <a href=\"http://scripting.com/stories/2011/01/01/theWorldIsSocialist.html\">we are socialists</a> because the world is socialist All of us. Even the people who say they aren't.   ",
+                    "created": "Tue, 04 Aug 2026 18:46:37 GMT",
+                    "type": "outline",
+                    "image": "https://imgs.scripting.com/2023/05/17/pinky.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "How to create a standard, 2026 addition",
+            "created": "Tue, 04 Aug 2026 12:46:51 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "TL;DR: What developers need. Enough examples, a validator, and decent docs that value explaining over mathematical elegance. We assume developers can read and think, and if there's doubt look to the examples for guidance. ",
+                    "created": "Tue, 04 Aug 2026 12:47:10 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's worth noting we did not take the RSS.chat project to a standards body like the W3C or the IETF. I develop the software first, make sure I'm happy with it, then open it up for other developers to try out, either building something compatible (a reader) or competitive (a writing environment). Hopefully we won't find major problems, but if we do, there's still time to address them. ",
+                    "created": "Tue, 04 Aug 2026 12:38:46 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I find that most standards that come out of the standards bodies aren't developed by implementors or with them in mind. They avoid trying to solve any specific problem, rather focusing on the elegance and flexibility of the format. This makes interop much less likely. ",
+                    "created": "Tue, 04 Aug 2026 12:49:33 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I saw the differences several times as the web standards were growing up. The ones that were taken over by the W3C ended up missing the point. They could still be used, but they often did <i>anti-interop</i> things in their design. But if they get popular we will build on them anyway. A great example was XML-RPC vs SOAP. We didn't need another way to do RPC on the web, we already had a good one. We didn't need another syndication format, RSS was growing like a weed. We didn't need an alterative to rssCloud, but we got one anyway. ",
+                    "created": "Tue, 04 Aug 2026 12:50:14 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's as if they forgot that the internet and web were not build by big corporations, who were busy fighting over Windows vs Mac OS. Lotus vs Excel. The internet was built mostly by individuals at universities. The internet caught the tech industry by surprise. So it's no wonder the formats they built were <i>anti-internet.</i> Long story, the point is we're building stuff is mimimalist yet still does a lot of great things. And there won't be a lot of long mathematical sounding definitions, but there will be plenty of examples and a validator, the tools developers need to create interop. ",
+                    "created": "Tue, 04 Aug 2026 12:51:14 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: This piece was added to <a href=\"https://this.how/standards/\">Rules for Standards-makers</a> (2017).",
+                    "created": "Tue, 04 Aug 2026 12:53:41 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
