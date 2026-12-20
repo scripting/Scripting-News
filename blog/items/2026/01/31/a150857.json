@@ -1,0 +1,6 @@
+{
+    "text": "Added a note to the <a href=\" https://github.com/scripting/wpIdentity/blob/main/docs/storage.md#:~:text=Files%20can%20be%20public%20or%20private.%20Most%20files%20are%20private.  \" target=\"_blank\">storage docs page</a> for wpIdentity, explaining that while most files we serve are private, there are examples of files we manage that are public. It had been a while since I reviewed this page. I also see now that we have to have a way to identify the app that created an object, and for that we'll need a way to identify apps. I knew that was coming sooner or later.",
+    "created": "Sat, 31 Jan 2026 15:08:57 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
