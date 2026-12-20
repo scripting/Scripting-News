@@ -1,0 +1,164 @@
+{
+    "created": "2026-07-10T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "10",
+    "path": "2026/07/10",
+    "text": "July 10",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Introducing rss.chat",
+            "created": "Fri, 10 Jul 2026 16:11:33 GMT",
+            "type": "outline",
+            "flInCalendar": true,
+            "subs": [
+                {
+                    "text": "Yesterday I <a href=\"http://scripting.com/2026/07/09/152001.html\">asked</a> if RSS can be a social network. ",
+                    "created": "Fri, 10 Jul 2026 14:49:05 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The answer is yes, of course, and -- here's <a href=\"https://rss.chat/?id=218\">rss.chat</a>! ",
+                    "created": "Fri, 10 Jul 2026 14:50:04 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The site is read-only except for a few of my programming buddies who are helping me figure out how to work in this environment.",
+                    "created": "Fri, 10 Jul 2026 14:54:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I started this project in April, a Dave/Claude creation. I could not have done something so complex internally, yet so simple to use and build on without Claude Code. The APIs on this thing are a product in their own right. ",
+                    "created": "Fri, 10 Jul 2026 14:56:48 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We don't need anything more than RSS 2.0, OPML, Markdown, SQL and WebSocket. All very established in the web world, and remarkably only one was developed by a standards body. ",
+                    "created": "Fri, 10 Jul 2026 15:02:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We support <a href=\"https://textcasting.org/\">textcasting</a>, or text as defined by the web. Bringing the philosophy of podcasting to text. It's important that we get together on what text is.  ",
+                    "created": "Fri, 10 Jul 2026 16:10:04 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We're starting a <a href=\"http://scripting.com/davenet/2000/11/30/bootstrapping.html\">bootstrap</a> here, as of today. ",
+                    "created": "Fri, 10 Jul 2026 15:04:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<b>How is this RSS?</b>",
+                    "created": "Fri, 10 Jul 2026 15:06:13 GMT",
+                    "flBulletedSubs": "true",
+                    "flInCalendar": true,
+                    "subs": [
+                        {
+                            "text": "<a href=\"https://users.rss.network/dave/rss.xml\">Every user</a> has an RSS feed with all their posts.",
+                            "created": "Fri, 10 Jul 2026 15:06:20 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "The <a href=\"https://users.rss.network/rss.xml\">whole community</a> has an RSS feed. ",
+                            "created": "Fri, 10 Jul 2026 15:06:29 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "There is an <a href=\"https://data.rss.network/subs.opml\">OPML file</a> that lists all the users. ",
+                            "created": "Fri, 10 Jul 2026 15:06:37 GMT",
+                            "flInCalendar": true
+                        }
+                    ]
+                },
+                {
+                    "text": "You can subscribe to those feeds if you want. ",
+                    "created": "Fri, 10 Jul 2026 15:06:54 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The \"whole community\" feed has been <a href=\"https://imgs.scripting.com/2026/07/10/blogrollOfRSS.png\">in my blogroll</a> for a month. ",
+                    "created": "Fri, 10 Jul 2026 15:17:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We support <a href=\"https://daytona.scripting.com/search?q=rssCloud\">rssCloud</a> for instant updates. We were going to support WebSub until it became clear that we had to put an ad for Atom at the top of our RSS 2.0 feed. That bit of larceny has to be undone imho. I want to support a standard that other developers support, but to force something like that is incredibly anti-interop and as I said I believe the web and interop are the same thing. ",
+                    "created": "Fri, 10 Jul 2026 15:09:20 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I envision a world of small communities, running on small servers. We haven't released the code for this yet, but will, under an MIT license. ",
+                    "created": "Fri, 10 Jul 2026 15:11:46 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I don't care if rss.chat is a <a href=\"http://scripting.com/stories/2007/04/28/twitterAsCoralReef.html\">coral reef</a>, what I want is a network of services that interop <i>perfectly.</i> I don't care whether you share your code or don't. Things are changing very quickly now, Claude and I wrote this together, but I am also teaching Claude how to clone this. So it'll be possible for a user, in vibe-coding mode, to change anything about the user interface, but you have to stick with the back-end formats and protocols to be part of the club. ",
+                    "created": "Fri, 10 Jul 2026 15:57:02 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<b>RSS devs</b>",
+                    "created": "Fri, 10 Jul 2026 15:35:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you're a developer, this is where you go next.",
+                    "created": "Fri, 10 Jul 2026 15:14:25 GMT",
+                    "flBulletedSubs": "true",
+                    "flInCalendar": true,
+                    "subs": [
+                        {
+                            "text": "The source namespace docs, to read about a couple of <a href=\"https://source.scripting.com/#1778941955000\">new elements</a>, source:inReplyTo and source:comments.",
+                            "created": "Fri, 10 Jul 2026 15:34:51 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "A full page of docs on <a href=\"https://source.scripting.com/social.opml\">RSS as a social network</a>, explains how the pieces fit together.",
+                            "created": "Fri, 10 Jul 2026 15:35:04 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "A <a href=\"https://github.com/scripting/Scripting-News/issues/358\">GitHub thread</a> where you can ask questions. ",
+                            "created": "Fri, 10 Jul 2026 15:36:51 GMT",
+                            "flInCalendar": true
+                        }
+                    ]
+                },
+                {
+                    "text": "<b>Stay tuned</b>",
+                    "created": "Fri, 10 Jul 2026 15:36:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We're just getting started. This is Day 0 in a story that could last a while and spread out pretty far. ",
+                    "created": "Fri, 10 Jul 2026 15:37:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Working with Claude we have a plan for docs for all the APIs and protocols. There are quite a few of those. ",
+                    "created": "Fri, 10 Jul 2026 15:37:44 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And we're going beyond Open Source, if you can believe that. AI has opened some new doors, I can't wait to build on those.",
+                    "created": "Fri, 10 Jul 2026 15:47:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And as with blogging and podcasting, started 20+ years ago, we're going to follow what people do with this. RSS will fade into the background and do its work quietly. Its job is to give users choice. ",
+                    "created": "Fri, 10 Jul 2026 15:38:03 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Remember, every part is replaceable. If one is not, it's not part of the web..  ",
+                    "created": "Fri, 10 Jul 2026 16:31:13 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: A Day 0 <a href=\"https://imgs.scripting.com/2026/07/10/dayZeroScreenShot.png\">screen shot</a>.",
+                    "created": "Fri, 10 Jul 2026 15:41:18 GMT",
+                    "flInCalendar": true
+                }
+            ]
+        }
+    ]
+}
