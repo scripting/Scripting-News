@@ -1,0 +1,7 @@
+{
+    "text": "We just hit a milesone in Atlantis. We have WebSocket support, client and server. We made a client that listens to the <a href=\"https://socketdemo.feedland.com/?url=wss://feedland.com:443/_ws/\">FeedLand stream</a> of new and updated posts. Still waiting to see if that works. But when I started to write the code for this test app last night, I realized after 13 years of mostly working in JavaScript, I wanted to be able to do something like a Node package, so I could do all my code in one outline, instead of five different odb objects. I always thought the way we did it in Frontier could be improved on. So I did a quick voicemail to Claude, and asked for this to be done overnight, and it was. I didn't complete the design when we worked through it. But what Claude came up with was brilliant and fit into Frontier perfectly. Two major improvements and the first use of both is with each other. I don't remember that ever happening, and btw -- it would have taken at least a week for me to do what Claude did in less than an hour. Hopefully I'll be able to post some example scripts tomorrow, for people who are interested in seeing the new stuff. ",
+    "created": "Tue, 06 Oct 2026 21:59:19 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2026/09/12/plato.png",
+    "flInCalendar": true
+}
