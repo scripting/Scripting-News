@@ -1,0 +1,43 @@
+{
+    "text": "Gift articles via Mastodon",
+    "created": "Fri, 12 Jun 2026 23:18:37 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "There's an <a href=\"https://tomkahe.com/@GiftArticles\">account</a> on Mastodon containing a flow of gift articles. ",
+            "created": "Fri, 12 Jun 2026 23:18:45 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Because Mastodon supports outbound RSS, you can subscribe to it in any RSS reader.",
+            "created": "Fri, 12 Jun 2026 23:19:16 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "But the RSS is not very good. Have a <a href=\"https://tomkahe.com/@GiftArticles.rss\">look</a>. ",
+            "created": "Fri, 12 Jun 2026 23:19:34 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "So I built a little app in my new scripting language, with the help of Claude, and boom now I can read the output of the mangled feed.",
+            "created": "Fri, 12 Jun 2026 23:20:12 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I don't know what is responsible, probably has something to do with the account, and something to do with how Mastodon. But the information <i>is</i> being communicated. ",
+            "created": "Fri, 12 Jun 2026 23:20:40 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://giftarticles.feedland.org/\">https://giftarticles.feedland.org/</a>",
+            "created": "Fri, 12 Jun 2026 23:21:31 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This is not finished, it needs some css and the normal structure of an HTML page. We will come back to it. ",
+            "created": "Fri, 12 Jun 2026 23:22:00 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
