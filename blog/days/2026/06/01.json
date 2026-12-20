@@ -1,0 +1,70 @@
+{
+    "created": "2026-06-01T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "01",
+    "path": "2026/06/01",
+    "text": "June 01",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://en.wikipedia.org/wiki/John_C._Reilly\">John C Reilly</a> has only one audiobook, <a href=\"https://www.audible.com/pd/One-Flew-Over-the-Cuckoos-Nest-Audiobook/B008N1TVDU?qid=1780346782&sr=1-1&ref_pageloadid=not_applicable&pf_rd_p=83218cca-c308-412f-bfcf-90198b687a2f&pf_rd_r=WW3M8GMMBTRYDR07EKF2&plink=VOtUYOmY1vBkYr5V&pageLoadId=BtEBBZapmpvZd7IT&creativeId=0d6f6720-f41c-457e-a42b-8c8dceb62f2c&ref=a_search_c3_lProduct_1_1\">One Flew Over the Cuckoo's Nest</a>. But it's the best audiobook I've ever read, because the narrator and the book are great, esp together. Wish he would do more. Also there's a <a href=\"https://www.npr.org/2026/05/28/nx-s1-5836617/john-c-reilly-mr-romantic\">great interview</a> with him on the Rachel Martin <a href=\"https://feedland.com/?feedurl=https%3A%2F%2Ffeeds.npr.org%2F510379%2Fpodcast.xml#\">podcast</a>. ",
+            "created": "Mon, 01 Jun 2026 20:45:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you work at Automattic as a developer, if there's another <a href=\"https://www.therepository.email/automattics-radical-speed-month-wraps-up-with-podcast-payment-and-publishing-tools-among-400-projects\">Radical Speed Month</a> for devs, if you want, let's work on a project together even though I don't work for the company. I'm most interested in making products work together where the result gets people thinking about the web in a new way. A8C has a big enough product set, and <a href=\"https://daytona.scripting.com/search?q=feedland\">FeedLand</a> and <a href=\"https://daytona.scripting.com/search?q=wordland\">WordLand</a> are by design well-equipped to talk with other products. I love APIs and we have some good ones to work with, and some <i>very</i> underexplored (imho because we got too fixated on the silos for so long). Very much open to ideas, and I love working with good developers. Maybe I'll post some ideas here. I'm esp interested now in hooking other projects up with FeedLand. ",
+            "created": "Mon, 01 Jun 2026 18:29:30 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/10/08/reallySimpleBooks.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Maybe the best way to deal with the AIs is to quarantine the data centers on the moon or Mars, and if you want to hook up to the network, you have to move there, and quite possibly not be allowed to return, depending on how things go. It would make it possible for us to change our mind after we see a preview of the consequences. Now the big question, would you volunteer??",
+            "created": "Mon, 01 Jun 2026 18:27:43 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "There's so much I dread about the progress of AI, but nothing I say could possibly make a difference, and we aren't even that deep into it yet. This is the feeling I get every time I stop and think about it.",
+            "created": "Mon, 01 Jun 2026 13:13:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "They should teach every chatbot to never give the user an order. ",
+            "created": "Mon, 01 Jun 2026 12:17:22 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "At what point will companies start using AI to communicate with customers? Who will be the first to show everyone else how to do it? Amazon taught the world how to do commerce over the web. When will users expect their vendors to use AI to simplify shopping, buying, returning? Right now, I don't think most companies realize they can do business differently with people. In my humble opinion that's when the boom will come. ",
+            "created": "Mon, 01 Jun 2026 11:08:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Is Bluesky on the web?",
+            "created": "Mon, 01 Jun 2026 11:20:37 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Is Bluesky on the web? Yes, to an extent. I can <a href=\"https://bsky.app/profile/scripting.com/post/3mn7xrtddic2e\">post the url</a> of an item I wrote on Bluesky, using an HTML link. That is how the web works. First you're on my blog, or reading it somewhere else where my blog is projected, via RSS. Then you click an anchor element, and you're instantly transported to Bluesky, to the specific place where my post is stored. In less than a second you're reading the thing I referenced. That's the web, right there. ",
+                    "created": "Mon, 01 Jun 2026 11:10:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "But it doesn't work the other way. They love it when you send people to their site, but not so much if you want to  send them away. Sending people away is a sensitive concept to Bluesky's investors. Why would you do that? This is not a new point where the web and silos disagree. The web says \"let them go\" and the silos ask \"do we look like idiots?\" ",
+                    "created": "Mon, 01 Jun 2026 11:21:33 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "But they will support the web in both directions if they are forced to by competition or user expectations (pretty much the same thing). That's why podcasting remains unsiloized after over 20 years. If people expect choice, they won't use clients that don't make it easy to switch. ",
+                    "created": "Mon, 01 Jun 2026 11:22:41 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
