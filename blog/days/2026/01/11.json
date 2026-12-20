@@ -1,0 +1,52 @@
+{
+    "created": "2026-01-11T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "11",
+    "path": "2026/01/11",
+    "text": "January 11",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://textcasting.org/\">Textcasting</a>: Applying the philosophy of podcasting to text.",
+            "created": "Mon, 12 Jan 2026 02:40:44 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If I were making a <a href=\"https://bsky.app/profile/scripting.com/post/3mc6wef5mc22i\">Bluesky</a> client, I would get together with the other independent developers who are creating those clients and agree on adding <a href=\"https://textcasting.org/\">features</a> that Bluesky itself doesn’t support and be compatible with each other. Comment <a href=\"https://bsky.app/profile/scripting.com/post/3mc6wef5mc22i\">here</a>.",
+            "created": "Mon, 12 Jan 2026 02:37:04 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, look at all the links in <a href=\"http://scripting.com/2026/01/\">my writing</a>. Shouldn't every platform that says they're part of the web let users add links to their writing? Of course they should. ",
+            "created": "Mon, 12 Jan 2026 02:41:46 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you run a FeedLand instance, we have a new <a href=\"https://github.com/scripting/feedlandInstall/issues/74\">recommended index</a> for your database. It's also part of all new installs. The code will still work without the index, but it might make it a lot faster. ",
+            "created": "Sun, 11 Jan 2026 14:43:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I just posted something new on <a href=\"http://scripting.com/2026/01/11.html\">Scripting News</a>, and thought -- that should appear on the new WordLand I'm working on, even though it's not a WordPress site. It did appear. <a href=\"https://imgs.scripting.com/2026/01/11/scriptingNewsInWordland.png\">Screen shot</a>. The beauty of RSS. It's supported everywhere, so we might as well depend on that. ",
+            "created": "Mon, 12 Jan 2026 02:57:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I had to do some work with <a href=\"https://github.com/scripting/concord\">Concord</a> today, the open source JavaScript outliner Kyle Shank wrote for me in 2013. I used ChatGPT to help. It knew all about Concord. Amazing. If only through ChatGPT etc, my work will survive. That means a lot to me. I take the opposite view that some artists take. I like that it's learning about what we did with our lives. Bob Weir died yesterday. That didn't go unnoticed here. ",
+            "created": "Mon, 12 Jan 2026 03:11:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I wonder sometimes if we’re the last generation of humanoids on this planet for a variety of reasons. The future imagined by The Matrix is looking more likely than ever. ",
+            "created": "Mon, 12 Jan 2026 02:48:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
