@@ -1,0 +1,7 @@
+{
+    "text": "Claude codes. It may seem as if developers have taken over <a href=\"http://scripting.com/\">this blog</a>, because we have real business to do. So much new stuff to show. Today's \"RSS.chat\" goodie is an <a href=\"https://github.com/scripting/rss.chat/tree/main/examples/threadwalker\">example app</a> called <i>ThreadWalker</i> that crawls the network of replies under a single post, to all levels, printing them on screen in neat hierarchic form. It was written and documented by Claude. I reviewed the code, and looks good, and honestly doesn't look like anything I would write (not bad, just different). It could be used as a starter system that says when someone replied to something you wrote, or something deeper in the tree. All this is done by reading RSS feeds. This is where we begin to explore what's possible when you use a famous and familiar format like RSS 2.0 as the basis for a social network.",
+    "created": "Tue, 14 Jul 2026 12:12:39 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2026/07/14/lukeSkywalker.png",
+    "flInCalendar": true
+}
