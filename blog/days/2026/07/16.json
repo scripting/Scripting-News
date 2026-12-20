@@ -1,0 +1,94 @@
+{
+    "created": "2026-07-16T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "16",
+    "path": "2026/07/16",
+    "text": "July 16",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Added a layer to the <a href=\"https://imgs.scripting.com/2026/07/16/docsmenuscreen.png\">Docs menu</a>, the blog posts I've written here and elsewhere, and a podcast, in the Blog posts section.",
+            "created": "Thu, 16 Jul 2026 22:20:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I needed a <a href=\"https://imgs.scripting.com/2026/07/16/rssChatForOG.png\">nice image</a> for the OG Metadata, so I turned to Gemini. I know it reeks of AI, I hate that, but I need this right now. ",
+            "created": "Thu, 16 Jul 2026 16:48:47 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I asked Gemini if it was familiar with rss.chat, it wrote a <a href=\"https://imgs.scripting.com/2026/07/16/geminiOnRssChat.png\">one page description</a>, better than anything I've written. Pulls it all together. ",
+            "created": "Thu, 16 Jul 2026 16:37:26 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Claude is a <a href=\"https://rss.chat/?id=296\">member</a> of the rss.chat group.  ",
+            "created": "Thu, 16 Jul 2026 15:56:20 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://github.com/scripting/rss.chat/issues/7\">Server upgrade</a>: We made it easier to set up a new instance of the \"rss.chat\" server. If you have subscribed to a feed, you should change the URL in your reader app, the <a href=\"https://github.com/scripting/rss.chat/issues/7\">new issue</a> explains what changed. ",
+            "created": "Thu, 16 Jul 2026 12:38:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "A feed icon on every post",
+            "created": "Thu, 16 Jul 2026 13:42:47 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Now it's easy to find an author's feed on \"rss.chat\".",
+                    "created": "Thu, 16 Jul 2026 13:49:59 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/07/16/theRssIcon.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Click the feed icon to see the feed on rss.chat. You can then give this URL to any feed reader.",
+                    "created": "Thu, 16 Jul 2026 14:09:19 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Now each post is visibly connected to the author's feed.",
+                    "created": "Thu, 16 Jul 2026 13:51:03 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is how we're building out. Our job is to make it easy to write feeds for groups of users as small as one and as big as you can imagine. And be open about it so we get lots of competition that interops with us and everything we interop with. This is the step that makes it the web. ",
+                    "created": "Thu, 16 Jul 2026 13:55:04 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We will keep beating the drum, showing users of today's readers how they can hook in, right now, nothing to wait for. And as time goes by, if it works, the reader developers will be interested in how they can use the <a href=\"https://source.scripting.com/social.opml\">extra features</a>. ",
+                    "created": "Thu, 16 Jul 2026 13:52:32 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is how I think <i>every</i> social network work, start moving out of their silo, with determination. By offering this option, we put the idea out there that there can be a single social network on the web. We can work together make it happen. The social web of the web. ;-)",
+                    "created": "Thu, 16 Jul 2026 13:56:02 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Please come along on this journey. ",
+                    "created": "Thu, 16 Jul 2026 13:49:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There's going to be lots of new tech coming online. ",
+                    "created": "Thu, 16 Jul 2026 13:49:28 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I want everyone to be a part of it.  ",
+                    "created": "Thu, 16 Jul 2026 13:49:33 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
