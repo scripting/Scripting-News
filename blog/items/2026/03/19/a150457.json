@@ -1,0 +1,6 @@
+{
+    "text": "Thinking about linkblogging, my <a href=\"https://blogroll.social/\">blogroll software</a> doesn't do it correctly. When you click on the link to a linkblogged link, you must go to the place the linkblog entry points to, not the linkblog itself. I know that sounds confusing, but here's an example. It's obvious we can skip the stop and go right to the thing they were pointing to. It's awkward in the code because the RSS 2.0 item-level link element is doing double duty. I think I should add a source:linkblogLink element. I also think it's a good time to start discussing this among devs. There's some very nice fertile ground here and an opportunity to work with each other. ",
+    "created": "Thu, 19 Mar 2026 15:04:57 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
