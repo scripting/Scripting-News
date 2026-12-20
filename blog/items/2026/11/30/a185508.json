@@ -1,0 +1,6 @@
+{
+    "text": "Based on <a href=\"https://github.com/scripting/BonBon/issues/28\">feedback</a> from Obsidian and Google we <a href=\"https://github.com/scripting/BonBon/issues/31\">changed</a> how BonBon uses front notes in the Markdown we generate for Scripting News and other sites so that <i>image</i> is consistent with other implementations. We also cleaned up some remaining problems with other front matter values that were't being used anywhere that we could see. It's still very early and I think it makes sense to fix problems now when they come up rather than carry them forward into the future. The goal here is to build a reference implementation of how a Markdown web client works.",
+    "created": "Mon, 30 Nov 2026 18:55:08 GMT",
+    "image": "https://imgs.scripting.com/2026/11/06/bonbon.png",
+    "flInCalendar": true
+}
