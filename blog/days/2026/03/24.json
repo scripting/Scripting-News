@@ -1,0 +1,177 @@
+{
+    "created": "2026-03-24T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "24",
+    "path": "2026/03/24",
+    "text": "March 24",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "You can't really use Claude to do research. It always assumes you're trying to <i>do</i> something. If you don't tell it what you're trying to do it guesses, and then starts telling you what to do. Its guesses are always wildly wrong. How do you tell it to stop telling you what to do? It totally disrupts your train of thought. But it makes me miss the days of Stack Exchange and Google search.",
+            "created": "Tue, 24 Mar 2026 12:09:54 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Democrats could have been",
+            "created": "Tue, 24 Mar 2026 21:48:56 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Democrats could run an ad that would give an estimate of how much work you'd have to do to vote if the Republican plan passes. ",
+                    "created": "Tue, 24 Mar 2026 21:48:16 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And roughly how many people are like you and how likely they are to vote Democratic. ",
+                    "created": "Tue, 24 Mar 2026 21:51:33 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "People can understand March Madness, they can understand this. You have to help though. The first question could be: ",
+                    "created": "Tue, 24 Mar 2026 21:49:14 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The first question could be:",
+                    "created": "Tue, 24 Mar 2026 21:49:28 GMT",
+                    "flNumberedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Do you have your birth certificate or passport?",
+                            "created": "Tue, 24 Mar 2026 21:49:30 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "In the ad we could also estimate what the probable makeup of Congress would be if the law passed. ",
+                    "created": "Tue, 24 Mar 2026 21:50:00 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And keep an open mind, it's possible this move could backfire on the Republicans. Who knows how people will vote after this kind of madness becomes law. ",
+                    "created": "Tue, 24 Mar 2026 21:50:11 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "They might want to keep things as they are.",
+                    "created": "Tue, 24 Mar 2026 21:50:41 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Mozilla could have been",
+            "created": "Tue, 24 Mar 2026 21:42:51 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I’ve watched <a href=\"https://daytona.scripting.com/search?q=mozilla\">Mozilla</a> not get it for what feels like decades.",
+                    "created": "Tue, 24 Mar 2026 21:43:01 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Their only legit function imho is to make the real actual web be a great platform for independent developers.",
+                    "created": "Tue, 24 Mar 2026 21:46:22 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "For that, start by adding <a href=\"http://scripting.com/2018/06/02/150528.html?title=userWebStorage\">user controlled storage</a> to the web, a few standard formats, and let app devs take it from there.",
+                    "created": "Tue, 24 Mar 2026 21:44:43 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Memory lane for Frontier users",
+            "created": "Tue, 24 Mar 2026 16:09:06 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I had to find out which domains being served by a problem server were still mapping to its domain. This server had been running for six years, and I was pretty sure some of the apps had moved. ",
+                    "created": "Tue, 24 Mar 2026 16:09:13 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So I wrote a script in Frontier, it was the best tool available to me, and got my answer in 20 minutes, code written from scratch.",
+                    "created": "Tue, 24 Mar 2026 16:09:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The script visited each subfolder, the filename is the domain of the folder, finds out which server it's supposed to be running on, based on a DNS lookup, and adds a line to a list.",
+                    "created": "Tue, 24 Mar 2026 16:17:05 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's a <a href=\"https://imgs.scripting.com/2026/03/24/domains.png\">screen shot</a> of the domains folder. ",
+                    "created": "Tue, 24 Mar 2026 16:18:14 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's the script as a <a href=\"https://imgs.scripting.com/2026/03/24/scriptScreenshot.png\">screen shot</a> and <a href=\"https://gist.github.com/scripting/4e2f731c4a270787c0f73b96ac3868e3\">GitHub doc</a>. ",
+                    "created": "Tue, 24 Mar 2026 16:10:34 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is just a way to preserve a little of the Frontier culture. Hard to explain in words. Easier to show as screen shots. ",
+                    "created": "Tue, 24 Mar 2026 16:26:12 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Online suckage is everywhere",
+            "created": "Tue, 24 Mar 2026 12:20:50 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "The 300 char limit here has as much suckage as Claude pretending you want to know what it thinks you're trying to do. ",
+                    "created": "Tue, 24 Mar 2026 12:19:37 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's another freaking algorithm.",
+                    "created": "Tue, 24 Mar 2026 12:21:05 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Bluesky assumes you can say whatever you have to say in 300 characters. It's a fucking machine, how could it possibly know. ",
+                    "created": "Tue, 24 Mar 2026 12:21:10 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Claude thinks it can tell me what to do, but it's a fucking machine. it has no idea what i'm doing. ",
+                    "created": "Tue, 24 Mar 2026 12:21:18 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "First we need freedom from billionaires. Then we need freedom from character limits. And finally we need freedom from machines who think they know better.",
+                    "created": "Tue, 24 Mar 2026 12:21:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "AND THE STUPID THING ABOUT CLAUDE IS IT DOESN'T EVEN SAY WHAT IT THINKS YOU'RE TRYING TO DO. YOU HAVE TO READ WHAT IT SAYS AND THEN TRY TO GUESS. YOU QUICKLY LOSE YOUR MIND THAT WAY. MAYBE THAT'S THE POINT.",
+                    "created": "Tue, 24 Mar 2026 12:21:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And how mad can you get at a machine named Bluesky or Claude. They should call these things Mind-Killer or Soul-Sucker or You-Cuck. Then at least you'd know why you're there. :-)",
+                    "created": "Tue, 24 Mar 2026 12:21:56 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW, as long as Bluesky has a 300 char limit and no style or links, I'm going to have to hand-translate posts there to become posts here where no such limits prevail. At some point either they give up on the limits or I give up on them. ",
+                    "created": "Tue, 24 Mar 2026 12:36:21 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
