@@ -1,0 +1,106 @@
+{
+    "created": "2026-05-09T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "09",
+    "path": "2026/05/09",
+    "text": "May 09",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Web to Mastodon makes sense",
+            "created": "Sat, 09 May 2026 14:24:15 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "A <a href=\"http://scripting.com/2026/05/09/135221.html\">post</a> from Scripting News, automatically mirrored to a <a href=\"https://daveverse.org/2026/05/09/having-a-good-bench/\">WordPress site</a>, and that flowed via ActivityPub to <a href=\"https://mastodon.social/@scripting@daveverse.org/116544994475978236\">Mastodon</a>, via a relatively new feature in WordPress. Almost by accident Mastodon supports long text, styling and links -- even though their editor doesn't generate it, if it comes from the outside it will respect the styling. ",
+                    "created": "Sat, 09 May 2026 14:24:56 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Below is a post on Mastodon coming from WordPress. Masto's limits aren't enforced, and that's good. ",
+                    "created": "Sat, 09 May 2026 14:34:21 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "",
+                    "created": "Sat, 09 May 2026 14:11:33 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/05/09/knicksStory.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "The value of having a good bench",
+            "created": "Sat, 09 May 2026 13:52:21 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "The Knicks continue to astound. Last night, they went up 3-0 against the Sixers in Philadelphia. Game 4 is tomorrow at 3:30PM Eastern. ",
+                    "created": "Sat, 09 May 2026 13:49:40 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Last night's game was a fantastic contrast with the way the Knicks played in the post-season last year. They had the same starting lineup then, but a different coach, one who rarely put in the bench players unless he had to because of injury. As a result our starters were always playing exhausted, and it got worse as they got deeper into the post-season, until finally in the conference finals against Indiana they had no more gas and were eliminated. This year's Knicks with a deep bench of fantastic players, who the new coach rotates in, makes all the difference. Why? Because the players on the court for the Knicks aren't particularly tired, and if they are, they can get a rest,. ",
+                    "created": "Sat, 09 May 2026 13:58:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So in the first period the Sixers came out with fury, and they won the first quarter, because both teams were fresh, and maybe the Knicks were onto their problem, and didn't fight too hard to win the first knowing they'd have the big advantage in the second, third and fourth, where the Sixers players legs would be getting wobbly and they were thinking too much about the shots they were taking. ",
+                    "created": "Sat, 09 May 2026 13:53:04 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Also worth noting we have a grudge against the Philadelphia team, esp their overwhelmed and dirty-playing big man, Embiid. ",
+                    "created": "Sat, 09 May 2026 13:55:10 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The Knicks have a fantastic core team, veterans in their prime, and have been with each other for some since college. They have added to the team incredibly well. Every player coming off the bench has a special power, and it all works. ",
+                    "created": "Sat, 09 May 2026 13:55:46 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "What's the limit? Unlike many fans I'm not in the <a href=\"https://en.wikipedia.org/wiki/Expectation_(philosophy)\">expectations</a> business. I'm happy to see how well they're playing now, and am prepared for whatever lessons come our way in the rest of the playoffs. ",
+                    "created": "Sat, 09 May 2026 13:57:14 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Performance work on FeedLand",
+            "created": "Sat, 09 May 2026 13:43:01 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Just spent a couple of days working with FeedLand in Claude Code. I want to do some work on features, but first, we're looking at performance issues. There had been a longtime problem with categories that didn't have many feeds that were viewed through the news pages. Examples, the podcasts category, or the NYT category. ",
+                    "created": "Sat, 09 May 2026 13:39:46 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "You can test it yourself. I was using the categories in <a href=\"https://feedland.org/?river=true&screenname=scripting\">news page</a> on feedland.org for the test.",
+                    "created": "Sat, 09 May 2026 13:43:43 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "When I checked, on feedland.org all my categories on the news page displayed slowly except for All, which we had put an optimization in for in October 2025. So I worked with Claude on this yesterday, did a set of tests, and realized that the optimization we did last year, made categories with very few feeds much slower. So we put in an exception, installed the new software on feedland.org and I'm happy to report that all my tabs are fast now.",
+                    "created": "Sat, 09 May 2026 13:43:37 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Now all the tabs are fast enough. I'd always like them to be faster, but all load in less than 2 seconds, most in less than 1. ",
+                    "created": "Sat, 09 May 2026 13:43:43 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The new version is not installed on feedland.com or feedland.social yet. ",
+                    "created": "Sat, 09 May 2026 13:49:05 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
