@@ -1,0 +1,70 @@
+{
+    "created": "2026-10-23T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "23",
+    "path": "2026/10/23",
+    "text": "October 23",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "A blog <a href=\"https://github.com/scripting/markdownWeb/blob/main/examples/scriptingInMarkdown/archive/2017/06/03/141214.md\">post</a> from Scripting, in Markdown.",
+            "created": "Fri, 23 Oct 2026 22:20:06 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The web of Markdown, part 3",
+            "created": "Fri, 23 Oct 2026 15:19:45 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Previous posts on this topic: <a href=\"http://scripting.com/2026/10/06/005559.html?title=webOfMarkdown\">Oct 6</a> and <a href=\"http://scripting.com/2026/10/08/135551.html\">Oct 8</a>.",
+                    "created": "Fri, 23 Oct 2026 15:04:31 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "What's new? I've got a browser running, and have been using it for a few weeks. We're not releasing it today because first I want people to think about the format we're using to represent a story, and get feedback, and see if other people can build on the same basis. ",
+                    "created": "Fri, 23 Oct 2026 15:06:29 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Three things to look at today.",
+                    "created": "Fri, 23 Oct 2026 15:10:46 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "The <a href=\"https://github.com/scripting/markdownWeb/blob/main/readme.md\">top level</a> picture. ",
+                            "created": "Fri, 23 Oct 2026 15:10:51 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://github.com/scripting/markdownWeb/blob/main/examples/readme.md\">Nine examples</a>.",
+                            "created": "Fri, 23 Oct 2026 15:11:01 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Download the <a href=\"https://github.com/scripting/markdownWeb/raw/refs/heads/main/examples/scriptingInMarkdown/archive.zip\">archive</a>. (Chrome will complain about this link not being \"secure,\" but the archive comes from GitHub, so it's plenty secure -- they must be on a campaign to give sites like mine a black eye. I wouldn't put a link to a download that wasn't from a reputable site. People who read my blog know that, why doesn't Google with all their fancy AI servers? Feh.)",
+                            "created": "Fri, 23 Oct 2026 15:11:06 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And if you have questions or comments.",
+                    "created": "Fri, 23 Oct 2026 15:11:17 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Use the <a href=\"https://github.com/scripting/markdownWeb/issues/1\">Issues section</a> in the repo.",
+                            "created": "Fri, 23 Oct 2026 15:11:23 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
