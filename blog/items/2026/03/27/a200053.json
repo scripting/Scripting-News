@@ -1,0 +1,78 @@
+{
+    "text": "RSS 2.0 as a network",
+    "created": "Fri, 27 Mar 2026 20:00:53 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "Yesterday I hatched an idea of a demo program that turns \"RSS 2.0\" feeds with rssCloud into a WhatsApp-type communicator. I called it rss.network, and asked ChatGPT to draw a prototype. ",
+            "created": "Fri, 27 Mar 2026 20:01:14 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "How I did it. I pasted a <a href=\"https://imgs.scripting.com/2026/03/27/imageFromGoogle.png?nodialog\">screen shot</a>  into ChatGPT, and wrote:",
+            "created": "Fri, 27 Mar 2026 20:01:28 GMT",
+            "subs": [
+                {
+                    "text": "\"i want you to draw me something very specific, it's a chat screen like the <a href=\"https://imgs.scripting.com/2026/03/27/imageFromGoogle.png?nodialog\">image</a> pasted above, but in the window it says rss.network. in the conversation two people are talking about how you can plug anything into the network now in 2028 because all an app needs to connect is RSS 2.0 support. it's a conversation between Harry and Sally. two or three messages back and forth. use your imagination.\"",
+                    "created": "Fri, 27 Mar 2026 20:05:14 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "It did exactly what I asked. The result was <a href=\"https://imgs.scripting.com/2026/03/26/rssNetworkConversation.png?nodialog\">this image</a>. ",
+            "created": "Fri, 27 Mar 2026 20:07:25 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I bought the domain and turned it into a <a href=\"https://rss.network/\">website</a> in a few minutes with my outliner. ",
+            "created": "Fri, 27 Mar 2026 20:08:28 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "One day later (today)..",
+            "created": "Fri, 27 Mar 2026 20:22:06 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I wrote a description of the app (below) and gave it to Claude.ai, including the <a href=\"https://imgs.scripting.com/2026/03/26/rssNetworkConversation.png?nodialog\">image</a> that ChatGPT produced. ",
+            "created": "Fri, 27 Mar 2026 20:02:18 GMT",
+            "subs": [
+                {
+                    "text": "\"here's a <a href=\"https://imgs.scripting.com/2026/03/26/rssNetworkConversation.png?nodialog\">screen shot</a> of a mythical app that someday i'd like to develop. i have all the network stuff done, rssCloud servers, websockets software. but the user interface i don't have. i want something as simple as what you see here. a user has a name and each message is an RSS 2.0 &lt;item>. the user's profile info is in the header part of the feed. so don't worry about that stuff, the messages will arrive automatically, all the app has to do is place them on a screen that looks like this. how to??\"  ",
+                    "created": "Fri, 27 Mar 2026 20:02:24 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": " It came back with a <a href=\"https://rss.network/demo.html\">very usable design</a> and implementation as a browser-based JavaScript app. I put it in the demo folder on my Digital Ocean server where you can <a href=\"https://rss.network/demo.html\">run it</a> by clicking on <a href=\"https://rss.network/demo.html\">this link</a>. It doesn't <i>do</i> anything, but it really would be easy to put it together with feeds, as we use them in FeedLand and WordPress. It's quite a team. ",
+            "created": "Fri, 27 Mar 2026 20:02:29 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "For now you'd use FeedLand to set it up for you and your friends, who would just use it. (I thought I needed an identity system, but what I really need to define a chat group is a subscription list, the standard stuff of RSS 2.0 systems.)",
+            "created": "Fri, 27 Mar 2026 20:14:18 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Should I finish this app tomorrow, or should I let someone else have the honor? :-) ",
+            "created": "Fri, 27 Mar 2026 20:04:02 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's time to adjust our thinking about where the value is in software. Getting a new design ready to use in order to experiment, to try out a new idea,  was a big bottleneck, now you just have to ask for it. ",
+            "created": "Fri, 27 Mar 2026 19:53:58 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I may have found my calling in all this. I know how to design network user interfaces. The important thing is now to use open formats and protocols so we don't go through the same nightmare of silos we've dealt with since Twitter 1.0 (over 20 years now).",
+            "created": "Fri, 27 Mar 2026 20:18:28 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
