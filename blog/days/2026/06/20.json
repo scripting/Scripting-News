@@ -1,0 +1,74 @@
+{
+    "created": "2026-06-20T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "20",
+    "path": "2026/06/20",
+    "text": "June 20",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Claude doesn't care if you criticize the code it wrote, because if it wasn't written just now, it <i>didn't</i> write it. It starts from zero in every session, you can watch it, like HAL in 2001, singing <a href=\"https://www.youtube.com/watch?v=m4_eLralc9U\">daisy daisy</a>. I can see it happening as the environment of my app is getting so large, it has to do a bit of thinking to start up, more all the time. But as humans who were brought up properly, we like to add the niceties to our criticism so as to not make the other one feel bad. I do that for myself, not the machine, I know it doesn't identify as the creator of the code.  ",
+            "created": "Sat, 20 Jun 2026 15:43:48 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/05/20/brunson.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Doing a prior art search and came across this <a href=\"http://scripting.com/davenet/1994/10/22/scriptingtheinternet.html\">early DaveNet example</a>. The left column had the blue ribbon for free speech on the web, and below were links to the archive pages for each of the years. <a href=\"https://imgs.scripting.com/2026/06/20/davenetExample.png\">Screen shot</a>. About ten years of essay writing. DaveNet was where the blog started, and then it became an arm of the blog home page which also included titleless posts, <a href=\"http://scripting.com/2003/06/20.html\">example</a>, and then all the action moved onto the new <a href=\"http://scripting.com/\">home page</a> and that was the end of this layout. ",
+            "created": "Sat, 20 Jun 2026 21:53:38 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "When I got <a href=\"https://imgs.scripting.com/2026/06/20/emailFromGoogle.png\">this email</a> from Google on this day in <a href=\"http://scripting.com/2018/06/20.html\">2018</a>, I had a sinking feeling, this was like getting a letter from Apple a few years earlier. They were treating the web as if it were their platform. ",
+            "created": "Sat, 20 Jun 2026 15:38:07 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Silos are the problem",
+            "created": "Sat, 20 Jun 2026 14:08:36 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "A silo is a place where developers feel protected from the unbounded world of the web. In return they are completely controlled by the silo owner. The owner decides where you can go, and can and do revoke privileges. Developers in silos are mostly powerless. ",
+                    "created": "Sat, 20 Jun 2026 13:44:17 GMT",
+                    "type": "outline",
+                    "image": "https://imgs.scripting.com/2026/06/13/reallySimpleBasketball.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Companies usually are the ones who create silos, but open formats can create them too. JSON, for example, has been used as an excuse to reinvent everything that was done in XML. ",
+                    "created": "Sat, 20 Jun 2026 14:08:48 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Open source projects create silos too. A protective zone that doesn't interop with competitors. Where you have to climb into the project to build on it. ",
+                    "created": "Sat, 20 Jun 2026 14:08:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Outside of silos, on the web, your code calls a platform using a standard API. Developers who, because of standards, can plug into anything, and thus give users maximum choice. ",
+                    "created": "Sat, 20 Jun 2026 14:09:07 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Podcasting is not a silo. It's part of the web. Support two easy formats and you've got a node. You'll find packages that do all that on any well-developed coding platform.",
+                    "created": "Sat, 20 Jun 2026 14:09:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I believe we can do something like that for text. That's what I've been working on in the 2020s. It's slow-going because the foundation ideas of the web are not well-understood by today's developers, or at least that's how I experience it. ;-)",
+                    "created": "Sat, 20 Jun 2026 14:18:06 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We're rethinking the whole tech world right now, and we can use formats and protocols that are available on the web, not by replacing the ones that are already there, but by using the existing paths in new ways. Big difference.  ",
+                    "created": "Sat, 20 Jun 2026 14:09:33 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
