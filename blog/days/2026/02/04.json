@@ -1,0 +1,52 @@
+{
+    "created": "2026-02-04T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "04",
+    "path": "2026/02/04",
+    "text": "February 04",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I'm going to <a href=\"https://europe.wordcamp.org/2026/\">WordCamp Europe</a> in June in Poland. Can't wait. ",
+            "created": "Wed, 04 Feb 2026 22:49:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://feedland.com/?river=true&screenname=davewiner&catname=hackerNewsStars\">News</a> from the most-quoted blogs on Hacker News. Writeup is <a href=\"https://lists.opml.org/#1770245942000\">here</a>.",
+            "created": "Wed, 04 Feb 2026 23:35:15 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's a <a href=\"https://feedland.com/?river=true&screenname=davewiner&catname=hackerNewsStars\">news page</a> with stories from the most-quoted blogs on Hacker News. A brilliant idea. All I did was give each item a category, and shortened the URL. The brief writeup is here. ",
+            "created": "Wed, 04 Feb 2026 23:29:10 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "No one else can see this message. You are the only real person. The rest of us are alien robots sent here to test you.",
+            "created": "Wed, 04 Feb 2026 22:47:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I wrote an app that implements <a href=\"https://github.com/scripting/wpInbound\">Inbound RSS for WordPress</a> sites. Three months ago, a few little glitches but remarkably reliable. Open source. That's how I have scripting.com output hooked up to daveverse.org input. It stopped working this morning, not sure why. This is actually a test to see if this works. (Postscript: It did work. But I have two earlier posts today that did not get through.)",
+            "created": "Wed, 04 Feb 2026 17:29:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Automattic shipped a <a href=\"https://github.com/a8cteam51/team51-markdown-rss\">WordPress plugin</a> that adds a <a href=\"https://source.scripting.com/markdown.opml\">source:markdown</a> element to a WordPress feed. This is <i>very</i> cool. We've added this to the <a href=\"https://daveverse.org/feed/\">feed for daveverse</a> site. ",
+            "created": "Wed, 04 Feb 2026 15:44:46 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We need a short name for <i>ChatGPT-like product.</i> If I want to make a general statement about products in the category, there is, as far as I know, no word to use. Same with Twitter and tweet, so I call them <i>twitter-like</i> products and use tweet for posts to any twitter-like product. The whole idea of a different name (like toot, skeet) for each service is linguistic travesty. Anyway, <i>ChatGPT-like</i> is also an unacceptable term. If it had a fun name like OurMind -- then <i>OurMind-like</i> would work. If only <a href=\"https://en.wikipedia.org/wiki/William_Safire\">William Safire</a> were here.  ",
+            "created": "Wed, 04 Feb 2026 15:30:30 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
