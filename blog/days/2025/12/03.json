@@ -1,0 +1,23 @@
+{
+    "created": "2025-12-03T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "03",
+    "path": "2025/12/03",
+    "text": "December 03",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "The <a href=\"https://subscribe.scripting.com/\">nightly emails</a> didn't go out last night. It was easy to fix, a server needed to be rebooted. The problems cascaded from there, long story, but in the end I had to move one of my virtual-virtual servers (two levels of virtuality) to another virtual server. Upgrading versions of Node is a tricky process that I have never mastered or understood, and every time it takes almost a full day to do it. Something I hope to someday be able to find the time to sort out. Not today, though -- I have a fun project planned out. Really looking forward to doing the work and seeing the result. ",
+            "created": "Wed, 03 Dec 2025 14:33:22 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2024/12/25/leftfacingsanta.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "They should make a version of bash on Linux that also accepts ChatGPT commands. As always <i>they</i> is someone other than me.",
+            "created": "Wed, 03 Dec 2025 14:31:49 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
