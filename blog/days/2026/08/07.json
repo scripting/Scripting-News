@@ -1,0 +1,56 @@
+{
+    "created": "2026-08-07T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "07",
+    "path": "2026/08/07",
+    "text": "August 07",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I'm trying to move my whole programming act from \"Frontier\" on the Mac to \"Electric Drummer\" anywhere. I need to start using the new machines everywhere. I've dreaded this, not because I'm starting over, I'm not. I have to bring with me all the <a href=\"https://github.com/scripting?tab=repositories\">projects</a> I work on to keep my various online sites working. How to set this up? Claude just converted the UserTalk language and the Frontier environment to Node.js in one week. The requirement was that we had to run the build scripts for each of the projects, and are all written in UserTalk, flawlessly in the new enviroment. Apparently that's done. Now it's up to me to concoct a development environment in \"Drummer\". It has never been used as a development environment before. Last time I did a turn like this, I didn't try to bring any software with me. This time the move is all about the huge amount of <a href=\"https://github.com/scripting?tab=repositories\">software</a> I have to bring with me. Hard to explain, because I still feel <i>very</i> uncomfortable about this whole thing. I'd like it to turn out better than it was, but we're missing so many pieces here, the only way to really do it is the port the whole Frontier environment including user interface. (I left this piece exactly as I wrote it, because the next thing I did was plan with Claude on putting a UI on Frontier, so I don't have to turn Drummer into a programming environment. That would be a long drawn out project for me, and why do that, when you'd just end up with another Frontier.)",
+            "created": "Fri, 07 Aug 2026 14:13:46 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2019/12/26/frontier.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, Jake Savin is using Claude to build Frontier on Node too. I asked Claude for help with this, and it turned out much better than I expected. I was not expecting this much success this quickly. This is exactly the kind of project AI tools excel at and I as a human am glad not to have to do the work on. The project is perfectly explained in the source code of Frontier, it can put it all together much faster and better than I could when I was working on it ever day and had a younger more agile mind with much better memory. I think one of the reasons this went so fast is because we did the work with the current best models, and they have been advancing so fast, you can see the differences in result on projects like this. ",
+            "created": "Fri, 07 Aug 2026 15:05:13 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "A conference of AI practitioners",
+            "created": "Fri, 07 Aug 2026 16:45:44 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "On <a href=\"https://www.facebook.com/dave.winer.12/posts/pfbid0GzF9WdZSWdok8ZKGr9fB5ZrqgayLQCDyB9qetW7VPTKK3tttFjUiamRCbgskmUmHl?notif_id=1786115092810752&notif_t=feedback_reaction_generic&ref=notif\">Facebook</a> I wrote this in reply to a post by <a href=\"https://www.theverge.com/tech/902721/quicktime-history-apple\">John Worthington</a>, a former <a href=\"https://daringfireball.net/linked/2026/04/02/buck-quicktime-history\">Quicktime developer</a> at Apple. ",
+                    "created": "Fri, 07 Aug 2026 16:45:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We're both using AI to build things based on our past experiences and it's a big difference, not without pitfalls, but we're doing something that's never been done before and my thought was that we should have a conference of people doing what we're both doing. ",
+                    "created": "Fri, 07 Aug 2026 16:52:21 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Taking a craft we were already expert in, and learning to use AI tools to shoot it into outer space.",
+                    "created": "Fri, 07 Aug 2026 16:47:22 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "To give you an idea over the last <i>two weeks</i> Claude Code ported the UserTalk language, the object database, verb set, everything needed to run a Frontier script, of which I happen to have a lot of, and run it in Node.js, an operating environment that didn't exist the last time we worked on the Frontier source. All the work we did over the late 80s and 90s is coming back to life in an enviroment with a future. ",
+                    "created": "Fri, 07 Aug 2026 16:47:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is the perfect job for Claude, well specified, and it doesn't need to understand me, I spoke to it via the code i wrote umpteen years ago.",
+                    "created": "Fri, 07 Aug 2026 16:48:25 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
