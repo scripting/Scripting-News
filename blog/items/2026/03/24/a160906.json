@@ -1,0 +1,38 @@
+{
+    "text": "Memory lane for Frontier users",
+    "created": "Tue, 24 Mar 2026 16:09:06 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "I had to find out which domains being served by a problem server were still mapping to its domain. This server had been running for six years, and I was pretty sure some of the apps had moved. ",
+            "created": "Tue, 24 Mar 2026 16:09:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "So I wrote a script in Frontier, it was the best tool available to me, and got my answer in 20 minutes, code written from scratch.",
+            "created": "Tue, 24 Mar 2026 16:09:53 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "The script visited each subfolder, the filename is the domain of the folder, finds out which server it's supposed to be running on, based on a DNS lookup, and adds a line to a list.",
+            "created": "Tue, 24 Mar 2026 16:17:05 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's a <a href=\"https://imgs.scripting.com/2026/03/24/domains.png\">screen shot</a> of the domains folder. ",
+            "created": "Tue, 24 Mar 2026 16:18:14 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's the script as a <a href=\"https://imgs.scripting.com/2026/03/24/scriptScreenshot.png\">screen shot</a> and <a href=\"https://gist.github.com/scripting/4e2f731c4a270787c0f73b96ac3868e3\">GitHub doc</a>. ",
+            "created": "Tue, 24 Mar 2026 16:10:34 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This is just a way to preserve a little of the Frontier culture. Hard to explain in words. Easier to show as screen shots. ",
+            "created": "Tue, 24 Mar 2026 16:26:12 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
