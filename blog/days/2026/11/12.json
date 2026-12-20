@@ -1,0 +1,50 @@
+{
+    "created": "2026-11-12T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "12",
+    "path": "2026/11/12",
+    "text": "November 12",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "We're doing a demo site for BonBon, as part of the docs, and as I was planning it out I remembered we did one for a \"newly hired senior evangelist\" at a ficitious Silicon Valley startup. This is what I love about AI tools. I couldn't remember her name or the name of the company but i remembered it was funny. So I <a href=\"https://claude.ai/share/3bf56cf7-a158-4a82-932b-21b5f57710bf\">explained</a> the problem to Claude, and it gave me what I want. The new hire is Kim Parker, and she was hired by Bloatware. This is where having kept good records on the web comes in handy. A search engine wouldn't be much help because I didn't remember her name or the name of the company. And I wrote too much about Fargo for that to be a good search term. Instead my prompt was: \"i wrote an app called fargo a few years ago and it had a demo site that was from a new hire at the company called Bloatware. can you find it for me on the web?\" Got me what I wanted, and cited all the relevant links. It seems that Claude cares about the archives on the web more than the browser vendors do. There are important records there, not just notes about my latest creation in 2013. ",
+            "created": "Thu, 12 Nov 2026 15:18:41 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/09/06/reallySimpleSpaghetti.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "For reference, some links: Kim Parker's <a href=\"http://fargo.io/kim/\">blog home</a>, and the <a href=\"https://github.com/scripting/kimParker\">github repo</a> for the project, which uses HTML. It's been 13 years since it was updated. I can only imagine what the superstar tech evangelist Kim Parker is doing now.  ",
+            "created": "Thu, 12 Nov 2026 15:38:48 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Yesterday's <a href=\"https://mastodon.social/@davew/117599300901987751\">braintrust query</a> got lots of responses on Mastodon, and some interesting combinations of products. But none of them streamlined for writers who want to publish.",
+            "created": "Thu, 12 Nov 2026 14:51:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "What to do with billions of dollars?",
+            "created": "Thu, 12 Nov 2026 14:45:22 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "The founders of tech companies, no matter how rich they get, are still human with human limits, issues and fantasies. Which is great until they get it into their heads that they are our bosses and get to run our lives instead of focusing on their own.",
+                    "created": "Thu, 12 Nov 2026 14:45:32 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I was in Silicon Valley for 31 freaking years. And saw it go round and round, and no one ever answered the question -- what the fuck am I supposed to do with all this money? ",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The better path, imho, which I chose, is to accept your good fortune, but never assume it's because you are a better human than the rest of humanity. There is no such thing.",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
