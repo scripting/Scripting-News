@@ -1,0 +1,34 @@
+{
+    "text": "RSS.chat has an API",
+    "created": "Sat, 25 Jul 2026 14:12:53 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "It's a standard REST API.",
+            "created": "Sat, 25 Jul 2026 14:13:02 GMT",
+            "flBulletedSubs": "true",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's the <a href=\"https://github.com/scripting/rss.chat/blob/main/server/code/rssnetwork.js#L2037\">server side</a> of the API. ",
+            "created": "Sat, 25 Jul 2026 14:13:22 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's how you call it from <a href=\"https://github.com/scripting/rss.chat/blob/main/client/code/api.js\">browser-based JavaScript</a>. You can include that code in your apps.",
+            "created": "Sat, 25 Jul 2026 14:15:17 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's an <a href=\"https://github.com/scripting/rss.chat/tree/main/examples/easyblogger\">example app</a> that implements a simple blog builder for my recent posts on RSS.chat. We were thinking about doing this as a project for Claude and myself but decided it would be more fun to let devs see what they can do here. :-)",
+            "created": "Sat, 25 Jul 2026 14:16:23 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "And finally here are the <a href=\"https://github.com/scripting/rss.chat/blob/main/server/docs/api.md\">docs</a> for the API itself. ",
+            "created": "Sat, 25 Jul 2026 14:17:46 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
