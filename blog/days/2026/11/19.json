@@ -1,0 +1,105 @@
+{
+    "created": "2026-11-19T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "19",
+    "path": "2026/11/19",
+    "text": "November 19",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Podcast: <a href=\"https://shownotes.scripting.com/scripting/2026/11/19/makeTheUnitedStatesTheUnitedStatesAgain.html\">Make the United States the United States again</a>. The energy unleashed in the 2026 election is becoming the property of two congressional leaders nobody can stand to listen to. Same old Democratic Party. In this election, the voters didn't want change, which is what the pundits conclude, always, every damn election. This time what we want is what the title of this podcast says.",
+            "created": "Thu, 19 Nov 2026 15:13:16 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "A <a href=\"https://x.com/davewiner/status/2122878559475679428\">tweet</a> I wrote yesterday, worth preserving a link to. ",
+            "created": "Thu, 19 Nov 2026 14:14:43 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "In all the hubub about \"BonBon\" yesterday, I forgot to mention that we have a <a href=\"https://demo.bonbonweb.org/\">demo site</a> that lets you view Markdown sites in a historic browser like Firefox, Brave or Chrome. Since that is still what most of us use most of the time, at least for now, it's good to have that option. For example, this is <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F\">what my blog looks like in BonBon</a>. The archive goes back to 2017, and we're going to go much further back when I get the time to work with Claude on this project. Also, the \"Book\" stylesheet makes it look great. You can change the stylesheet by clicking on the big A in the icon area at the top of the page. ",
+            "created": "Thu, 19 Nov 2026 12:24:46 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/11/06/bonbon.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "The first day in the lifetime of \"BonBon\" was really positive. People love the idea, and are inspired to make it work where they write. And that is where the focus is next. Helping people with all kinds of written sites, using all the common tools of site generation, viewed through BonBon, the web designed for writers. ",
+            "created": "Thu, 19 Nov 2026 11:47:38 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "BonBon is podcasting for text",
+            "created": "Thu, 19 Nov 2026 14:20:25 GMT",
+            "type": "outline",
+            "metaImage": "https://imgs.scripting.com/2026/11/18/bonBonAtTheBeach.png",
+            "subs": [
+                {
+                    "text": "Four docs developers should download and give to their AI assistants. Then your helper can answer a lot of questions about what BonBon does now, and what it will never do. ",
+                    "created": "Thu, 19 Nov 2026 14:35:24 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Claude Code <a href=\"https://github.com/scripting/bonBon/blob/main/docs/bonbonSkillFromClaude.md\">handoff document</a> for BonBon. ",
+                            "created": "Thu, 19 Nov 2026 14:25:20 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://github.com/scripting/bonBon/blob/main/docs/charter.md\">Charter</a>. The philosophy of the Markdown web and BonBon.",
+                            "created": "Thu, 19 Nov 2026 14:25:31 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://textcasting.org/\">Textcasting</a> explainer. ",
+                            "created": "Thu, 19 Nov 2026 14:28:08 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://this.how/standards/\">Rules for standards-makers</a>. A frequently cited howto I wrote in 2017 about what works and doesn't in making interop via standards. ",
+                            "created": "Thu, 19 Nov 2026 14:25:48 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We put a lot of thought into how this new web should start and how it can preserve its independence in the future. The key is user expectations, and you don't need a lot of users to set the DNA for a new movement. In this case, we're clear on the power of writers and readers. The platform respects both equally. ",
+                    "created": "Thu, 19 Nov 2026 14:21:54 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "The reader controls the font, colors, basically how the writing is presented. This idea came from a feature on my iPad, where I as a reader can remove everything but the writing from a web page. I miss it when I'm working on a desktop or laptop.",
+                            "created": "Thu, 19 Nov 2026 14:22:26 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "The writer is given a <a href=\"https://textcasting.org/\">rational writing platform</a> without the ridiculous limits of today's social networks. You don't have to fit your writing into 140, 280, 300 or 500 characters. You can give your document a title, or not, it's up to you to decide if your writing needs one. You can use simple styles, and link from a word or phrase to another location on the web. A consistent set of rules on all platforms is the beginning of real interop ",
+                            "created": "Thu, 19 Nov 2026 14:22:48 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "As a writer, when you adopt BonBon, you're sending a clear message to the writing world such as it exists today, that you want them to interop with the other social networks, the same way podcasting set a standard, and we don't have any silos in that world. None. They can't take root because the users expect to get their radio from \"wherever you get podcasts.\" We're going to be doing the same with writing in the future, which is actually here now. Expectations are key. ",
+                    "created": "Thu, 19 Nov 2026 14:24:05 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I'm proud of podcasting, and totally lament we haven't taken care of text as well. It's not too late to start.",
+                    "created": "Thu, 19 Nov 2026 14:24:52 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "As we used to say on this blog -- <i>Zoooooooom!</i>",
+                    "created": "Thu, 19 Nov 2026 14:33:05 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
