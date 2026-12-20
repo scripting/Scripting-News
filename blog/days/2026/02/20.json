@@ -1,0 +1,46 @@
+{
+    "created": "2026-02-20T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "20",
+    "path": "2026/02/20",
+    "text": "February 20",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://linkblog.scotthanson.de/2026/02/20/feedland-docker-compose-for-localhost/\">Updated version</a> of <a href=\"https://github.com/scotthansonde/feedlandDockerCompose\">FeedLand Docker Compose</a>. It's now possible to run FeedLand on a local machine on a private network.  ",
+            "created": "Fri, 20 Feb 2026 13:31:37 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I am going to try again to open up the editing side of OPML. It's gotten pretty famous in RSS-land, but people don't know there are editors for OPML, and some which work pretty well with subscription lists, and could be made to work even better. Drummer can run scripts in JavaScript, so users can customize. I'm going to make an effort myself to start using Drummer to edit subscription lists and see what comes up. ",
+            "created": "Fri, 20 Feb 2026 15:27:26 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'd like to have an OPML subscription list with feeds with news about specific feed-based products. I started a <a href=\"https://github.com/scripting/reallysimple/issues/21\">thread</a> on the <a href=\"https://github.com/scripting/reallysimple\">reallysimple repo</a> for people to post links to such feeds. Once I have enough feeds, I'll publish the URL of the subscription list. We should, in this community, of all communities, a good way to communicate about developments. Too many good ideas get lost without this. ",
+            "created": "Fri, 20 Feb 2026 14:50:12 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I think the really big money in AI will be helping all the commerce sites get competitive again. Their sites are breaking, and are anemic compared to what you can do with AI. I think the WordPress community is in great position to get a huge amount of business here because many of these people are your customers. If you're a WordPress developer I'd love to hear what you think. ",
+            "created": "Fri, 20 Feb 2026 13:36:19 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you're using OPML for your blogroll, here's an <a href=\"https://github.com/scripting/opml.org/issues/16\">unofficial place</a> to let us know what you're doing. ",
+            "created": "Fri, 20 Feb 2026 13:47:18 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I've taught ChatGPT and Claude.ai how to properly indent code so I can paste it into my outliner, and it will represent the structure correctly. I just got it to do the same thing with HTML code I copied from the Chrome debugger. Pasted it into the outline. <a href=\"https://drummer.land/?url=https://drummer.land/dave.winer@gmail.com/htmlInOutline.opml\">Have a look</a>. ",
+            "created": "Fri, 20 Feb 2026 14:08:22 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
