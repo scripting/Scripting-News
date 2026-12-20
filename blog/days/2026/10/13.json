@@ -1,0 +1,61 @@
+{
+    "created": "2026-10-13T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "13",
+    "path": "2026/10/13",
+    "text": "October 13",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I'm a recent convert to new versions of the MacOS, last version I was using was <a href=\"https://en.wikipedia.org/wiki/MacOS_High_Sierra\">High Sierra</a>. In this version, <a href=\"https://en.wikipedia.org/wiki/MacOS_Tahoe\">Tahoe</a>, it's entirely too easy to make a window go full screen with no obvious keystroke to undo the mistake. I learned if you move the mouse up to the top of the screen you get the menubar, but unfortunately there is no obvious command in the menu for undoing the mistake. I still don't know which gesture does this. And btw, the longtime Mac bug where some keystroke moves the dock to another window, that's still here. I can tell as I'm clicking the mouse, too late to stop, that this is one of those times. I've memorized a finger macro to get it back, but it used to piss me off a lot, but now it's kind of a gentle reassurance that someone is remembering how we got here. ",
+            "created": "Tue, 13 Oct 2026 13:13:46 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/10/13/reallySimpleCandy.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://gist.github.com/scripting/5e9a9a1d79f13176f8b6b11dd3da6cbf\">firstSentence</a>, a JavaScript function that returns the first sentence in a string. Useful in coming up with something to display for an untitled post. It's always been a klooge, but this time with Claude's help we're using a new API in JavaScript, and supposedly it really works. I'm using it in one of my apps, and you might find it useful too, and let me know if it works for you. ",
+            "created": "Tue, 13 Oct 2026 15:24:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The web of hairballs",
+            "created": "Tue, 13 Oct 2026 15:33:20 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "The browser and the web it defines is a hairball in a hairball in a hairball in a hairball in a hairball.",
+                    "created": "Tue, 13 Oct 2026 15:33:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The hairballs are named Chrome, Firefox, MSIE, Netscape, Mosaic. ",
+                    "created": "Tue, 13 Oct 2026 15:33:44 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Each in turn has <a href=\"https://www.merriam-webster.com/dictionary/have%20one%27s%20way%20with\">had their way</a> with the web. ",
+                    "created": "Tue, 13 Oct 2026 15:39:36 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The stack of hair defines a \"web\" that is far far away from the <a href=\"https://www.w3.org/History/1989/proposal.html\">web</a> we started with. ",
+                    "created": "Tue, 13 Oct 2026 15:34:41 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The tech industry kicked the web out of the web. ",
+                    "created": "Tue, 13 Oct 2026 15:55:20 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It was going pretty good for a while, if you could live with the all the modal <a href=\"https://daringfireball.net/2026/05/what_is_a_dickover\">popovers</a> and paywalls, but now the current owners are <a href=\"https://this.how/googleAndHttp/\">excluding</a> old sites, and imho when you do that, it's not the web any longer. ",
+                    "created": "Tue, 13 Oct 2026 15:34:42 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
