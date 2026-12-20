@@ -1,0 +1,35 @@
+{
+    "created": "2026-06-02T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "02",
+    "path": "2026/06/02",
+    "text": "June 02",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "This <a href=\"https://shownotes.scripting.com/scripting/2026/06/02/macwriteForTheWeb.html\">podcast</a> is called <a href=\"https://en.wikipedia.org/wiki/MacWrite\">MacWrite</a> for the web. A coral reef for writing. I think the pieces are coming. We just need a little <a href=\"https://en.wikipedia.org/wiki/Ice-nine\">Ice-nine</a>.",
+            "created": "Tue, 02 Jun 2026 16:32:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://dri.es/grow-the-ecosystem-not-just-yourself\">Dries</a>: \"For an Open Source company, the test is not only what they build for themselves. It is what they help build for everyone.\"",
+            "created": "Tue, 02 Jun 2026 13:02:12 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://x.com/davewiner/status/2061777568081100832\">On Twitter</a>: \"I envision a network of twitter-like systems built out of components of the web and nothing more. Every part replaceable.\" ",
+            "created": "Tue, 02 Jun 2026 11:59:41 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The only twitter-like system that does text right is Elon Musk's X. I find that somewhat ironic. It's also the only twitter-like system where there's any kind of an actual community. They also have an API that works, has been around for more than a couple of years, and doesn't have a W3C working group messing with it. There's a lot of hype flying around, and we don't have any real journalists covering it so there is no real source of truth. I think the entrepreneurial twitter-likes should stop thinking in terms of owning the web and start adding back the text features the original Twitter thought the web didn't need, over 20 years ago. ",
+            "created": "Tue, 02 Jun 2026 11:55:38 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2023/11/27/rssClub.png",
+            "flInCalendar": true
+        }
+    ]
+}
