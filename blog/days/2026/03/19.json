@@ -1,0 +1,34 @@
+{
+    "created": "2026-03-19T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "19",
+    "path": "2026/03/19",
+    "text": "March 19",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://www.techmeme.com/260319/p45#a260319p45\">Bluesky raised $100 million last April</a>, just announcing it now. No doubt part of <a href=\"http://scripting.com/2026/03/10.html#a115450\">Toni Schneider's</a> cleanup, new CEO, need to get this out in public now. It was a mistake to keep it hidden. ",
+            "created": "Thu, 19 Mar 2026 20:50:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Thinking about linkblogging, my <a href=\"https://blogroll.social/\">blogroll software</a> doesn't do it correctly. When you click on the link to a linkblogged link, you must go to the place the linkblog entry points to, not the linkblog itself. I know that sounds confusing, but here's an example. It's obvious we can skip the stop and go right to the thing they were pointing to. It's awkward in the code because the RSS 2.0 item-level link element is doing double duty. I think I should add a source:linkblogLink element. I also think it's a good time to start discussing this among devs. There's some very nice fertile ground here and an opportunity to work with each other. ",
+            "created": "Thu, 19 Mar 2026 15:04:57 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I wanted to change the URL for the <a href=\"https://source.scripting.com/\">source namespace</a> in the <a href=\"http://scripting.com/rss.xml\">RSS 2.0 feed</a> for my blog, from http to https. I thought this might be a nice warmup project. Started at 9AM and it's now 10:45AM and it might work now. Let's see. Nope. Thought of something I didn't do. Let's see. <i>Yes!</i> We <a href=\"https://imgs.scripting.com/2026/03/19/properNamespaceFixed.png\">win</a>, sorta. Bing? ",
+            "created": "Thu, 19 Mar 2026 14:45:02 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I talked with a friend who makes a feed reader app, suggesting how to hook up to a <a href=\"https://this.how/linkblog/#1773928853000\">linkblogging tool</a>. Thought I would share the instructions to everyone. I'd love to see more people using software to do linkblogs, rather than do them by hand. Then we could build systems for distributing them. This is how we create markets, by getting more people automating their work, and thus we are able to connect components together. So if you make a feed reader, how about hooking up with linkblogging tools? ",
+            "created": "Thu, 19 Mar 2026 14:26:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
