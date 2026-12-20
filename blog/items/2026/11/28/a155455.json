@@ -1,0 +1,38 @@
+{
+    "text": "RSS 2.0 ==> Markdown",
+    "created": "Sat, 28 Nov 2026 15:54:55 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "I've been wringing my hands for weeks about how we're going to get beautiful new ideas flowing into BonBon. ",
+            "created": "Sat, 28 Nov 2026 15:55:15 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Then, this last week, we found the first step down the road. Bring RSS 2.0 feeds into the Markdown web. ",
+            "created": "Sat, 28 Nov 2026 15:59:39 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "So, here's a <a href=\"https://feedread.bonbonweb.org/?url=https://manton.org/feed.xml\">new app</a>, feedread.bonbonweb.org, you can use to turn a feed into a Markdown home page. And here's that page <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Ffeedread.bonbonweb.org%2F%3Furl%3Dhttps%3A%2F%2Fmanton.org%2Ffeed.xml\">viewed</a> in the BonBon demo app. It's open source, in the <a href=\"https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead\">utils folder</a> in the BonBon repo.",
+            "created": "Sat, 28 Nov 2026 16:04:17 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This is a simple low tech way to view the home page of a news site or blog. It works. It was patterned after the <a href=\"https://daveverse.org/\">daveverse</a> site that is a mirror of what's on scripting.com. I wanted this to be this simple, so the server app could be easy to understand <a href=\"https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead\">example code</a>. ",
+            "created": "Sat, 28 Nov 2026 16:05:23 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Inbound RSS is half the new social web for writers. The other half, unsurprisingly is Outbound RSS, which is far more common. ",
+            "created": "Sat, 28 Nov 2026 16:09:21 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I started a <a href=\"https://github.com/scripting/bonBon/issues/26\">discussion thread</a> on the BonBon repo, which goes into more detail and is a good place to help explore this idea.",
+            "created": "Sat, 28 Nov 2026 16:07:22 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
