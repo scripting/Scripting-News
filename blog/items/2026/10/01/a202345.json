@@ -1,0 +1,41 @@
+{
+    "text": "Feed titles for readers",
+    "created": "Thu, 01 Oct 2026 20:23:45 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "When designing your RSS feeds, the top level title should be the title of the user's account. So if Bluesky had a feed for each user, the channel-level &lt;title> element of the feed would be ",
+            "created": "Thu, 01 Oct 2026 20:23:53 GMT",
+            "subs": [
+                {
+                    "text": "<code>&lt;title>Bluesky: Mark Cuban&lt;/title></code>",
+                    "created": "Thu, 01 Oct 2026 20:26:47 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Why? Well because readers need context. And it's easy.",
+            "created": "Thu, 01 Oct 2026 20:24:58 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "And feeds are showing up in places where there isn't much room for the titles, so you have to make your characters count. ",
+            "created": "Thu, 01 Oct 2026 20:29:31 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Bluesky shows the user's address, imho it should be the string the user chooses, usually simply their name.",
+            "created": "Thu, 01 Oct 2026 20:24:33 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "The arrow points to Mark Cuban's feed from Bluesky. ",
+            "created": "Thu, 01 Oct 2026 20:29:58 GMT",
+            "inlineImage": "https://imgs.scripting.com/2026/10/01/blueskyFeedTitlesAre.png",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
