@@ -1,0 +1,34 @@
+{
+    "created": "2026-09-21T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "21",
+    "path": "2026/09/21",
+    "text": "September 21",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I asked Claude to create a <a href=\"https://github.com/scripting/helloFrontier/blob/master/docs/verbs.md\">list of all the verbs</a> in <a href=\"https://daytona.scripting.com/search?q=atlantis\">Atlantis</a>. Some of them obviously don't do anything. We don't have the <i>card</i> funtionality, or the osa, rectangle, pict, rez or point verbs. What is pikeRenderer? I think we could have a use for quicktime verbs? There's a new scheduler, I wrote it in 2014 or so, but the old one is there, and we just found a reference to it. This could make a nice community project.",
+            "created": "Mon, 21 Sep 2026 17:54:35 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Reminder to self, Frontier must have websockets verbs. I love <a href=\"https://daytona.scripting.com/search?q=websocket\">websockets</a>, and it'll fit in perfectly with everything else Frontier it does. I don't think Websockets existed when Frontier went to sleep.",
+            "created": "Mon, 21 Sep 2026 17:42:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Brian Lehrer podcast has an esp good <a href=\"https://podcasts.apple.com/us/podcast/ai-doomsday/id73331636?i=1000789814082\">one hour episode</a> with interviews about the end of the world as we know it with AI. He's so good at cutting through the hype and getting to reality as are his guests. ",
+            "created": "Mon, 21 Sep 2026 17:37:10 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I can now publish a new part to the <a href=\"https://bits.codecasting.org/frontier.root/rss.xml\">codecasting feed</a>. It was one of the things that broke in the transition to current MacOS for Frontier.  ",
+            "created": "Mon, 21 Sep 2026 17:36:07 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
