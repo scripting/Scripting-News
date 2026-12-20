@@ -1,0 +1,35 @@
+{
+    "created": "2026-07-19T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "19",
+    "path": "2026/07/19",
+    "text": "July 19",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Today we have our first <a href=\"https://github.com/scripting/rss.chat/tree/main/examples/wordpress/inboundRss\">example app for WordPress</a>. We started with an app I wrote that keeps <a href=\"http://scripting.com/2026/07/19.html#a170642\">scripting.com</a> in sync with <a href=\"https://daveverse.org/2026/07/19/#a11258\">daveverse.org</a>, a WordPress site.  I have the app running in a tab on my desktop, you don't need a server for this. We use WordLand to bridge us, but if you have good WordPress code that uses their API, you won't need that. This is also a firehose app, it doesn't read the feed, it lets rss.chat tell us, over a websocket when something new has been posted or updated. We need to break through in <a href=\"https://daytona.scripting.com/search?q=%22inbound%20rss%22\">Inbound RSS</a>. If every social site supported it, that would be the end of lock-in in the social web. Great place for WordPress to lead. ",
+            "created": "Sun, 19 Jul 2026 17:06:42 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2019/09/02/teamworkWins.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Way back in March as I was starting to work with Claude Code, I think -- we put together a <a href=\"https://this.how/ai/outliner/outliner.html\">pretty nice outliner</a> that is remarkably feature-rich. I barely remember doing this. It's what got me moving in this direction, and next month we started doing what became rss.chat. ",
+            "created": "Sun, 19 Jul 2026 17:03:25 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I <a href=\"https://demo.rss.chat/?id=180\">wonder</a> if it makes <a href=\"https://www.manton.org/2026/07/19/i-thought-our-standardsite-support.html\">sense</a> to try to implement <a href=\"https://standard.site/\">standard.site</a> in the context of rss.chat?",
+            "created": "Sun, 19 Jul 2026 16:59:02 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Just finished <a href=\"https://en.wikipedia.org/wiki/The_Expanse_(TV_series)\">The Expanse</a> for the third time. Realized that the inners of today are Silicon Valley and the Belters, that’s the web.",
+            "created": "Sun, 19 Jul 2026 15:38:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
