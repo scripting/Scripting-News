@@ -1,0 +1,76 @@
+{
+    "created": "2026-05-23T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "23",
+    "path": "2026/05/23",
+    "text": "May 23",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I archived <a href=\"https://this.how/priorArt/\">prior art as a design method</a> from 2003 on this.how.",
+            "created": "Sat, 23 May 2026 14:52:35 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I just tried the <a href=\"https://x.com/davewiner/status/2058231108764897694\">latest version</a> of the X editor. It's got all the features of <a href=\"https://textcasting.org/\">textcasting</a>. I wrote a <a href=\"https://x.com/davewiner/status/2058231108764897694\">test post</a> entitled \"X has nuked the limits, time for Bluesky to follow suit.\" I think you can tell I had fun writing it. They don't think anyone hears me, but I think they're wrong about that. The idea that they are part of the web is ludicrous. They're going to get called on it eventually. They should <a href=\"https://textcasting.org/\">fix it</a> so they are part of the web. Then we can all create. Or if you're not going to be part of the web, for crying out loud stop saying that you do. ",
+            "created": "Sat, 23 May 2026 17:06:20 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "One of the benefits of using Claude for all my coding is I'm now finding out what various things I do as standard practice are called in the outside world. Today I learned what agile is. I of course have heard it used, and even got to know the guy who coined the term. ",
+            "created": "Sat, 23 May 2026 16:17:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "There probably is a name for this development practice. Only works on a team with more two developers. At some point in a project after you've been working on Level N in the stack, you may decide you've done all you can there, and it's time for someone else to work at that level. The new person, Smith, is a maintainer, develops in small increments, fixes bugs and most important takes feature requests from the other developer, Jones, who is now creating Level N + 1. Jones is a good person to do this because they know everything about the capabilities of the lower level. But now they're going to pretend they've forgotten all that, and is looking at a whole new machine, created out of the new capabilities of Level N. That's how you build any complex layered piece of software. And because this is the method used in boostraps, you can build level N+1 using tools written in N. ",
+            "created": "Sat, 23 May 2026 13:33:39 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's really simple",
+            "created": "Sat, 23 May 2026 13:56:04 GMT",
+            "type": "outline",
+            "description": "We already have everything we need for Bluesky and WordPress to peer with each other.",
+            "subs": [
+                {
+                    "text": "My recommendation for <a href=\"https://bsky.app/profile/pfefferle.org/post/3mmh6zmfkrs2r\">Automattic</a> and Bluesky.",
+                    "created": "Sat, 23 May 2026 13:56:13 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Bluesky supports RSS 2.0 inbound and outbound.",
+                            "created": "Sat, 23 May 2026 13:56:23 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Bluesky eliminates its character limit, allows bold, italic styles. Links. Optional titles. Users can edit their posts. More <a href=\"https://textcasting.org/\">here</a>. ",
+                            "created": "Sat, 23 May 2026 13:56:34 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Automattic already fully supports RSS 2.0 in both directions, in all their products.",
+                    "created": "Sat, 23 May 2026 13:56:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This gives us the most interop with the most respect for <a href=\"http://essaysfromexodus.scripting.com/priorArtDesignMethod\">prior art</a>. No need to <a href=\"https://bsky.app/profile/pfefferle.org/post/3mmh6zmfkrs2r\">reinvent</a>. There's nothing special about Bluesky, they can use what we've all been using for 20+ years. ",
+                    "created": "Sat, 23 May 2026 13:56:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's really very simple, let's hook everything together and let the users and developers create.",
+                    "created": "Sat, 23 May 2026 14:56:47 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
