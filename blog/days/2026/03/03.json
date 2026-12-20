@@ -1,0 +1,43 @@
+{
+    "created": "2026-03-03T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "03",
+    "path": "2026/03/03",
+    "text": "March 03",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I asked Claude.ai to \"write me a nice little spreadsheet program that runs in the browser.\" <a href=\"https://this.how/ai/spreadsheet.html\">Here it is</a>. It looks like a spreadsheet app but it's missing most of the really good commands, like defining the value in one cell with the sum of two other cells using point and click. If you go down this path, ask it to keep a user's guide current, and then ask it to put in features, and just describe them in standard spreadsheet terminology. The trouble starts when you want to make something that doesn't have a standard terminology yet because it's new.  ",
+            "created": "Tue, 03 Mar 2026 14:54:55 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/03/03/reallyLittlePizza.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Then I had to ask Claude.ai to write me a <a href=\"https://this.how/ai/outliner/outliner.html\">nice little outliner</a> that runs in the browser. And it did. With a flourish. It was designed to make me the guy who designed outliners for most of a lifetime, and I have to say it was very nicely done, for a two-minute project. Even for a two-week project it's pretty nice. Then I asked it to do a <a href=\"https://this.how/ai/outliner/priorArt.opml\">priorArt outline</a>, and it looks really good in the this.how template. The power of standards. And I had a full day of work even while Claude.ai was doing these <a href=\"https://daytona.scripting.com/search?q=%22mind%20bomb%22\">mind bombs</a> for me. ",
+            "created": "Tue, 03 Mar 2026 18:33:27 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I asked for a feature of the outliner from Drummer that it automatically opens a file in read-only mode if there's a URL parameter with the address of an OPML file. <a href=\"https://this.how/ai/outliner/outliner.html?url=https://raw.githubusercontent.com/scripting/wpEditorDemo/refs/heads/main/source.opml\">Like this</a>. ",
+            "created": "Tue, 03 Mar 2026 18:57:59 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Really Simple pizza",
+            "created": "Tue, 03 Mar 2026 19:22:57 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "\"It really tastes like a pizza!!\"",
+                    "created": "Tue, 03 Mar 2026 19:23:03 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/03/03/itsAReallyASimpleAPizza.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
