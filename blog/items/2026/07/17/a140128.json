@@ -1,0 +1,6 @@
+{
+    "text": "I mentioned the <a href=\"http://scripting.com/2026/07/17.html#a125511\">previous</a> post <a href=\"https://rss.chat/?id=319\">on rss.chat</a>, and it developed into an interesting thread, something that I've never had the <a href=\"https://rss.chat/?id=322\">option to discuss</a>. AT Proto makes a similar offer to developers that we do. The difference is our world is wide open, it's just already burned-in web protocols, and imho their structure, based on an arcane and complicated <i>new</i> storage format, starts off with a pretty huge disadvantage. They had the right idea but implemented it in the wrong place. The web is (obviously) widely deployed, even in comparison to monsters like Google and Amazon -- the web is everywhere, by definition no barriers and a prejudice toward simplicity. The gifted designers at Bluesky over-engineered their protocol, piling features on before anything had been built. That's not a good way to bootstrap a protocol. I did some development on their API, and kept wondering why they think I want to learn new ways to do things that I already have a pile of working code for. No one wants to do that. ",
+    "created": "Fri, 17 Jul 2026 14:01:28 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
