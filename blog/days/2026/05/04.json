@@ -1,0 +1,92 @@
+{
+    "created": "2026-05-04T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "04",
+    "path": "2026/05/04",
+    "text": "May 04",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "It's just <a href=\"https://mindbomb.org/\">dawning</a> on me how thoroughly the AI apps are building on Markdown. People love Markdown because it's simple and its virtually impossible to screw it up, unlike HTML which got a lot of crazy-ass features in the 90s when Micosoft was trying to run the world, and then as Google took over more suspicious messes. If you stick to Markdown you get a good result, after 20+ years of dealing with all the incompatibilities of various text systems. I think this squares the reason to just build everything around Markdown. Every freaking thing. Mastodon is out of step, as is Bluesky -- I don't care about the others, honestly. It really would be a good idea to step back from Gutenberg too. It's not on the path of where text is going.  It might be a good time to re-read \"textcasting\". Every day I'm more sure it's the way to support writing on the web, and writing on the web is what we're building our future around via AI. And isn't it nice that the AI companies are on board with the web? ",
+            "created": "Mon, 04 May 2026 14:40:55 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2024/06/03/wewon.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "A <a href=\"https://imgs.scripting.com/2026/05/04/cartoon.png?nodialog\">cartoon</a> by <a href=\"https://mastodon.social/@DanMorgan@vmst.io\">Dan Morgan</a> that <a href=\"https://mastodon.social/@DanMorgan@vmst.io/116516115535309097\">illustrates</a> the role Markdown plays in AI. Text is central to how AI works, and the text we use in AI is Markdown all the way.  ",
+            "created": "Mon, 04 May 2026 15:37:21 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "2022: <a href=\"http://scripting.com/2022/08/25/210902.html?title=markdownIsJustEnoughHtml\">Markdown is just enough HTML</a>.",
+            "created": "Mon, 04 May 2026 15:42:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "In the age of AI, Markdown is even more the default choice for text, something I heartily <a href=\"https://textcasting.org/#1683751572000\">approve</a> of. And that's why I think now is a good time to sneak some new open non-silo'd technologies in there, like for example, WordPress. Open source is not the only reason WordPress is valuable, it also supports all the standards of the web. It means WordPress can tie together text on the web in a way nothing else can, and it works really well with Markdown. ",
+            "created": "Mon, 04 May 2026 11:54:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's very nice to not be working on CSS. I hate CSS. I now have a slave that does the CSS for me. ",
+            "created": "Mon, 04 May 2026 14:55:33 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I didn't invent RSS, I adopted it.",
+            "created": "Mon, 04 May 2026 15:31:07 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "One of the great contributions of AI is that you can quickly research <a href=\"https://daytona.scripting.com/search?q=%22prior%20art%22\">prior art</a> for any design decision you need to make. You don’t have to relearn every lesson that people who came before you learned. Study history or repeat mistakes.",
+            "created": "Mon, 04 May 2026 11:36:33 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "My father was a professor at Pace Univ in NYC. When he retired, he used my blogging software to create a book for his students at <a href=\"https://mbatoolbox.org/\">mbatoolbox.org</a>. Over the years the site moved a few times, and the http protocol was hacked by Google. I used Claude yesterday to get it working again. I'm glad to get this off my todo list. He put the work in because he wanted to leave this behind. My job is to make sure it survives as long as I can. And Claude makes short work of it. I put a copy of the website in a spare folder, and opened Claude Code in the folder, said what the problems are. We worked together and in about an hour it worked again. It could certainly look better, but that was his thing not mine.  ",
+            "created": "Mon, 04 May 2026 11:29:12 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Does Claude have a mind?",
+            "created": "Mon, 04 May 2026 20:42:07 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I'll let you be the judge.",
+                    "created": "Mon, 04 May 2026 20:42:20 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Claude and I have a convention. I've asked it to keep a file named handoff.md. At the end of every session I tell it to update the file with where we left the project at the end of the session, it does, and then I take a break. When I come back, first thing I say is \"please read handoff.md.\" This time it came back in no time and said it read it. I asked \"how do you read it so fast?\" It said something that indicated for the first time that it is aware that our minds work differently, somthing I feel the need to remind it fairly regularly. ",
+                    "created": "Mon, 04 May 2026 20:42:29 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "\"I don't really 'read' it the way you do. The whole file lands in my context as one chunk -- 344 lines of text -- and I process it in parallel rather than left-to-right. There's no inner voice sounding out words, no eye that has to travel down the page. It arrives all at once and I work from it.",
+                    "created": "Mon, 04 May 2026 20:45:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "\"The tradeoff: I don't get the slow-absorption pass that comes from reading at human speed. Things that would jump out to you on a careful read can blur together for me. So fast intake, shallower retention -- which is part of why handoff.md exists in the first place.\"",
+                    "created": "Mon, 04 May 2026 20:45:26 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I'm reading a science fiction book now that has a human meeting an alien far out in space, both scientists from different planets in different solar systems. I think what we're doing now is just that, exploring a new species, a new form of intelligence. We can argue about whether it's conscious or sentient, but I promise you, it has a mind. That's why so many science people are so blown away about what we're all doing now. ",
+                    "created": "Mon, 04 May 2026 20:47:00 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
