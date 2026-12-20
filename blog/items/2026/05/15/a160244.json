@@ -1,0 +1,6 @@
+{
+    "text": "Thinking about adding &lt;source:inReplyTo> to the <a href=\"https://source.scripting.com/\">source namespace</a>. Its value is a URL, by default, and has an optional isPermaLink attribute, a boolean, to indicate if it's not a permalink. Works just like the guid element in <a href=\"https://cyber.harvard.edu/rss/rss.html#ltguidgtSubelementOfLtitemgt\">RSS 2.0</a>. I will also add support for that in the FeedLand database, and flow it out through the <a href=\"https://github.com/scripting/feedlandSocket\">socket interface</a>. Actually that's pretty close to a full spec, at least in rss.land where we take simplicity seriously. ;-)",
+    "created": "Fri, 15 May 2026 16:02:44 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
