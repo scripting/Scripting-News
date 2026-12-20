@@ -1,0 +1,53 @@
+{
+    "text": "daveMigrates, and a personal note",
+    "created": "Sun, 27 Sep 2026 15:13:21 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "When I started the Atlantis project, a port of UserLand Frontier to modern system, I had a goal in mind that has been achieved. It was part of a project I named <a href=\"https://imgs.scripting.com/2026/09/27/daveMigrates.png\">daveMigrates</a>. The goal was to use new hardware and system software to do the work I was doing in Frontier. ",
+            "created": "Sun, 27 Sep 2026 14:59:34 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "At first we got a portion of Frontier working, planning to use <a href=\"https://daytona.scripting.com/search?q=%22Electric%20Drummer%22\">Electric Drummer</a> as the UI. It took about five minutes to realize that would mean reimplementing most of what's in Frontier in a new way in Drummer's UI which is very different from Frontier's. I could see that porting the whole thing would be faster, so that's how we proceeded. ",
+            "created": "Sun, 27 Sep 2026 15:25:54 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Now, there are lots of bugs and some big features missing, but it actually does all that Frontier does that I need for my work, which I have proven by doing the work. A lot of the verbs haven't been ported but they won't be -- they're no longer relevant in the world of 2026. And there are new verbs for Markdown, and kernelized verbs for JSON. The core verbs have been ported. We've been gradually working on getting Manila to run, it's probably the most complex piece of software that was ever written in Frontier, at least by UserLand. But we can compile and run the DocServer app, which is itself quite large and written in a different style from how we work now. All the work in Manila was why we got so far with DocServer so quickly. ",
+            "created": "Sun, 27 Sep 2026 15:14:35 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Why this is a personal note -- I'm pretty sure the goal of <i>daveMigrates</i> has been achieved. To the extent that's true, all work beyond this point is for my love of Frontier, basically my life's work and why we were able to move so fast in the early days of the web. I want there to be a good record of what it does and how it works, and it to serve as prior art to future developers my friend Claude (who now probably has a more complete picture of how Frontier works than any human and I am glad of that, unlike other creative people who dream of getting paid for stuff that people aren't paying for). ",
+            "created": "Sun, 27 Sep 2026 15:16:12 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "We will release the source, and it will be available as a download, and we will port the support parts, and I'll stay with it as long as it makes sense and I have the time and good health. ",
+            "created": "Sun, 27 Sep 2026 15:17:23 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Whether it advances beyond that involves a lot of factors. I really want to get back on course with RSS.chat and FeedLand asap. These two products were designed to be connected, one for writing, the other for reading, and to take it far beyond the blogging paradigm that was pushed aside by Twitter et al in 2006. I wrote about this <a href=\"http://scripting.com/2026/09/25.html#a205506\">on Friday</a> in the continued dialog with Toni Schneider. He wrote in his product, Bluesky, and I wrote in my product RSS.chat. And that is right, and they should work much better with each other. Choice everywhere is the foundation of the web. The tech industry has tried to undermine that, and generally has succeeded but I have not given up. :smile:",
+            "created": "Sun, 27 Sep 2026 15:17:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "In the web that I envision, it wouldn't matter where each of us wrote, we could also read where we want to read. Small parts loosely joined. All parts replaceable. A lot of things have to happen to get there, but I'm going to put out a demo of what I have in mind. It's far from impossible, we already have the core technology to create the bridge. It's called RSS 2.0 with a few new elements. ",
+            "created": "Sun, 27 Sep 2026 15:19:25 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "See <a href=\"https://source.scripting.com/social.opml\">RSS as a social network</a> for a technical walkthrough.",
+            "created": "Sun, 27 Sep 2026 15:34:06 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It may sound futuristic, but it really isn't. We did wonderful things for MP3s with podcasting, all I want now is to <a href=\"https://textcasting.org/\">do the same for text</a>. All we need there is a standard for text that's as strong as the one for sound, MP3. And for that we have two excellent places to start -- Markdown and RSS 2.0. As we used to <a href=\"https://daytona.scripting.com/search?q=bing\">say</a> in ye olde school blogosphere -- <i>bing!</i>",
+            "created": "Sun, 27 Sep 2026 15:19:35 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
