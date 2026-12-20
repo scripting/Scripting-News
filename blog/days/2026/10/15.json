@@ -1,0 +1,23 @@
+{
+    "created": "2026-10-15T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2026/10/15",
+    "text": "October 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Reminder, <a href=\"https://daytona.scripting.com/search?q=Atlantis\">Atlantis</a> is the codename for the new Frontier that runs in Electron. As I work on other projects now, it's not on my front burner, but in a way it is, because I'm using it constantly as I work on FeedLand and the other project. We just released a new set of parts that make it possible for it to open a Markdown file for reading when you 2-click on it in the Finder. Things like that are great to add, because they fit into the 2026 web environment. How did I discover that? Accidentally 2-clicked on a .md file, expecting Atlantis to open it, and it just sat there. Filling in things like that. And for some reason it can't get the find command ported from the C kernel to the new JavaScript one. I have told it countless times that the source of truth is the 2014 repo. I told it again. A neat way to follow this project is to subscribe to the <a href=\"https://bits.codecasting.org/frontier.root/rss.xml\">codecasting feed</a>, the comment for each new part release gives you an idea where some of the work is going on.  ",
+            "created": "Thu, 15 Oct 2026 13:51:49 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/09/12/plato.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Google just warned me about a stories.scripting.com <a href=\"http://stories.scripting.com/2007/02/18/continuingWithCodecasting.html\">blog post</a> from 2007. Perfectly safe archive. Want to know how we started doing code distribution via RSS? Google thinks it's a dangerous site. I'm getting so angry at their condescension. Not a good <a href=\"https://imgs.scripting.com/2026/10/15/googleDefamesScriptingCom.png\">look</a> for a tech giant trying to convince people that their AI model is better than the others. They don't care about the truth or being honest, or protecting unique resources, or the history of the medium they helped build. Google, some day someone will want to know what you destroyed. I'm going to make sure that part is <i>easy</i> to find. (BTW, the irony of Google's blockage, the page it warns you about is a freaking 404. That's the real enemy of historic sites. Linkrot. Wouldn't be cool if instead of tearing down the web they helped keep it running? The people running these companies are children. They positioning themselves with hate, what do you think comes right back to them.)",
+            "created": "Thu, 15 Oct 2026 14:08:02 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
