@@ -1,0 +1,46 @@
+{
+    "text": "lobste.rs discussion re BonBon",
+    "created": "Mon, 23 Nov 2026 15:01:03 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "A few quick responses to a <a href=\"https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_ixfjpb\">discussion thread</a> about BonBon. ",
+            "created": "Mon, 23 Nov 2026 15:01:13 GMT",
+            "flNumberedSubs": "true",
+            "subs": [
+                {
+                    "text": "We definitely do allow the client to control the <a href=\"https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_jjrbdi\">appearance of writing</a>. That's a very basic principle. I've written about it a lot and it's in the product. We didn't eliminate CSS or JavaScript, we just gave that power to the reader, not the writer. ",
+                    "created": "Mon, 23 Nov 2026 15:02:03 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_iihkrq\">Why base it on Markdown</a>? Because it's the obvious choice. If there weren't such a universal trust in Markdown, BonBon wouldn't be possible. It's playing the same role as MP3 did in establishing podcasting. And the different dialects aren't a problem, there is a core set of features they agree on. We'll get by. ",
+                    "created": "Mon, 23 Nov 2026 15:03:36 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_3zimpx\">Jimmv</a>: \"But on my phone, clicking the link just gives me a Markdown doc, unrendered. What am I missing?\" Grab the URL of the markdown file, go to demo.bonbonweb.org, and paste the url into the text box at the top. You will see a rendered version. It does the same thing as the standalone BonBon app. We realized that to get started, almost no one would have the browser, so we created the demo site that runs inside an HTML-based browser. ",
+                    "created": "Mon, 23 Nov 2026 15:06:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_atzcwc\">Does it have LaTeX for math?</a> No. But you have given me something to look into with Claude Code. Thanks! ",
+                    "created": "Mon, 23 Nov 2026 15:07:56 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Is it possible to make a a <a href=\"https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_kmmbwt\">Firefox addon that renders Markdown</a> content to HTML? You don't need an add-in, jut follow the instructions for Jimmv above. ",
+                    "created": "Mon, 23 Nov 2026 15:09:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "\"Oh, nice! I've been saying for a while that browsers should have <a href=\"https://lobste.rs/s/l8u1tj/good_morning_welcome_my_idea_new_web#c_ixfjpb\">native support</a> for rendering markdown docs, it's nice to see somebody else saying it too!\" And we hope the HTML browsers adopt this. As well as Twitter, Facebook, Mastodon, Bluesky, Threads etc. We need to get out of the age of character limits, no titles possible, no editing -- etc etc. This is how writing on the web got destroyed. It was confined to silos that didn't peer with other systems. They wouldn't listen to our ideas so we made the software for them to compete with. ;-)",
+                    "created": "Mon, 23 Nov 2026 15:11:11 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
