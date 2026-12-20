@@ -1,0 +1,49 @@
+{
+    "text": "Flip switches",
+    "created": "Thu, 04 Dec 2025 21:21:43 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "In software, I like to have multiple ways to view the same data. In one context it's an outline, then flip a switch and now it's a graphic.  ",
+            "created": "Thu, 04 Dec 2025 21:22:38 GMT",
+            "flBulletedSubs": "true",
+            "subs": [
+                {
+                    "text": "<a href=\"https://en.wikipedia.org/wiki/MORE_(application)\">MORE</a> shipped at <a href=\"https://daytona.scripting.com/search?q=%22living%20videotext%22\">Living Videotext</a> for the Mac in 1986. You start with an outline and flip a switch to turn it into a tree chart. Flip it back to make a change, then flip it again to see the change in a tree chart. Or flip the outline to reveal a set of presentation slides. People loved the idea that they could create graphics entirely by writing and reorganizing and then flipping a switch. That was the <a href=\"https://en.wikipedia.org/wiki/Killer_application\">killer feature</a> in the demos we did at trade shows. ",
+                    "created": "Thu, 04 Dec 2025 21:23:08 GMT",
+                    "image": "https://imgs.scripting.com/2023/02/28/presidentCarter.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Before that in <a href=\"https://daytona.scripting.com/search?q=lbbs\">LBBS</a>, a bulletin board system I wrote and ran on an Apple II in my Menlo Park living room in the early 80s, I had two views of the message structure, reverse chronologic and a hierarchic thread structure. You could always flip a switch and see the post you're looking at in the other view. If you're catching up and want to see where in the tree this message lives you, flip the switch. If you've come across a two year old post in the tree, and want to see what else was going on in 1982 (for example), flip the switch into the message scanner, and you've gone back in time. And the flip-switch was instantaneous and required one gesture, no thinking on your part. ",
+                    "created": "Thu, 04 Dec 2025 21:25:36 GMT",
+                    "image": "https://imgs.scripting.com/2025/12/04/ucsdPascal.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And then <a href=\"https://daytona.scripting.com/search?q=Manila\">Manila</a>, many years later, written in \"Frontier\", started as a discussion group. It was the software behind <a href=\"https://discuss.userland.com/msg000001.html\">discuss.userland.com</a>, which was where the initial blogosphere formed in 1998 and 1999. Go through the archive to see for yourself. But then we had the idea that hey this could be a blog, so when you created a blog post, unwittingly behind the scenes, it just created a discussion post. So all you had to do was flip a switch when you were reading a post, and see the post in the discussion group. There's that duality again.  ",
+                    "created": "Thu, 04 Dec 2025 21:26:40 GMT",
+                    "image": "https://imgs.scripting.com/2022/03/14/goodbyeBlueMonday.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm working on discourse with \"WordLand\" in the middle, and <a href=\"https://daytona.scripting.com/search?q=wordpress\">WordPress</a> at the <a href=\"https://en.wikipedia.org/wiki/Graph_theory#Directed_graph\">edges</a>, where a comment is also a blog post. Readers might not know that they're reading something that has a dual life as a comment linked to someone else's post. There can be a flip-switch in both views that lets you go back and forth. I can only guarantee that the flip switch will be in my software, since this will be an open network, there can be any number of different ways to view the content. ",
+            "created": "Thu, 04 Dec 2025 21:40:36 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "As <a href=\"https://en.wikipedia.org/wiki/Guy_Kawasaki\">someone</a> famous once <a href=\"http://scripting.com/davenet/1994/11/26/letathousandflowersbloom.html\">said</a> \"Let a thousand flowers bloom.\" ",
+            "created": "Thu, 04 Dec 2025 22:08:29 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Why should comment writing not have all the features of blog post writing? Why invent a new more limited text type instead of reusing the one you created for blogging? That's where <a href=\"https://daytona.scripting.com/search?q=factoring\">factoring</a> comes in. ",
+            "created": "Thu, 04 Dec 2025 21:45:36 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
