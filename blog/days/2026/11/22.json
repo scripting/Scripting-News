@@ -1,0 +1,41 @@
+{
+    "created": "2026-11-22T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "22",
+    "path": "2026/11/22",
+    "text": "November 22",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "A friend asks what's the deal with the dog. Once a very long time ago, when I was living in Silicon Valley, I had a <a href=\"https://en.wikipedia.org/wiki/Labrador_Retriever\">black lab</a> named BonBon. She was a handful, for sure -- and I didn't know anything about training dogs, so she was also pretty wild. But she had the biggest heart and was totally devoted to me, and was pretty much my constant companion. Her joy in life was infectuous and memorable. Now I don't want to sound all gushy (go ahead) but BonBon the software which is named after BonBon the pup, gives me that feeling of joy too. I loved the web as much as I ever loved anything, because it blew open the doors on a really fucked up industry run by total children, whose first impulse was to destroy anything they could, even if it wasn't in their way. They did that to the web. But the web, via BonBon, says basically, <b>you can do it</b>. The courage of that little dog, BonBon, with the same name in two different contexts, reminds me that <a href=\"https://dave.writersweb.org/scripting/2026/11/22/a151736.md\">this</a> is right, and it is <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fdave.writersweb.org%2Fscripting%2F2026%2F11%2F22%2Fa151736.md\">working</a>. ",
+            "created": "Sun, 22 Nov 2026 15:17:36 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/11/06/bonbon.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://github.com/scripting/bonBon/issues/16\">BonBon v0.6.56</a>. Lots of fixes and small features. Responding to user reports and requests. ",
+            "created": "Sun, 22 Nov 2026 16:20:53 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://github.com/scripting/bonBon/issues/1#issuecomment-7079011568\">Scott Hanson</a> is working on connecting WordPress and BonBon. We're going to get a great connection. Getting a WordPress site onto the Markdown web should be a simple set of prefs.  ",
+            "created": "Sun, 22 Nov 2026 16:18:55 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We've released new server software called <a href=\"https://github.com/scripting/bonBon/tree/main/utils/siteBuilder\">bonbonSiteBuilder</a>, primarily for people who run servers and want to manage a set of blogs that share a domain. We will have a service opening soon built on this, and it will be much easier for writers to jump onto the Markdown web. Which of course is the top of the peak. From there, with good examples for reading and writing, we can start building a network of apps. ",
+            "created": "Sun, 22 Nov 2026 17:58:10 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Once again the browser-based JavaScript app that keeps <a href=\"https://daveverse.org/\">daveverse.org</a> in sync with <a href=\"http://scripting.com/\">scripting.com</a> went down for four very big days this week. I didn't notice. So if you're following that feed, I apologize for all the reading I just dumped into your timeline. I would have been better off if I had written it as a Node app.",
+            "created": "Sun, 22 Nov 2026 18:28:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
