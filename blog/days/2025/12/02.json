@@ -1,0 +1,71 @@
+{
+    "created": "2025-12-02T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "02",
+    "path": "2025/12/02",
+    "text": "December 02",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Today's song: <a href=\"https://www.youtube.com/watch?v=nHcGkGdiEHc\">Old Folks Boogie</a>. <i>Sooooo</i> you know that you're over the hill when your mind makes a promise that your body can't fill.  ",
+            "created": "Wed, 03 Dec 2025 02:47:19 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "There's a question going around in WordPressLand as to whether there are any RSS apps. Yes, of course there are. Have a <a href=\"http://scripting.com/images/2025/12/02/blogroll.png\">look</a> at \"daveverse\", in the right margin. That's a feed reader. All the feeds I follow personally. When one of them updates it goes to the top. You can see the five most recent posts by clicking on the wedge next to the title, and from there, you can go to the website by clicking the link. That's available as a <a href=\"https://github.com/a8cteam51/feedland-blogroll\">WordPress plug-in</a>. ",
+            "created": "Wed, 03 Dec 2025 02:30:28 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2019/09/14/rssCoffeeCup.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "On Saturday I <a href=\"http://scripting.com/2025/11/29/165203.html\">reported</a> a problem with WordPress feeds that created a problem for the software I was working on. It's Tuesday now, and <a href=\"https://github.com/scripting/Scripting-News/issues/342#issuecomment-3592400879\">it's fixed</a>. This really feels good. Thanks Jeremy! The WordPress community is special. Never seen a big product like WordPress respond so quickly. ",
+            "created": "Tue, 02 Dec 2025 19:12:25 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I asked ChatGPT to <a href=\"https://gist.github.com/scripting/43a643d52f52a6074d4a5488bfe65c5e\">write an email</a> to Sam Altman for me. It's about a possible way to compete with Google. ",
+            "created": "Tue, 02 Dec 2025 23:48:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Pluribus spoilers below",
+            "created": "Tue, 02 Dec 2025 16:06:44 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Theories on what's actually going on. ",
+                    "created": "Tue, 02 Dec 2025 16:06:52 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "It's a love story between Carol and Zosia. You <i>can</i> fall in love with a person with no sense of self. They plotted to have Helen killed, and waited until Carol's \"f*ckable\" judgment turns into real love. They get married and everyone lives happily ever after.",
+                            "created": "Tue, 02 Dec 2025 16:07:03 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Alternate theory -- the original people are still in their bodies, suppressed to keep quiet. Inside they're screaming to be saved, as pissed off as Carol. They want their bodies back. They have the ability to write messages on their skin, so what Carol saw at the end of the last episode was a corpse with the words HELP ME! visible on the body's belly.",
+                            "created": "Tue, 02 Dec 2025 16:07:50 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Another alternate theory about the end of the last episode -- it took a moment for Carol to recognize her own body, possibly dead, and realizing this is all a dream. It's another version of <a href=\"https://daytona.scripting.com/search?q=%22the%20matrix%22\">The Matrix</a>, where this is the fake reality that we've been seeing. None of this is really happening. (Like the end of the Bob Newhart show?)",
+                            "created": "Tue, 02 Dec 2025 16:07:02 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Also is Plur1bus like Saul Goodman, in that if you say it a different way it has a message encoded? The 1 instead of an i seems like a clue.",
+                    "created": "Tue, 02 Dec 2025 16:12:30 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
