@@ -1,0 +1,55 @@
+{
+    "created": "2026-12-16T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "16",
+    "path": "2026/12/16",
+    "text": "December 16",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "We worked on feedland.org today",
+            "created": "Wed, 16 Dec 2026 22:31:55 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Today was a long day getting the latest version of FeedLand running on what will be the new feedland.org. ",
+                    "created": "Wed, 16 Dec 2026 22:25:23 GMT",
+                    "type": "outline",
+                    "image": "https://imgs.scripting.com/2024/06/11/nakedJenToday.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It was the first public FeedLand server, and it's had a rough life. It was taking a long time to move, problems kept popping up. I decided to give it a fresh start. ",
+                    "created": "Wed, 16 Dec 2026 22:32:35 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We saved copies of all users' OPML subscription lists so if you want to make the transition it should happen pretty quickly. ",
+                    "created": "Wed, 16 Dec 2026 22:32:44 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And it will give us a good testbed for the new version of FeedLand, version 2. It's been lagging behind the other projects as a Claude Code project, now we can move to release. ",
+                    "created": "Wed, 16 Dec 2026 22:32:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I'm going to put up a form for people who want use feedland.org when we restart it in the next few days (knock wood). I'd like the people who join to feel like part of a community who will help us move the product forward, by giving feedback and building apps, think about it -- FeedLand has great APIs, mostly not widely explored. And most important use it to be your RSS hub on the web. ",
+                    "created": "Wed, 16 Dec 2026 22:33:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "FeedLand is different from the other RSS reader apps -- it's set up like a social network. Everyone's subscription lists are public and you can click a checkbox to subscribe to any feed. It has all the affordances that made Twitter so easy to use, something that has never migrated back to RSS, until FeedLand. ",
+                    "created": "Wed, 16 Dec 2026 22:34:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And of course it handles Markdown very nicely as you might imagine. ;-)",
+                    "created": "Wed, 16 Dec 2026 22:36:26 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
