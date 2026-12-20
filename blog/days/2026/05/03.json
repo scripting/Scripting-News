@@ -1,0 +1,41 @@
+{
+    "created": "2026-05-03T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "03",
+    "path": "2026/05/03",
+    "text": "May 03",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Everyone is working on something with Claude. ",
+            "created": "Sun, 03 May 2026 17:25:48 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Heard on the internets ad nauseum. \"I know how to do what you do much better than you do.\"<i> You don't.</i> ",
+            "created": "Sun, 03 May 2026 17:24:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I have a <a href=\"https://wp.feedland.org/\">single page site</a> with all the WordPress news. Bookmark it. Here's the <a href=\"https://feedland.social/opml?screenname=davewiner&catname=wordpress\">OPML subscription list</a>, import it into your feed reader, get the news as you like it. WordPress is an amazing platform with a blogging community that we just can't see. And once we're listening, more will appear. It's a great idea exchange platform. So -- are there any great WordPress news feeds we're missing? Please share <a href=\"https://github.com/scripting/feedlandSupport/issues/252\">here</a>. ",
+            "created": "Sun, 03 May 2026 19:18:29 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2019/09/10/drummer.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I was just marveling with Claude about how well all the pieces are fitting together: two databases, connected by an  RSS 2.0 feed and a websocket pipe all had to agree how to communicate the same object. Worked the first time. <a href=\"https://daytona.scripting.com/search?q=%22Small%20pieces%20loosely%20joined%22\">Small pieces loosely joined</a>.  ",
+            "created": "Sun, 03 May 2026 17:11:45 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Scoble asks <a href=\"https://x.com/bullmancuso/status/2050926863648702490\">on Twitter</a> if there are successful companies that have an open source product. There are lots of them. There are markets where users and developers won't even consider your product or service if it isn't open source. It's a trust issue. I offered an <a href=\"https://x.com/bullmancuso/status/2050946354164195800\">example</a>, WordPress, which probably wouldn't have launched well if it wasn't open source. ",
+            "created": "Sun, 03 May 2026 14:32:59 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
