@@ -1,0 +1,83 @@
+{
+    "created": "2026-07-09T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "09",
+    "path": "2026/07/09",
+    "text": "July 09",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Can RSS be a social network? ",
+            "created": "Thu, 09 Jul 2026 15:20:01 GMT",
+            "subs": [
+                {
+                    "text": "Back in 2022 I wrote a bit called <a href=\"https://textcasting.org/\">textcasting</a>. I felt it was so important it deserved its own domain. ",
+                    "created": "Thu, 09 Jul 2026 15:55:18 GMT",
+                    "image": "https://imgs.scripting.com/2024/12/25/leftfacingsanta.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Textcasting summarized the wrong turn we took when Twitter took over discourse, basically stripping all the features the web needed to be a great writing environment. Textcasting said this is what we have to have to get back on track.  ",
+                    "created": "Thu, 09 Jul 2026 16:07:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Meanwhile all I wanted was a nice little social network to use with a few of my programming buddies. ",
+                    "created": "Thu, 09 Jul 2026 15:56:01 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "To bootstrap a simple distributed network based only on web standards, with every part replaceable. ",
+                    "created": "Thu, 09 Jul 2026 15:16:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I thought you could do it with RSS 2.0, OPML, Markdown, SQL and Web Sockets.",
+                    "created": "Thu, 09 Jul 2026 16:00:05 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It would work <a href=\"https://textcasting.org/\">like podcasting</a>, anyone can publish, anyone can read. ",
+                    "created": "Thu, 09 Jul 2026 13:34:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We can all have different spins on user experience, there should be <i>lots</i> of approaches, an infinite number of ways for people to connect, but we must all interop at a basic level, so users can use any software they want at either end to implement the network. ",
+                    "created": "Thu, 09 Jul 2026 13:34:04 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We'd think of text the same way you think of MP3. It just should work everywhere. No one would ever say that MP3s could only be 300 seconds long. Or you can't play music, or have more than one person. Laughable, right? ",
+                    "created": "Thu, 09 Jul 2026 15:57:13 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There's no mystery to this. The fact that our text can't go everywhere is because the big networks don't want to be compatible with each other. Bad for business. ",
+                    "created": "Thu, 09 Jul 2026 16:01:06 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The right way, the way the web would do social networking: Every part is replaceable. Interop everywhere.",
+                    "created": "Thu, 09 Jul 2026 15:17:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There is no platform vendor. It's like the web because it <i>is</i> the web.  ",
+                    "created": "Thu, 09 Jul 2026 15:18:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "That's my dream platform. ",
+                    "created": "Thu, 09 Jul 2026 15:58:31 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: Spoiler alert -- the answer to the title question is yes of course. :smile:",
+                    "created": "Thu, 09 Jul 2026 20:35:27 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
