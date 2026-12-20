@@ -1,0 +1,54 @@
+{
+    "text": "Finding the Microsoft video",
+    "created": "Fri, 22 May 2026 13:07:14 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "In yesterday's <a href=\"https://shownotes.scripting.com/scripting/2026/05/21/wrappingAiInTheWeb.html\">podcast</a> I mentioned a Microsoft promotional video from the 90s. JY Stervinou on Twitter asked if he had found it, and it was close but it was the video I was talking about. So I checked in with Claude with this prompt.",
+            "created": "Fri, 22 May 2026 13:07:24 GMT",
+            "subs": [
+                {
+                    "text": "there was a microsoft promotional video in the 90s featuring bill gates and steve ballmer riding up front in a car, it's a ripoff of a volkswagon commercial, the music is catchy song Da Da Da. they drive around and then see a Sun Microsystems computer, they pick it up but it smells bad (apparently) and they drop it off in someone's garbage. i can't find the video on the web, can you?",
+                    "created": "Fri, 22 May 2026 13:08:19 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "It found a <a href=\"https://www.youtube.com/watch?v=QtrmeorJdfc\">low rez version</a> of the video on YouTube, with a comment.",
+            "created": "Fri, 22 May 2026 13:09:10 GMT",
+            "subs": [
+                {
+                    "text": "It's a spoof of the 1997 Volkswagen Golf commercial, with Ballmer and Gates driving a Golf, picking up a Sun workstation and later rejecting it. The \"Da Da Da\" <a href=\"https://www.youtube.com/watch?v=lNYcviXK4rg\">track</a> is by the German band Trio. One source describes the dropped computer as an old IBM rather than Sun, so accounts differ on that detail, but the Know Your Meme <a href=\"https://knowyourmeme.com/videos/118320-microsoft\">listing</a> specifically says Sun workstation, matching what you remember.",
+                    "created": "Fri, 22 May 2026 13:10:05 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's the low-rez video at 1/4 size.",
+            "created": "Fri, 22 May 2026 13:22:50 GMT",
+            "subs": [
+                {
+                    "text": "<iframe width=\"280\" height=\"157\" src=\"https://www.youtube.com/embed/QtrmeorJdfc?si=qxnm9K_fmqRiQIZi\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+                    "created": "Fri, 22 May 2026 13:13:49 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "The computer in the video I saw was definitely a Sun workstation. It wouldn't make much sense for it to be an IBM in 1997, Microsoft had already passed over IBM, they were in the middle of the <a href=\"https://daytona.scripting.com/search?q=%22Java%20Wars%22\">Java Wars</a> with Sun, and there even is a Sun response to the Microsoft video with two actors playing Gates and Ballmer, and in the end Sun CEO Scott McNealy shows up, after (it turns out) Gates smells and the Sun terminal is still in the back seat and users and developers are still nowhere in sight.",
+            "created": "Fri, 22 May 2026 13:10:25 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I imagine there are a few old time Microsoft people still following this blog, if anyone has a decent resolution version of the Da Da Da video, I'd love to get a good version on the web of 2026.",
+            "created": "Fri, 22 May 2026 13:11:46 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
