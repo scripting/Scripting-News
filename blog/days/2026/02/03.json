@@ -1,0 +1,41 @@
+{
+    "created": "2026-02-03T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "03",
+    "path": "2026/02/03",
+    "text": "February 03",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Interesting <a href=\"https://x.com/karpathy/status/2018043254986703167\">post on Twitter</a> by an OpenAI co-founder, <a href=\"https://en.wikipedia.org/wiki/Andrej_Karpathy\">Andrej Karpathy</a>, about the value of \"RSS\". I've seen it said elsewhere, that RSS and ChatGPT are particularly well-suited for each other. I don't understand the connection, other than RSS is always useful, as a way of formalizing the output of an app so other apps can use it as input. Another thing AI apps have in common with <a href=\"https://xmlrpc.com/\">work</a> we've <a href=\"https://imgs.scripting.com/2026/02/03/systemVerbsApps.png\">done</a> in the past is the ability to <a href=\"http://scripting.com/frontier/manual/chapter05.html\">script apps</a>, which was one of the big features of Frontier esp on the Mac starting in the early 90s. This started out just for desktop apps but worked just as well for web apps, once that opportunity became available. I felt strongly that the Mac with it's very functional GUI could benefit from a powerful system-level scripting language with the UI objects being scriptable, and the data of the apps accessible via script. That kind of duality is still a common theme in computer work, I'm doing the same kind of thing with WordPress, as the OS for the web, and making it possible to create different UIs in ways that earlier social web apps can't. I think that functionality as with the others will pair very nicely with ChatGPT and its cousins. ",
+            "created": "Tue, 03 Feb 2026 14:15:06 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/07/23/dorothy.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://imgs.scripting.com/2026/02/03/systemVerbsApps.png\">Screen shot</a> of <a href=\"https://www.google.com/search?q=%22system.verbs.apps%22\">system.verbs.apps</a> as it appeared in my frontier.root frozen sometime in the early 00s. I wrote a quick <a href=\"https://mastodon.social/@davew/116007280701069315\">Mastodon post</a> about this. So many stories to tell about each of these projects. Looking at the list and realize we got all those people to work together. They don't talk about that when the write the history, but that is the real accomplishment. There is so much really good tech that ends up lost to history because people wouldn't open their eyes and see that they weren't alone. That might be the biggest flaw in the design of our species, that it's so rare that we get together on the way things should work. Other examples -- MP3, QuickDraw, HTML.  And so much time wasted replacing things that already worked fine. (Think of all the programming languages invented in the last 20 years. What a waste of resources. No doubt the AI's have already created a meta-language to compile all that code into. If they could think, what would they think of us for not paying attention to each other.)",
+            "created": "Tue, 03 Feb 2026 14:46:24 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "1996: <a href=\"http://scripting.com/frontier/snippets/nerdsguide.html\">Nerd's Guide to Frontier</a>. ",
+            "created": "Tue, 03 Feb 2026 15:02:16 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "for developers who don't use ai -- here's the kind of question i ask chatgpt. \"i have a div that contains icons that are either svg's or font-awesome i's. if it were text, i'd use font-size to control the size of the icons, which won't work here. what's the right way to do it?\" ",
+            "created": "Tue, 03 Feb 2026 17:32:04 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://mastodon.social/@davew/116008094495722804\">apple is a company</a>, very good at selling itself as a lifestyle. but there's only one person, who's been gone for 15 years, who could keep that reality distortion field inflated. ",
+            "created": "Tue, 03 Feb 2026 18:24:49 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
