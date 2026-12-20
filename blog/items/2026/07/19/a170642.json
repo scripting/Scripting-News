@@ -1,0 +1,7 @@
+{
+    "text": "Today we have our first <a href=\"https://github.com/scripting/rss.chat/tree/main/examples/wordpress/inboundRss\">example app for WordPress</a>. We started with an app I wrote that keeps <a href=\"http://scripting.com/2026/07/19.html#a170642\">scripting.com</a> in sync with <a href=\"https://daveverse.org/2026/07/19/#a11258\">daveverse.org</a>, a WordPress site.  I have the app running in a tab on my desktop, you don't need a server for this. We use WordLand to bridge us, but if you have good WordPress code that uses their API, you won't need that. This is also a firehose app, it doesn't read the feed, it lets rss.chat tell us, over a websocket when something new has been posted or updated. We need to break through in <a href=\"https://daytona.scripting.com/search?q=%22inbound%20rss%22\">Inbound RSS</a>. If every social site supported it, that would be the end of lock-in in the social web. Great place for WordPress to lead. ",
+    "created": "Sun, 19 Jul 2026 17:06:42 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2019/09/02/teamworkWins.png",
+    "flInCalendar": true
+}
