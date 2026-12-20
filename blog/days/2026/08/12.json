@@ -1,0 +1,23 @@
+{
+    "created": "2026-08-12T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "12",
+    "path": "2026/08/12",
+    "text": "August 12",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "If you run a tech company I hope you didn't lay off most of your programmers last year when that was the hype -- don't wait too long before you fire your human developers. I'm now doing my second big project with Claude Code, <i>not</i> an experiment, and we're going through the same mess we went through last time. I know what I want, I can show it what I want, give it docs for what I want, and it keeps leading me into different corners that have nothing to do with it. When it clicks, it can go faster than a thousand programmers and it's a miracle, and when we can harness it to the job we want to do it's incredibly economical. $100 for $1 million of work. That's why you see me full of gusto for that mode. What I haven't written about how when you slow to nothing, back and forth, and you get no closer. I hate this kind of work, esp the role I have to play in it. ",
+            "created": "Wed, 12 Aug 2026 13:14:35 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/05/10/andNowForSomethingCompletelyDifferent.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I just went through hell trying to respond to an email that came to me through the gateway between WordPress and Mastodon. I clicked the link, it took me to a WordPress dialog, very confusing, but there was a link to the message, so I clicked it, took me to a Mastodon post, where there was a bit of (valid) snark, from a longtime friend. So I clicked Reply, and then the <a href=\"https://imgs.scripting.com/2026/08/12/mastodialog.png\">dialog from hell</a>. I understand why it is this way. They did the best they could for a protocol that was designed that wasn't appropriate for a distributed system like Twitter which was what Masto was/is. At some point you have to be dispassionate about this. We wanted a self-driving car, but it can't drive itself. The spec isn't the important thing. You do that after you have the software running and usable. ",
+            "created": "Wed, 12 Aug 2026 14:00:27 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
