@@ -1,0 +1,60 @@
+{
+    "created": "2026-11-02T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "02",
+    "path": "2026/11/02",
+    "text": "November 02",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Podcast: <a href=\"https://shownotes.scripting.com/scripting/2026/11/02/aWebForWriters.html\">A web for writers</a>. How Twitter has become a blogging platform, but how the differences between its editor and Claude's editor illustrates how we need to change things if we want the web to work well for writing. We've been living with a bad situation ever since we started writing in a web browser. 10 minutes. I was making an effort not to wonder off like I always do. I did do a bit of wandering, but also didn't forget why I picked up the phone to record it. ",
+            "created": "Mon, 02 Nov 2026 16:39:02 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/07/02/dontBooVote.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "This was <a href=\"https://x.com/davewiner/status/2117266493863789023\">the post</a> I was talking about in the podcast. I ended up using the post that was published before it was ready. On re-reading it wasn't that bad. A few typos and incoherent phrasing.",
+            "created": "Mon, 02 Nov 2026 19:37:41 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "What's on my plate",
+            "created": "Mon, 02 Nov 2026 14:23:43 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Atlantis is the new version of UserLand Frontier that runs on modern systems. As I've said earlier, I'm surprised how well we covered all the bases, it's reliable, it works like Frontier works with a couple of important exceptions which I've now had it start working on. ",
+                    "created": "Mon, 02 Nov 2026 14:14:06 GMT",
+                    "type": "outline",
+                    "flNumberedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "First, the Find and Replace command has never worked properly in Atlantis and it's been a struggle to get Claude to fix the problems. I think the key was I didn't tell it to use the C kernel as the guide for how Find & Replace works. So it was trying to create a F&R that you would have in a text editor, not the object database which is another level up, it's the structure that contains all the scripts. ",
+                            "created": "Mon, 02 Nov 2026 14:24:31 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Second, Frontier has a great debugger, but we haven't implemented it yet in Atlantis. After learning how to use the debugger in THINK C in the late 80s to write the original version of Frontier, I couldn't imagine working without one, so I added it to Frontier. We never put it on the list of immediate priorities for Atlantis, but today it is there. It would be like getting a new EV after driving my Model Y for four years. While I do like Atlantis without the debugger, I kvell like crazy for it if the debugger was in and working. ",
+                            "created": "Mon, 02 Nov 2026 14:24:54 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I'm juggling too many projects now and things are slowing down. I've got Bonbon which is the Markdown browser (core feature of the Writer's Web), a new version of FeedLand in the works with some great new features, and making it so that the API for RSS.chat allows it to be used as the editor for any app that wants a nice Markdown-based wizzy writing tool. And there's actually more, but I want to ship some of this soon. So there's that too. ",
+                    "created": "Mon, 02 Nov 2026 14:26:13 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is the danger of working with Claude Code. It works faster than I can keep up with, so there's a new version of FeedLand queued up for me to test, and I have to do that now before looking at the other projects. ",
+                    "created": "Mon, 02 Nov 2026 14:27:01 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
