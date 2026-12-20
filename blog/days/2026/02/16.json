@@ -1,0 +1,217 @@
+{
+    "created": "2026-02-16T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "16",
+    "path": "2026/02/16",
+    "text": "February 16",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://x.com/davewiner\">My Twitter account</a> has been hijacked. I can't log on, or change the password. I can't communicate with the company, so I'll try here. Please shut down my account, <a href=\"https://x.com/davewiner\">davewiner</a>. To my friends who have Twitter accounts, if you see a post from davewiner on Twitter, please reply and let the people who see it know that it isn't from me.  ",
+            "created": "Mon, 16 Feb 2026 13:46:58 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "New RSS feature from Manton",
+            "created": "Mon, 16 Feb 2026 14:15:36 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "A few days ago I asked Manton Reece if he could add a feature that gave me a feed of replies to me on his service, micro.blog. ",
+                    "created": "Mon, 16 Feb 2026 14:15:50 GMT",
+                    "subs": [
+                        {
+                            "text": "I post a lot of stuff to micro.blog via my linkblog RSS feed. Every one of those items can be commented on. But unless I visit micro.blog regularly, I don't see the comments. I guess people have mostly figured out that I'm an absent poster, and don't say anything. Even so, there <i>are</i> some replies. Wouldn't it be great if the responses could show up in my blogroll. And of course if there was an RSS feed of the replies, I would see them when I was looking for something possibly interesting, one of the main reasons I have a blogroll, and keep finding new uses for it. ",
+                            "created": "Mon, 16 Feb 2026 14:41:51 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The feed is <a href=\"https://imgs.scripting.com/2026/02/16/blogrollscreen.png\">there</a> now, I'm subscribed and new comments are posted in the feed and Murphy-willing I will see them.  <i>Bing!</i>",
+                    "created": "Mon, 16 Feb 2026 14:19:06 GMT",
+                    "subs": [
+                        {
+                            "text": "<a href=\"https://micro.blog/feeds/dave/mentions.xml\">https://micro.blog/feeds/dave/mentions.xml</a>",
+                            "created": "Mon, 16 Feb 2026 14:20:57 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's a killer feature for sure. But the best part of it is this -- here are two developers working together. This is how the web works when it's working. ",
+                    "created": "Mon, 16 Feb 2026 14:21:24 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW a suggestion. Right now the title on my feed is:",
+                    "created": "Mon, 16 Feb 2026 14:23:36 GMT",
+                    "subs": [
+                        {
+                            "text": "<i>Micro.blog - dave mentions</i> ",
+                            "created": "Mon, 16 Feb 2026 14:30:55 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "That's a problem in the limited horizontal space in the blogroll. A more useful title would be: ",
+                    "created": "Mon, 16 Feb 2026 14:30:45 GMT",
+                    "subs": [
+                        {
+                            "text": " <i>\"dave\" mentions on micro.blog</i>",
+                            "created": "Mon, 16 Feb 2026 14:25:40 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW, if you were building a social network out of \"RSS\" this would be an essential feature. It also validates Manton's intuition to allow people like me to be absentee publishers to his community. But the missing piece was allowing the conversation to be two-way, which it now is. That deserves another <i>bing!</i>",
+                    "created": "Mon, 16 Feb 2026 14:53:44 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Reducing tab clutter in Drummer",
+            "created": "Mon, 16 Feb 2026 14:14:56 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "In \"Drummer\", when I get too many tabs open from things I haven't looked at in a while, this is what I do.",
+                    "created": "Mon, 16 Feb 2026 14:12:51 GMT",
+                    "flNumberedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "I choose Add Bookmark from the Bookmarks menu",
+                            "created": "Mon, 16 Feb 2026 14:13:13 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "The menu opens with the new bookmark at the top of the list",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "If it's the first time I press Return and enter \"Tabs I Closed Recently\"",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Then I drag the new bookmark under that headline.",
+                            "created": "Mon, 16 Feb 2026 14:13:33 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Close the Bookmarks tab.",
+                            "created": "Mon, 16 Feb 2026 14:13:42 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Remove the tab I just bookmarked.",
+                            "created": "Mon, 16 Feb 2026 14:13:45 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Voila! Clutter Reduced.",
+                            "created": "Mon, 16 Feb 2026 14:12:53 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Ideas for the fediverse",
+            "created": "Mon, 16 Feb 2026 20:09:08 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Bullet items for the <a href=\"https://fediforum.org/2026-03-growing-open-social-web/\">Fediforum conference</a> in March.",
+                    "created": "Mon, 16 Feb 2026 20:14:32 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Subscribing must be easy.",
+                            "created": "Mon, 16 Feb 2026 20:09:34 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Some things will work better if they're slightly centralized, esp subscribing. ",
+                            "created": "Mon, 16 Feb 2026 20:09:44 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Use DNS for naming people. ",
+                            "created": "Mon, 16 Feb 2026 20:23:44 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Support RSS in and out, and test it once you add the feature, so many easy things to fix remain broken (like titles of the feeds, look terrible in a list of feed titles). RSS is how you earn the \"web\" in your name. \"Web\" means something, it's just an intention, there are rules. ",
+                            "created": "Mon, 16 Feb 2026 20:10:17 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "You don't need \"open\" if you have \"web.\" The web is by definition open. Water is wet. Raises question re what the not-open web is. (Silo.)",
+                            "created": "Mon, 16 Feb 2026 20:19:45 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Support the basic features of text in the web. If you shut off the writing features of the web, as Twitter did, you're not really part of the web. Especially linking.",
+                            "created": "Mon, 16 Feb 2026 20:12:28 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Listen to users, listen to other developers.",
+                            "created": "Mon, 16 Feb 2026 20:10:57 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Automattic is doing heroic work connecting WordPress to ActivityPub. This means that WordPress APIs are now ActivityPub APIs. Not a small thing. ",
+                            "created": "Mon, 16 Feb 2026 20:13:09 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Look at text coming out of WordPress into Mastodon, the HTML used definitely could be improved. Seems pretty simple things to fix, the simple things matter. Example: <a href=\"https://daveverse.org/2026/02/16/new-rss-feature-from-manton/\">WordPress version</a>. <a href=\"https://mastodon.social/@scripting@daveverse.org/116080779314131849\">Mastodon version</a> of the same post. Let's make this beautiful!  ",
+                            "created": "Mon, 16 Feb 2026 20:18:51 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Keep trying fundamentally new architectures. ",
+                            "created": "Mon, 16 Feb 2026 20:09:17 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Learn from past mistakes. ",
+                            "created": "Mon, 16 Feb 2026 20:09:30 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Interop is paramount.",
+                            "created": "Mon, 16 Feb 2026 20:25:46 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Don't re-invent. ",
+                            "created": "Mon, 16 Feb 2026 20:10:10 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW, this can be read on my <a href=\"http://scripting.com/2026/02/16/200908.html\">blog</a>, on <a href=\"https://mastodon.social/@scripting@daveverse.org/116082170475263465\">Mastodon</a>, in <a href=\"https://daveverse.org/2026/02/16/ideas-for-the-fediverse/\">WordPress</a> and of course my feeds (and thus can be read in any app that supports inbound RSS).",
+                    "created": "Mon, 16 Feb 2026 20:40:05 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
