@@ -1,0 +1,23 @@
+{
+    "created": "2026-08-20T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "20",
+    "path": "2026/08/20",
+    "text": "August 20",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Just listened to a <a href=\"https://www.newyorker.com/podcast/critics-at-large/critics-cult-classics-emily-nussbaum-on-slings-and-arrows\">podcast</a> from the New Yorker, interviewing their TV critic Emily Nussbaum, about a show called <a href=\"https://en.wikipedia.org/wiki/Slings_%26_Arrows\">Slings & Arrows</a>. She says it's the best TV series she's ever watched. No <a href=\"https://www.metacritic.com/tv/slings-arrows/\">reviews</a> on Metacritic? I think we have to try to watch it. It's available <a href=\"https://www.youtube.com/watch?v=MJ3s8aK8BXE\">on YouTube</a>.",
+            "created": "Thu, 20 Aug 2026 20:54:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Had a breakthrough with Claude this morning re how builtin verbs have no special powers in Frontier. It's why we were able to build glue first for the truly builtin stuff, then over Apple Events on the Mac, then HTTP, XML-RPC, the Metawebolog API and on and on, all of this were perfectly simple to add to the language, you didn't need anyone's permission to do anything. I understand why Python and JavaScript try to separate the boys from the men, the priests from the peasants, the little startups from the BigCo's, but the design of the Frontier system came at it from a different point of view. Make it easier. Claude had the source code for Frontier in 2011 to work with but had guessed how this works and had not looked at how it actually worked. Okay, shit happens. But now we're actually working together instead of cross-purposes. I didn't even know we were doing that. ;-)",
+            "created": "Thu, 20 Aug 2026 16:12:19 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/05/19/reallySimpleNet.png",
+            "flInCalendar": true
+        }
+    ]
+}
