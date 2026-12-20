@@ -1,0 +1,22 @@
+{
+    "created": "2026-09-28T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "28",
+    "path": "2026/09/28",
+    "text": "September 28",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://github.com/scripting/helloFrontier/tree/master/rootfiles\">Rootfiles in Frontier</a>, a new collection starts with docserver.root, the code and content for <a href=\"https://docserver.userland.com/\">docserver.userland.com</a>.  Claude also wrote a <a href=\"https://github.com/scripting/frontierOdb\">Node app</a> that extracts all the data from a root file.",
+            "created": "Mon, 28 Sep 2026 20:57:02 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I was browsing around the WordPress blogs and found a new one in German that pointed to something new in blogrolls. It's <a href=\"https://notiz-blog.translate.goog/2026/09/23/blogrolle/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp\">Matthias Pfefferle</a>, of course -- this time connecting up with the world Manton and I were working on a couple of years ago in <a href=\"https://blogroll.social/\">blogroll sharing</a> and OPML. Read about it <a href=\"https://notiz-blog.translate.goog/2026/09/23/blogrolle/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp\">here</a>. He works at Automattic and has done pretty much all the work to connect WordPress to everything he can find, including ActivityPub and AT Proto. I have to swing back to FeedLand and RSS.chat asap, so we can start building together. Not going to miss his window on this stuff. ",
+            "created": "Mon, 28 Sep 2026 17:42:38 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
