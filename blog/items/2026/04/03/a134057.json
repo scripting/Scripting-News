@@ -1,0 +1,6 @@
+{
+    "text": "Suggestion for feed reader devs. Put a <a href=\"https://imgs.scripting.com/2026/04/03/feedInfoPage.png\">Check Now</a> button on the page for a single feed. It shouldn't overburden your system because it's just doing an HTTP read and a little parsing. Not much more work than reloading a page in the browser. The benefit is you can see a current view of the news according to a specific feed without waiting. Makes the web roughly instantaneous for every feed, even ones that don't support rssCloud. <a href=\"https://feedland.com/?feedurl=https%3A%2F%2Fwww.statnews.com%2Ffeed%2F\">FeedLand has</a> such a button. ",
+    "created": "Fri, 03 Apr 2026 13:40:57 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
