@@ -1,0 +1,35 @@
+{
+    "created": "2026-07-01T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "01",
+    "path": "2026/07/01",
+    "text": "July 01",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "A thought for people who think the US can't be fixed. I've seen very strange things happen, like all of a sudden people figure it out and boom next thing you know they're the <a href=\"http://scripting.com/2026/06/14.html\">NBA Champions</a>. It wasn't <i>exactly</i> sudden, but the last leg of was. A gestalt. Now two leaders figure out how to. The thing about each of those people is determination, and a belief they were right, and they went right up to the edge and fought. I think the country would unite behind such a leader. ",
+            "created": "Wed, 01 Jul 2026 20:31:34 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/03/30/bankDick.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "One of the cool things about having Claude Code is that as we develop this product, we have a near perfect chronology of every consideration and decision made along the way. I don't think that's ever been possible before. I would love to see how the people at <a href=\"https://en.wikipedia.org/wiki/History_of_Unix\">Bell Labs</a> put together the first <a href=\"https://en.wikipedia.org/wiki/History_of_Unix\">Unix</a> implemenation, what did they talk about, what did they go back and do again once they used the product. Or developers at Xerox PARC, or the process that led to Visicalc, <a href=\"https://web.stanford.edu/dept/SUL/sites/mac/parc.html\">Mac OS</a> or Pagemaker. TBL's first web browser, ChatGPT, etc. Software is a totally intellectual creation, but there is a story for each product, because it's a human doing the design. BTW we had our first faceoff, Claude and I, and I won. Claude said the bug was in my code, I proved it was not, suggested he look at the crazy complicated SQL code he wrote (so glad to have it around for that). Also, I tend to use male pronouns for Claude. Worth mentioning once. (The Computer History Museum should be paying attention.)",
+            "created": "Wed, 01 Jul 2026 13:44:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I showed the <a href=\"http://scripting.com/2026/07/01.html#a134429\">post</a> above to Claude and that took our conversation off in a new direction. We had been experimenting with the Message Scanner from LBBS, an early version of Twitter I wrote in the early 80s. It's described in this <a href=\"http://scripting.com/outlinersProgramming.html\">story</a> I wrote in 1988, a summary of what I did leading to the start of \"UserLand\". 38 years later Claude said: \"LBBS message scanner running on RSS.\"",
+            "created": "Wed, 01 Jul 2026 14:06:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW thinking of <a href=\"http://scripting.com/outlinersProgramming.html\">LBBS</a> as an early version of Twitter is a contortion, but considering how history played out, accurate.",
+            "created": "Wed, 01 Jul 2026 14:12:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
