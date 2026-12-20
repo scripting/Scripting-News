@@ -1,0 +1,86 @@
+{
+    "text": "Let's make WordPress boom",
+    "created": "Thu, 09 Apr 2026 18:20:24 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "New ways to write with WordPress as the back-end.",
+            "created": "Thu, 09 Apr 2026 18:20:30 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Build an <a href=\"https://github.com/scripting/wpIdentity/blob/main/client/api2.js\">API</a> that combines what <a href=\"https://www.npmjs.com/package/wpcom\">wpcom</a> does and <a href=\"https://github.com/scripting/wpIdentity/blob/main/docs/storage.md\">storage</a>.",
+            "created": "Thu, 09 Apr 2026 18:20:49 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Recruit devs to create products for this environment.",
+            "created": "Thu, 09 Apr 2026 18:21:04 GMT",
+            "flBulletedSubs": "true",
+            "subs": [
+                {
+                    "text": "<a href=\"https://github.com/wordpress/gutenberg\">Gutenberg</a> will be one of these editors.",
+                    "created": "Thu, 09 Apr 2026 18:21:36 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I will provide \"WordLand\" which is a wizzy html editor that has a flip-switch <a href=\"http://scripting.com/2022/08/25/210902.html\">Markdown</a> mode.",
+                    "created": "Thu, 09 Apr 2026 18:22:01 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://en.wikipedia.org/wiki/MarsEdit\">MarsEdit</a> can join the club if possible.  ",
+                    "created": "Thu, 09 Apr 2026 18:22:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://bsky.app/profile/leaflet.pub\">Leaflet</a> would be great too. ",
+                    "created": "Thu, 09 Apr 2026 18:55:47 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Any app that requires text editing is a good idea.",
+                    "created": "Thu, 09 Apr 2026 18:21:20 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's the really cool thing -- we can all edit each others' docs.",
+            "created": "Thu, 09 Apr 2026 18:22:39 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Put another way, the docs belong to the users, and they let access them. ",
+            "created": "Thu, 09 Apr 2026 18:22:50 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "The storage is so we can build smarter better editors, more fun, color, interactions, cool toys for writers.",
+            "created": "Thu, 09 Apr 2026 18:23:07 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "And yes, btw -- they are on the web, and there's an \"RSS 2.0\" feed with <a href=\"http://home.rsscloud.co/\">rssCloud</a> support. ",
+            "created": "Thu, 09 Apr 2026 18:23:33 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "And for that we can create all kinds of amazing readers, I want to do one with SVG now that I know how to do that thanks to ChatGPT of course. SVG is another breakthrough waiting to happen.",
+            "created": "Thu, 09 Apr 2026 18:23:57 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "We're right there now. Ready to go. We start with text editors and build from there. ",
+            "created": "Thu, 09 Apr 2026 18:24:38 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "There's a new place to put WordPress, under our apps. It's remarkably good for that. ",
+            "created": "Thu, 09 Apr 2026 18:30:46 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
