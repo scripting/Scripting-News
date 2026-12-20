@@ -1,0 +1,57 @@
+{
+    "created": "2026-07-25T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "25",
+    "path": "2026/07/25",
+    "text": "July 25",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "How can you tell you’re working on the web? When you do something new and innovative you help your competitors‘ users without forcing them to use your product. They are free to stay where they are and still get the benefit. People choose your product because it’s better for what they’re doing, or it feels better now, or whatever. We want the web to be the platform and it's cool because there is no platform vendor. ",
+            "created": "Sat, 25 Jul 2026 12:43:05 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2023/11/30/goodhumortruck.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Example code is not expected to be bullet proof like production code, and where covering different cases make it harder to follow they should not be there. ",
+            "created": "Sat, 25 Jul 2026 14:25:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "RSS.chat has an API",
+            "created": "Sat, 25 Jul 2026 14:12:53 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "It's a standard REST API.",
+                    "created": "Sat, 25 Jul 2026 14:13:02 GMT",
+                    "flBulletedSubs": "true",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's the <a href=\"https://github.com/scripting/rss.chat/blob/main/server/code/rssnetwork.js#L2037\">server side</a> of the API. ",
+                    "created": "Sat, 25 Jul 2026 14:13:22 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's how you call it from <a href=\"https://github.com/scripting/rss.chat/blob/main/client/code/api.js\">browser-based JavaScript</a>. You can include that code in your apps.",
+                    "created": "Sat, 25 Jul 2026 14:15:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's an <a href=\"https://github.com/scripting/rss.chat/tree/main/examples/easyblogger\">example app</a> that implements a simple blog builder for my recent posts on RSS.chat. We were thinking about doing this as a project for Claude and myself but decided it would be more fun to let devs see what they can do here. :-)",
+                    "created": "Sat, 25 Jul 2026 14:16:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And finally here are the <a href=\"https://github.com/scripting/rss.chat/blob/main/server/docs/api.md\">docs</a> for the API itself. ",
+                    "created": "Sat, 25 Jul 2026 14:17:46 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
