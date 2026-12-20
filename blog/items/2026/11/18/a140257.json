@@ -1,0 +1,58 @@
+{
+    "text": "Getting started with BonBon",
+    "created": "Wed, 18 Nov 2026 14:02:57 GMT",
+    "type": "outline",
+    "description": "Writing is so important it deserves its own web.",
+    "metaImage": "https://imgs.scripting.com/2026/11/18/bonBonAtTheBeach.png",
+    "subs": [
+        {
+            "text": "We're finally ready to start building the Markdown web.  ",
+            "created": "Wed, 18 Nov 2026 14:12:00 GMT",
+            "flBulletedSubs": "true",
+            "subs": [
+                {
+                    "text": "Here's the <a href=\"https://github.com/scripting/bonBon\">BonBon repo</a> on GitHub. It's where you go to <a href=\"https://github.com/scripting/bonBon/tree/main/download\">download</a> the app, for Mac or Linux. ",
+                    "created": "Wed, 18 Nov 2026 14:05:50 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "You should see an icon in the browser chrome pointing to Home. Click it to see the home page of <a href=\"https://dave.writersweb.org/index.md\">dave.writersweb.org</a>. It explains a bit of what's going on, and links to various pages including the Markdown version of Scripting News. That was the first of our test sites, where we figured out how the front matter would make Markdown work with blogging, not just a page of blogging, but a whole site of blog matter. writersweb.org is where Scripting News will be hosted in the BonBonSphere (for lack of a better term) as well as other stuff I write. There will be other similar sites on that domain. ",
+                    "created": "Wed, 18 Nov 2026 14:06:00 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Probably the most important step, create your own <a href=\"https://github.com/scripting/bonBon/blob/main/docs/helloworld.md\">Hello World</a> page on GitHub and view it in BonBon. Once you see your own Hello World page in BonBon, you'll get the full gestalt of how this works. Short version -- exactly like posting a Hello World page to the historic web, only instead of HTML, it's Markdown. If you're proud of it send me a link. I want to see what people do with it at first. ",
+                    "created": "Wed, 18 Nov 2026 14:08:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The Bookmarks work, we added some items to the menu to get started, but it's yours to edit and use however you see fit. You can also add bookmarks to the browser chrome.  ",
+                    "created": "Wed, 18 Nov 2026 14:12:48 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's the <a href=\"https://dave.writersweb.org/scripting/2026/11/18/140257.md\">URL</a> of this post in Markdown. Paste it into the address bar of BB to see how it looks on the other side. ",
+                    "created": "Wed, 18 Nov 2026 14:30:44 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you have questions or comments, the <a href=\"https://github.com/scripting/bonBon/issues/1\">Issues section</a> of the BonBon repo is there for you. Claude can read those notes too. If there are bugs please include info for Claude and I to reproduce the problem. What you did, what you expected to happen, what actually happened. ",
+                    "created": "Wed, 18 Nov 2026 14:10:07 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "I will be adding to this page as needed. ",
+            "created": "Wed, 18 Nov 2026 14:11:15 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm really excited to see people using this, especially developers. Remember our mottos: 1. All parts replaceable. 2. Small pieces loosely joined. 3. Writing is so important it deserves its own web.",
+            "created": "Wed, 18 Nov 2026 14:11:26 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
