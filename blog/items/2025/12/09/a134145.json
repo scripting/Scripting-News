@@ -1,0 +1,7 @@
+{
+    "text": "One thing I realized I should point the <a href=\"https://mastodon.social/@davew/115689942761949392\">ActivityPub folks</a> to. I implemented <a href=\"http://scripting.com/2025/04/14/121946.html\">Inbound RSS</a> for WordPress. I was going to request it as a feature from the WordPress community, then realized I could write it fairly quickly with the system I already have built. After all, FeedLand already supports Inbound RSS, that's a lot of what it does, as a feed reader, esp along with the websocket interface it has. I already have complete code for writing to a WordPress site, that's a big part of what WordLand does. WordPress does a fantastic job of outbound RSS, but why not inbound? If Substack, for example, supported inbound, we'd all be using their mail distribution systems, and sharing revenue. Here's the <a href=\"https://github.com/scripting/wpInbound/blob/main/code.js\">source code</a>, MIT license, so <a href=\"https://www.youtube.com/watch?v=l9-v12HyWEA\">party on</a>, Wayne. ",
+    "created": "Tue, 09 Dec 2025 13:41:45 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2025/12/09/waynesWorld.png",
+    "flInCalendar": true
+}
