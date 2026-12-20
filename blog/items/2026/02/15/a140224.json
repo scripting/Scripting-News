@@ -1,0 +1,7 @@
+{
+    "text": "<a href=\"https://github.com/scripting/Scripting-News/issues/350\">Braintrust query</a>. Every once in a while I get reports from people who looked something up on my blog's <a href=\"https://daytona.scripting.com/search?q=NaN\">Daytona</a> search engine saying that where they expected dates they see things like this: NaN. The reason you see that is that the archive has a mistake in it, where there was supposed to be a date there was something else. Usually I shrug it off, yes there are mistakes in the archive, 30+ years of OPML files, it's a miracle there aren't more errors. Then I realized since all this stuff is on GitHub, people could help with this, by instead of sending me the report, post a note on GitHub, <a href=\"https://github.com/scripting/Scripting-News/issues/350\">here</a> -- saying you searched for this term and this is what I saw. Provide the term and a screen shot of what you saw. And then other people who have some extra time, could look through the archive, find the post, and then show me what needs to be fixed. I would then fix it, and over time the archive would get fixed. I posted a note <a href=\"https://github.com/scripting/Scripting-News/issues/350\">here</a> on the Scripting News repo, if you want to help, bookmark that link, and when you see an error, post the note and we can get going. ",
+    "created": "Sun, 15 Feb 2026 14:02:24 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2026/02/15/uncleJerry.png",
+    "flInCalendar": true
+}
