@@ -1,0 +1,103 @@
+{
+    "created": "2026-07-29T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "29",
+    "path": "2026/07/29",
+    "text": "July 29",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Our <a href=\"https://feeder.scripting.com/?feedurl=https%3A%2F%2Frss.chat%2Fusers%2Fdave%2Frss.xml\">feed parser</a> is <a href=\"https://github.com/scripting/reallysimple\">updated</a> for the new elements for RSSchat.",
+            "created": "Wed, 29 Jul 2026 16:27:58 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I want one social network with lots of branches where ideas flow in ways people want them to flow. Take the big corps out of the middle. \n",
+            "created": "Wed, 29 Jul 2026 14:04:37 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Learnings from Andy Hertzfeld",
+            "created": "Wed, 29 Jul 2026 17:08:22 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Listened to this <a href=\"https://spellboundproductions.substack.com/p/ep-4-one-of-techs-ogs-on-why-ai-feels\">podcast interview</a> with Andy Hertzfeld one of the lead devs on the Macintosh, he talks about his time at General Magic and Google too.",
+                    "created": "Wed, 29 Jul 2026 17:08:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "His interviewers were surprised that he likes developing with AI tools. People think that developing is just coding, but that's only part of it, and when you put that aside and become the director, script writer, choreographer, the whole thing, all of a sudden:",
+                    "created": "Wed, 29 Jul 2026 17:09:17 GMT",
+                    "flNumberedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "you have time to try out every idea because it's free and fast.",
+                            "created": "Wed, 29 Jul 2026 17:09:18 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "you have time to work on interop, building bridges between your software and other people's.",
+                            "created": "Wed, 29 Jul 2026 17:09:28 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "a very long list of other things you can do that one person could never do before. ",
+                            "created": "Wed, 29 Jul 2026 17:09:19 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Programmers have a better chance of being social in a world like this, but so far unless you want all your software from bots, you still will like the work of a craftsperson and visionary more than Claude (who I have deep respect for, not sarcastic, it seriously has superpowers). ",
+                    "created": "Wed, 29 Jul 2026 17:09:58 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I'm doing some of my best work now because I can dream, I can ask Claude to try something out overnight and most of the time it is able to do it. and then what if we did this -- for the next night.",
+                    "created": "Wed, 29 Jul 2026 17:12:03 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "In between we write docs, help users, add features to the product that's shipped that people are developing around. And most important it checks all the code for breakage before anyone sees it. never had anything like this.",
+                    "created": "Wed, 29 Jul 2026 17:12:22 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This means a lot of things -- one of them -- a single developer can create products at bigco scale. If we think a big company did something wrong, we can compete. We still need a few things to make this really work -- user-owned and controlled storage is the big one. ",
+                    "created": "Wed, 29 Jul 2026 17:12:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The bot can handle infinite complexity. If you ask it to do something where the result is clear, it does it. It doesn't matter what it is. It will need help and encouragement, a pointer in the right direction, and along the way we all seem to be sharing what we learn with everyone else.",
+                    "created": "Wed, 29 Jul 2026 17:13:09 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There's never been a leap in tech anything like this in my life. ",
+                    "created": "Wed, 29 Jul 2026 17:13:47 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "How could Andy Hertzfeld knowing all that which I'm sure he does, not use it?",
+                    "created": "Wed, 29 Jul 2026 17:13:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Also -- I didn't know <a href=\"https://daytona.scripting.com/search?q=JLG\">JLG</a> wanted to kill <a href=\"https://daytona.scripting.com/search?q=hypercard\">Hypercard</a>, but if he did I'm pretty sure I know why. There are all these unnecessary divisions in tech. The first impulse should be to work together. I know that Andy sees it from the other side, he talks about it in the podcast, he felt that way about Newton re their Magic Cap system at General Magic. Yes, you all should have at least made your products work together, and for sure you should have bet on SMTP. ",
+                    "created": "Wed, 29 Jul 2026 17:11:04 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's fascinating to hear his story. ",
+                    "created": "Wed, 29 Jul 2026 17:10:07 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
