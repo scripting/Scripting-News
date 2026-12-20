@@ -1,0 +1,29 @@
+{
+    "text": "What does \"web\" mean, part 2 ",
+    "created": "Fri, 30 Jan 2026 14:01:50 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "<a href=\"http://scripting.com/2026/01/29.html#a184427\">Yesterday</a> I wrote the idea \"small pieces loosely joined\" was central to what we mean by the web. ",
+            "created": "Fri, 30 Jan 2026 14:11:20 GMT",
+            "image": "https://imgs.scripting.com/2018/09/29/soup.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Now I'd like to add another criteria. \"All parts are replaceable.\" I think it's self-evident what it means. And of course there is no such thing, but the internet itself comes very close to this ideal. ",
+            "created": "Fri, 30 Jan 2026 14:53:25 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Somewhere there has to be a naming authority that can turn a string of characters like \"scripting.com\" into a physical address that a machine can understand, like: \"16.15.217.109.\" In all likelihood, the machine your browser gets the answer from is replaceable, and maybe even the machine it gets the information from, but at the end of the chain of machines that cache the result, is the <i>authority</i> for the .com <a href=\"https://en.wikipedia.org/wiki/Top-level_domain\">TLD</a>. That authority should do as little as it possibly can. For .com, the authority is <a href=\"https://www.verisign.com/domain-names/\">Verisign</a>, and actually that server doesn't return the address of scripting.com, it returns the address of the authority for that domain and for scripting.com that is <a href=\"https://www.hover.com/\">hover.com</a>, where I have registered the domain. ",
+            "created": "Fri, 30 Jan 2026 14:59:12 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This means there is one tiny little part of the internet that is not replaceable. In creating software \"of the web\" it should follow suit. ",
+            "created": "Fri, 30 Jan 2026 22:35:39 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
