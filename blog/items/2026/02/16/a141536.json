@@ -1,0 +1,66 @@
+{
+    "text": "New RSS feature from Manton",
+    "created": "Mon, 16 Feb 2026 14:15:36 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "A few days ago I asked Manton Reece if he could add a feature that gave me a feed of replies to me on his service, micro.blog. ",
+            "created": "Mon, 16 Feb 2026 14:15:50 GMT",
+            "subs": [
+                {
+                    "text": "I post a lot of stuff to micro.blog via my linkblog RSS feed. Every one of those items can be commented on. But unless I visit micro.blog regularly, I don't see the comments. I guess people have mostly figured out that I'm an absent poster, and don't say anything. Even so, there <i>are</i> some replies. Wouldn't it be great if the responses could show up in my blogroll. And of course if there was an RSS feed of the replies, I would see them when I was looking for something possibly interesting, one of the main reasons I have a blogroll, and keep finding new uses for it. ",
+                    "created": "Mon, 16 Feb 2026 14:41:51 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "The feed is <a href=\"https://imgs.scripting.com/2026/02/16/blogrollscreen.png\">there</a> now, I'm subscribed and new comments are posted in the feed and Murphy-willing I will see them.  <i>Bing!</i>",
+            "created": "Mon, 16 Feb 2026 14:19:06 GMT",
+            "subs": [
+                {
+                    "text": "<a href=\"https://micro.blog/feeds/dave/mentions.xml\">https://micro.blog/feeds/dave/mentions.xml</a>",
+                    "created": "Mon, 16 Feb 2026 14:20:57 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "It's a killer feature for sure. But the best part of it is this -- here are two developers working together. This is how the web works when it's working. ",
+            "created": "Mon, 16 Feb 2026 14:21:24 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW a suggestion. Right now the title on my feed is:",
+            "created": "Mon, 16 Feb 2026 14:23:36 GMT",
+            "subs": [
+                {
+                    "text": "<i>Micro.blog - dave mentions</i> ",
+                    "created": "Mon, 16 Feb 2026 14:30:55 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "That's a problem in the limited horizontal space in the blogroll. A more useful title would be: ",
+            "created": "Mon, 16 Feb 2026 14:30:45 GMT",
+            "subs": [
+                {
+                    "text": " <i>\"dave\" mentions on micro.blog</i>",
+                    "created": "Mon, 16 Feb 2026 14:25:40 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, if you were building a social network out of \"RSS\" this would be an essential feature. It also validates Manton's intuition to allow people like me to be absentee publishers to his community. But the missing piece was allowing the conversation to be two-way, which it now is. That deserves another <i>bing!</i>",
+            "created": "Mon, 16 Feb 2026 14:53:44 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
