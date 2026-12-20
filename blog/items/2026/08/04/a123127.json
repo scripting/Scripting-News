@@ -1,0 +1,6 @@
+{
+    "text": "Last week along with a lot of other stuff, we shipped a <a href=\"https://github.com/scripting/rss.chat/blob/main/network/docs/validator.md\">validator</a> for lists and feeds that want to be compatible with RSS.chat. It works best for standards to stay strong and a validator helps that. So here are a few examples, validating <a href=\"https://valid.rss.chat/?url=https%3A%2F%2Frss.chat%2Fusers%2Fdave%2Frss.xml\">one user's feed</a>, validating the <a href=\"https://valid.rss.chat/?url=https%3A%2F%2Frss.chat%2Fusers%2Frss.xml\">everyone feed</a> for RSS.chat, which is interesting because this feed starts a lot of threads, so we navigate through that tree and check those feeds too. And validating the <a href=\"https://rss.chat/data/subs.opml\">user list</a> on RSS.chat, which is an OPML file.  And a <a href=\"https://valid.rss.chat/?url=https%3A%2F%2Fvalid.rss.chat%2Ftests%2Fmanyproblems.xml\">simple feed</a> with a few interop isses.",
+    "created": "Tue, 04 Aug 2026 12:31:27 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
