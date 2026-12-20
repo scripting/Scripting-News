@@ -1,0 +1,40 @@
+{
+    "text": "What is RSS.chat for Howard Rheingold",
+    "created": "Mon, 20 Jul 2026 16:17:52 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "<i>I am longtime friends and an admirer of <a href=\"https://daytona.scripting.com/search?q=%22howard%20rheingold%22\">Howard Rheingold</a>, who <a href=\"https://demo.rss.chat/?id=183\">expressed</a> an interest in RSS.chat. I asked Claude to read my blog posts and summarize, in the third person. </i>",
+            "created": "Mon, 20 Jul 2026 16:18:06 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "\"rss.chat\" is a small social network built from the web's own parts. It looks like a chat room or Twitter -- you write short posts, people reply, conversations thread -- but underneath, every person's posts are an RSS feed, the same technology that makes podcasts work. When you post, you're adding to your feed. Anyone, anywhere, can subscribe to it with any feed reader -- no account needed, nothing to sign up for. There's also a feed of everyone's posts together, and a public list of all the members.",
+            "created": "Mon, 20 Jul 2026 16:20:40 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Why does that matter? Think about how podcasts work: anyone can publish one, anyone can listen with any app, and no company sits in the middle deciding who can talk to whom. Text on the web works that way too -- that's what blogging is, and there are still places where writing gets full support: WordPress, GitHub, the new AI tools. They don't try to limit you. But the vast majority of the text people write goes into social networks, which stripped writing down: no links, no titles, length limits, no editing, and your words locked inside their walls, not part of the web. Dave's term for the idea is textcasting -- the idea that a piece of text should work like an MP3: it plays everywhere. No one would accept a rule that songs can only be 300 seconds long. That's the rule we've been living under for text.",
+            "flInCalendar": true
+        },
+        {
+            "text": "rss.chat is a bootstrap, the same way blogging and podcasting were. It starts deliberately small -- a network for a group of friends and collaborators, what Vonnegut called a karass -- running on a small server. It is not trying to be the next Twitter. The idea is lots of small networks like it, run by anyone, all able to connect, because they share the same open formats. Every part is replaceable: the writing app, the reading app, the server -- swap any piece and the network still works. Small pieces, loosely joined. There is no platform vendor. It's like the web because it is the web.",
+            "flInCalendar": true
+        },
+        {
+            "text": "The app you see is only a third of the picture. It's the writing surface. Aggregation -- following many feeds in one place -- is what feed readers and FeedLand already do. And the third part is whatever other developers build. The software was written with Claude, an AI, and the whole thing is documented so that anyone can have their AI build a compatible piece, or clone the whole thing and change anything about how it looks and feels. The one rule of the club is interop: stick with the open formats underneath, so everything connects. Not locked in -- locked open.",
+            "created": "Mon, 20 Jul 2026 16:25:17 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you looked at Dave's blog in 1994, you couldn't have extrapolated Twitter -- but every step was there. This is that kind of beginning.",
+            "flInCalendar": true
+        },
+        {
+            "text": "<i>Written by Claude. </i>",
+            "created": "Mon, 20 Jul 2026 16:25:18 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
