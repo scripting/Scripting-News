@@ -1,0 +1,93 @@
+{
+    "created": "2026-07-26T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "26",
+    "path": "2026/07/26",
+    "text": "July 26",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://github.com/scripting/rss.chat/blob/main/client/docs/apijs.md\">New docs for</a> the browser JavaScript interface to the RSS.chat API.  ",
+            "created": "Sun, 26 Jul 2026 15:37:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Scott Hanson has a new <a href=\"https://github.com/scotthansonde/rsschat-wordpress-service\">service</a> that connects \"rss.chat\" to WordPress. ",
+            "created": "Sun, 26 Jul 2026 13:50:50 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Many of the questions about \"RSS.chat\" center on how do we make this centralized. I don't want this, I want feed readers to add some features and then we can connect these systems together in a million different ways. They just have to think differently about subscription lists. Not radically different, even.",
+            "created": "Sun, 26 Jul 2026 20:19:51 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "A note to people who run <a href=\"https://us.wordcamp.org/2026/\">WordCamp</a> conferences. Please, there should be a feed for each event, and as you ramp up to the big day, the news should flow faster. Help people find other people to network with. Get ideas out that aren't in the conference program. ",
+            "created": "Sun, 26 Jul 2026 13:20:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "rss.chat isn't really a product",
+            "created": "Sun, 26 Jul 2026 13:53:07 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "It's what we used to call a <a href=\"https://daytona.scripting.com/search?q=%22coral%20reef%22\">coral reef</a>. A deliberate attempt to get people to do more than it does. To think about the web the way it was meant to be thought of, as small pieces loosely joined, with the emphasis on small. If you have formats and protocols that connect the pieces, you can make anything you want out of the pieces. If we don't try to capture our users, instead we try to <i>serve</i> them.  ",
+                    "created": "Sun, 26 Jul 2026 13:53:19 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This all sounds nice in theory, I imagine, but -- there's a practical side to it. I wrote about this <a href=\"https://github.com/scripting/rss.chat/issues/13#issuecomment-5080687523\">in a comment</a> in a thread on rss.chat repo. The key point is this, you can do what you want with the data. And if you want to build new data that includes this stuff, go right ahead. RSS is <a href=\"https://cyber.harvard.edu/rss/rss.html#extendingRss\">extensible</a>. It's all about working together in a web of people, because you can't have a web of pages if the developers aren't web'd.",
+                    "created": "Sun, 26 Jul 2026 13:53:26 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Confession: I still drive a Tesla. ",
+            "created": "Sun, 26 Jul 2026 20:12:20 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Wanted to switch but nothing I tried is as great a driving experience the Model Y is. Instead I've had a lot of fender benders and haven't gotten any of them fixed. ",
+                    "created": "Sun, 26 Jul 2026 20:12:38 GMT",
+                    "flNumberedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Backed into a charging station.",
+                            "created": "Sun, 26 Jul 2026 20:12:47 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "An act of terrorism (exaggerating) but I caused it, and paid for it, dented the well over right rear wheel.",
+                            "created": "Sun, 26 Jul 2026 20:12:57 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "My right side mirror was pulled off its foundation hitting the side of the garage, used duck tape to keep it going. A new one costs $1000. I like the look. ",
+                            "created": "Sun, 26 Jul 2026 20:13:09 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "A deer ran in front of my car and took out the panel over the right front wheel. I was able to force the metal back in. A friend saw the car and said \"hit a deer eh?\" Yup.",
+                            "created": "Sun, 26 Jul 2026 20:12:48 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I don't know if it accomplishes anything but to me it feels like retribution of a sort. ",
+                    "created": "Sun, 26 Jul 2026 20:12:31 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
