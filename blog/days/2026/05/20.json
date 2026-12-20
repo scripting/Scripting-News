@@ -1,0 +1,35 @@
+{
+    "created": "2026-05-20T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "20",
+    "path": "2026/05/20",
+    "text": "May 20",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Saying Bluesky is part of the web is like saying Spotify or YouTube own podcasting. They say it, but that doesn't mean it's true.  ",
+            "created": "Wed, 20 May 2026 19:11:55 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I couldn't not say anything about <a href=\"https://www.cbssports.com/nba/news/knicks-cavaliers-comeback-jalen-brunson-james-harden-nba-playoffs-ecf-game-1/\">the Knicks win</a> last night in the <a href=\"https://nypost.com/2026/05/19/sports/knicks-mount-furious-rally-to-beat-cavaliers-in-thrilling-game-1-win/\">opening game</a> of the NBA Eastern Conference finals. The Knicks were losing, then winning big, then fell apart, and by midway through the 4th quarter they were down by 22, and the Clevelands were completely in charge. But then the Knicks came back, miraculously tied the game so it went into overtime where the Knicks dominated, and won. Actually it wasn't really a miracle, it was somewhat predictable. The Knicks were playing on a lot of rest, and one of the big advantages they have this year over last is a deep and strong bench and a coach who plays them (last year's coach didn't). So the Knicks didn't get tired and the Cavs were wiped out by the 4th quarter. Their shots weren't long or short, aimed, they had no flow, they weren't getting rebounds, they didn't have good ball movement. While Brunson was driving the Knicks the Cavs just weren't there. When things started turning around in the 4th I was pretty sure the Knicks would win. I had no basis for believing this, coming back from 22 down so late in the game is pretty unlikely. In most cities that's when the fans start heading home, but not in NYC. We stay till the end because sometimes, maybe often with this years' Knicks, the team you think is going to lose actually ends up winning. ",
+            "created": "Wed, 20 May 2026 12:39:14 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/05/20/brunson.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I've been following <a href=\"https://jakesav.in/2026/05/20/rebooting-frontier/\">Jake's work</a> privately, but now he's blogging about it publicly. I totally look forward to running Frontier on today's hardware. I especially want to run Manila on one of my home computers, and use it for Linux server apps. I've forgotten so much about how Manila works, but I expect it'll all come back. We had a great team back in the Manila days -- we all used the product, and it was and will be again one of the most powerful and pragmatic programming environments ever.",
+            "created": "Wed, 20 May 2026 18:51:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Claude Code doesn't know about \"user perspective,\" but it learns quickly. The UI of the software we're working on is fenced off, I use it, but I don't read code in there. I don't want to know how it works, I want to use it and getting right. This is an important technique. Later once things are locked down, I don't mind learning more about how it was done.",
+            "created": "Wed, 20 May 2026 14:14:04 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
