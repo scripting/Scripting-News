@@ -1,0 +1,35 @@
+{
+    "created": "2026-07-17T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "17",
+    "path": "2026/07/17",
+    "text": "July 17",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Our feeds can work with any feed reader. Examples, the <a href=\"https://rss.chat/users/rss.xml\">feed</a> of all posts on rss.chat, and a <a href=\"https://rss.chat/users/dave/rss.xml\">feed</a> containing just mine. We just made a <a href=\"https://github.com/scripting/rss.chat/issues/14\">change</a> in the feeds. There will be loose-ends like this. Still diggin! ;-)",
+            "created": "Fri, 17 Jul 2026 21:43:48 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://demo.rss.chat/?id=134\">New rss.chat feature</a>: It now supports feed discovery, so you can subscribe to any html page on the site in a compatible feed reader. I tested it in FeedLand and NetNewsWire and it works. Works on any instance, not just ours.",
+            "created": "Fri, 17 Jul 2026 14:26:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "In my experience in software development, it's good to start small with something useful, learn how it works before adding big new features. That's the basic principle of bootstrapping. I thought that Mastodon, for example, took on too big a job. Same thing for the protocol behind it, ActivityPub. If you go all the way to the end before implementing and using, you miss the target, in performance and usability, that's what I think happened there. They felt they had to do everything Twitter does. I would have gone down a different path, go back to the beginning, and at every step think if there might not be a better direction to evolve in. It was about <a href=\"https://joinmastodon.org/about?utm_source=chatgpt.com\">ten years after</a> Twitter launched that they started work on Masto. Imho they should have zigged where Twitter zagged in defining what a post is. Twitter put excessive limits on writing, of course is one of the big reasons I started \"rss.chat\" -- to go down a different path there. What if the social web <i>didn't</i> limit text? That <a href=\"https://textcasting.org/\">assumption</a> is baked into the core of rss.chat. I will consider this project a raging success if it causes Mastodon to get serious about supporting full web text. ",
+            "created": "Fri, 17 Jul 2026 12:55:11 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2022/12/23/masto.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "I mentioned the <a href=\"http://scripting.com/2026/07/17.html#a125511\">previous</a> post <a href=\"https://rss.chat/?id=319\">on rss.chat</a>, and it developed into an interesting thread, something that I've never had the <a href=\"https://rss.chat/?id=322\">option to discuss</a>. AT Proto makes a similar offer to developers that we do. The difference is our world is wide open, it's just already burned-in web protocols, and imho their structure, based on an arcane and complicated <i>new</i> storage format, starts off with a pretty huge disadvantage. They had the right idea but implemented it in the wrong place. The web is (obviously) widely deployed, even in comparison to monsters like Google and Amazon -- the web is everywhere, by definition no barriers and a prejudice toward simplicity. The gifted designers at Bluesky over-engineered their protocol, piling features on before anything had been built. That's not a good way to bootstrap a protocol. I did some development on their API, and kept wondering why they think I want to learn new ways to do things that I already have a pile of working code for. No one wants to do that. ",
+            "created": "Fri, 17 Jul 2026 14:01:28 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
