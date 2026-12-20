@@ -1,0 +1,73 @@
+{
+    "created": "2026-04-22T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "22",
+    "path": "2026/04/22",
+    "text": "April 22",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I like reading <a href=\"https://joost.blog/about-me/\">Joost's blog</a>. I'm <a href=\"https://feedland.com/?feedurl=https%3A%2F%2Fjoost.blog%2Ffeed.xml#\">subscribed</a> and it's in my <a href=\"https://blogroll.social/\">blogroll</a>.",
+            "created": "Wed, 22 Apr 2026 13:41:21 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Yesterday I threw a <a href=\"http://scripting.com/2026/04/21.html#a002656\">question</a> out there. \"If the web were a platform for writers, how would it work?\" I left out specifics, because any specifics I provide might cut off interesting answers. There are three elements in the question: web, platform and writers. The answer must say something about all three. Another way of saying the same thing -- \"You're using the web to make the platform to serve the writers.\"",
+            "created": "Wed, 22 Apr 2026 13:54:36 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Had lunch today with <a href=\"https://drnealsmoller.com/\">Neal Smoller</a>, our local pharmacy owner. Brilliant young guy who's totally energized by Claude Code.",
+            "created": "Wed, 22 Apr 2026 23:04:56 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "New maestros in software",
+            "created": "Wed, 22 Apr 2026 23:00:43 GMT",
+            "type": "outline",
+            "description": "On its own Claude writes some really shitty code.",
+            "metaImage": "https://imgs.scripting.com/2026/04/22/cousinClaude.png",
+            "subs": [
+                {
+                    "text": "I wonder how many people are working on clones of existing software with an eye toward making a much more evolvable and customizable version with AI at the core of the model. ",
+                    "created": "Wed, 22 Apr 2026 23:00:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "You can make the same software easily, with Claude's help, and if you think about the things users want to customize, you can give them a toolkit for doing exactly what they want in prompts, as opposed to code, plugins, etc.",
+                    "created": "Wed, 22 Apr 2026 23:07:10 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So you don't vibe-code it, you start with an app that's designed to be beautiful on the inside, easy to understand for a new maestro of software, but something they can evolve with prompts so they can be working on something else intently.",
+                    "created": "Wed, 22 Apr 2026 23:01:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We provide beautiful code for aspiring <a href=\"https://en.wikipedia.org/wiki/List_of_symphony_composers\">symphonists</a> to learn from. ",
+                    "created": "Wed, 22 Apr 2026 23:01:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I remember when I first got my hands on the Unix source back in 1978. I was blown away by what was possible. I had largely been a Fortran programmer up till then. The pieces don't fit together so well on their own, I learned, you have to move them into place and for that a lot of trying-things-out has to happen.",
+                    "created": "Wed, 22 Apr 2026 23:09:07 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Why am I thinking about this? I have friends who are not programmers who are pretty close to where I was then, waiting to see how real software is made. And they can have that experience soon. I love where we are now in tech. ",
+                    "created": "Wed, 22 Apr 2026 23:02:14 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "BTW, on its own Claude writes some really shitty code. ;-)",
+                    "created": "Wed, 22 Apr 2026 23:10:27 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
