@@ -1,0 +1,42 @@
+{
+    "text": "It's really simple",
+    "created": "Sat, 23 May 2026 13:56:04 GMT",
+    "type": "outline",
+    "description": "We already have everything we need for Bluesky and WordPress to peer with each other.",
+    "subs": [
+        {
+            "text": "My recommendation for <a href=\"https://bsky.app/profile/pfefferle.org/post/3mmh6zmfkrs2r\">Automattic</a> and Bluesky.",
+            "created": "Sat, 23 May 2026 13:56:13 GMT",
+            "flBulletedSubs": "true",
+            "subs": [
+                {
+                    "text": "Bluesky supports RSS 2.0 inbound and outbound.",
+                    "created": "Sat, 23 May 2026 13:56:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Bluesky eliminates its character limit, allows bold, italic styles. Links. Optional titles. Users can edit their posts. More <a href=\"https://textcasting.org/\">here</a>. ",
+                    "created": "Sat, 23 May 2026 13:56:34 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Automattic already fully supports RSS 2.0 in both directions, in all their products.",
+            "created": "Sat, 23 May 2026 13:56:38 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This gives us the most interop with the most respect for <a href=\"http://essaysfromexodus.scripting.com/priorArtDesignMethod\">prior art</a>. No need to <a href=\"https://bsky.app/profile/pfefferle.org/post/3mmh6zmfkrs2r\">reinvent</a>. There's nothing special about Bluesky, they can use what we've all been using for 20+ years. ",
+            "created": "Sat, 23 May 2026 13:56:38 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's really very simple, let's hook everything together and let the users and developers create.",
+            "created": "Sat, 23 May 2026 14:56:47 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
