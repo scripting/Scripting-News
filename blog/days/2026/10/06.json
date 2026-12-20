@@ -1,0 +1,53 @@
+{
+    "created": "2026-10-06T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "06",
+    "path": "2026/10/06",
+    "text": "October 06",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Google Chrome, nice browser, but it <a href=\"https://imgs.scripting.com/2026/10/05/googleGate.png\">doesn’t support the web</a>.",
+            "created": "Tue, 06 Oct 2026 21:45:37 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We just hit a milesone in Atlantis. We have WebSocket support, client and server. We made a client that listens to the <a href=\"https://socketdemo.feedland.com/?url=wss://feedland.com:443/_ws/\">FeedLand stream</a> of new and updated posts. Still waiting to see if that works. But when I started to write the code for this test app last night, I realized after 13 years of mostly working in JavaScript, I wanted to be able to do something like a Node package, so I could do all my code in one outline, instead of five different odb objects. I always thought the way we did it in Frontier could be improved on. So I did a quick voicemail to Claude, and asked for this to be done overnight, and it was. I didn't complete the design when we worked through it. But what Claude came up with was brilliant and fit into Frontier perfectly. Two major improvements and the first use of both is with each other. I don't remember that ever happening, and btw -- it would have taken at least a week for me to do what Claude did in less than an hour. Hopefully I'll be able to post some example scripts tomorrow, for people who are interested in seeing the new stuff. ",
+            "created": "Tue, 06 Oct 2026 21:59:19 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/09/12/plato.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "This is the era of very powerful bozos. ",
+            "created": "Tue, 06 Oct 2026 17:35:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The web of Markdown",
+            "created": "Wed, 07 Oct 2026 00:55:59 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "How about a Markdown web browser. No CSS, no frameworks, just Markdown files. That would be how you would restart the web in 2026. When you've had enough of Google, let me know. I start posting my blog in that space, right away. ",
+                    "created": "Wed, 07 Oct 2026 00:52:40 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Google will not be allowed into this web. Buh bye. ",
+                    "created": "Wed, 07 Oct 2026 00:56:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We need our own EFF to keep the Old Arthritic Corporate Excuse-makers for the Tech Industry EFF from fucking it up, same with the W3C. There won't be a WordPress there to own 81% of the websites. Just Markdown please, we don't need Gutenberg. The cool thing about it is you could always fork off your own New Web of Whatever. You don't like Markdown, that's cool. Maybe the web of SVG or The Web of Hypercard cards. Just make sure you support inbound and outbound RSS. ",
+                    "created": "Wed, 07 Oct 2026 00:56:32 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
