@@ -1,0 +1,28 @@
+{
+    "created": "2026-01-28T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "28",
+    "path": "2026/01/28",
+    "text": "January 28",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "\"There is no advantage that I can discern for creating a new format that only works in Bluesky.\" I put that at the end of a <a href=\"http://scripting.com/2026/01/24.html#a152917\">post</a> the other day and as they say in journalism, he buried the lede. \"Only works in\" means silo. And it always results in stagnation because big organizations suck at shipping new ideas. For that you need a lot of people with laptops and a net connection and lot sof spare time to be able to replace small pieces, and join them up to the network, try out new ideas. When you're in a silo the owners place severe limits on what you can do. If you think you found a benevolent one, the exception -- there is no such thing. You're waiting for a \"some day\" that will never come.",
+            "created": "Wed, 28 Jan 2026 21:29:45 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "An idea I read in <a href=\"https://antirez.com/news/158\">this blog post</a> is one I hadn't considered, is super important. AI is going to be part of programming forever. There's no way to go back. This has made StackExchange obsolete, because it basically aggregates everything that was there, and it was worth it because you can find things you never could find before, and it takes no time to search because it isn't really searching, it's gathered the knowledge and gives it back to you exactly as you asked for it. And when I write a piece of software using ChatGPT it presumably learns everything I learned, so it gets better and better, just like StackExchange used to, but (and here's the punchline) the knowledge is owned by a few companies, with no obligation to share what they learned. Very different from the old method, though I'm sure StackExchange wasn't obligated to share everything, the users would have found out immediately and they would have quick competition that were so obligated. (So StackExchange would change.) We get so mired in the question of should we do this -- well we're doing it, time to start looking at the next set of questions.  ",
+            "created": "Wed, 28 Jan 2026 15:00:41 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "DNS fix: <a href=\"https://pagepark.scripting.com/\">pagepark.scripting.com</a> now redirects to the <a href=\"https://github.com/scripting/pagePark/\">GitHub repo</a> for PagePark. Somehow I lost the pagepark.io domain, but I don't really want it, so it's kind of ok. But there are some broken links. I recall there was a nice site with menus and stuff that was built from the GitHub repo but archive.org isn't able to <a href=\"https://web.archive.org/web/*/pagepark.io\">find</a> it for some reason. Moral of the story, don't buy so many domain names thinking you're really clever. But of course I still do. Someday they'll all be gone, of course. Will they have a ceremony for the last domain to be turned off, kind of like the <a href=\"https://en.wikipedia.org/wiki/Blockbuster_(Bend,_Oregon)\">last</a> <a href=\"https://en.wikipedia.org/wiki/Blockbuster_(retailer)\">Blockbuster</a> was. Does anyone remember Blockbuster. ",
+            "created": "Wed, 28 Jan 2026 14:24:37 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
