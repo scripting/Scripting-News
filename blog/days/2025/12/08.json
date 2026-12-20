@@ -1,0 +1,41 @@
+{
+    "created": "2025-12-08T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "08",
+    "path": "2025/12/08",
+    "text": "December 08",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "BTW, a frequently asked question, where can I get your <a href=\"https://lists.opml.org/daveblogroll.xml\">blogroll list</a> to import into my feed reader? Answer -- <a href=\"https://lists.opml.org/daveblogroll.xml\">here</a>. ",
+            "created": "Mon, 08 Dec 2025 22:30:14 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I should have demo'd the <a href=\"https://blogroll.social/\">blogroll stuff</a> at WordCamp Canada. Next time I will show products people can use right now. ",
+            "created": "Mon, 08 Dec 2025 21:33:04 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Doc always has a link on my home page. That's because I have the <a href=\"https://imgs.scripting.com/2025/12/08/bestBlogrollEver.png\">best blogroll ever</a>. It's hooked up to a feed reader via a technology called <i>websockets</i> that came along after the heyday of blogging.  If you want to see its heart beating, go to <a href=\"http://scripting.com/\">scripting.com</a>, in the browser, open the JavaScript console, and watch the updates flow in (<a href=\"https://imgs.scripting.com/2025/12/08/javascriptConsoleOnScriptingCom.png\">screen shot</a>). While we weren't watching the web got some really badass new features. ",
+            "created": "Mon, 08 Dec 2025 21:01:51 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://en.wikipedia.org/wiki/Pluribus_(TV_series)\">Pluribus</a> is not, at least so far, equal to <a href=\"https://en.wikipedia.org/wiki/Breaking_Bad\">Breaking Bad</a> or <a href=\"https://en.wikipedia.org/wiki/Better_Call_Saul\">Better Call Saul</a>. Some parts are confusing, some are poorly edited. They try to have a shocker or cliff hanger at the end of episodes, but they aren't very shocking and the cliff turns out to be something so obvious that you could swear they already told us that. Breaking Bad and Better Call Saul were <a href=\"https://www.youtube.com/watch?v=valsk3cd9gc&t=1s\">exquisitly crafted TV</a>. The incredible shots they took, many of them were works of art all on their own. Maybe it was the combination of factors. The skill of <a href=\"https://en.wikipedia.org/wiki/Vince_Gilligan\">Vince Gilligan's</a> team, combined with our admiration for <a href=\"https://en.wikipedia.org/wiki/Rhea_Seehorn\">Rhea Seehorn</a>, and the gravitas of Apple TV and one of the other great shows of our time, <a href=\"https://daytona.scripting.com/search?q=severance\">Severance</a>. That made the conclusion obvious, by lineage this must be the <i>best show ever. </i>It's always that way, in sports for example. You could assemble a team of superstars, and they don't even make the playoffs. Because it's the whole thing that makes it so hard to beat. But! I am hooked, I love the show, it's hard to imagine anything could get me to not reserve Thurs at 9PM to watch the latest episode, all I ask is no more humans eating dog food. Please, <i>that</i> was too much. It's sad however that there are only two episodes left in this season, but then comes all the holiday releases, and this year it seems most of it is on streaming services, not in theaters. ",
+            "created": "Mon, 08 Dec 2025 20:22:28 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/11/15/pluribus.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "A note to Doc re <a href=\"https://doc.searls.com/2025/12/05/its-still-now/\">this post</a>. We have WordPress more or less doing what we do on Scripting News. Thanks to <a href=\"https://daytona.scripting.com/search?q=%22Scott%20Hanson%22\">Scott Hanson</a> for persevering on this <a href=\"https://github.com/scotthansonde/wordlandBaseline\">project</a>. He's using the Baseline theme. I don't think it's ready yet for Doc, but it's close. The idea is to support most of the features of WordLand in a WordPress rendering. ",
+            "created": "Mon, 08 Dec 2025 20:53:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
