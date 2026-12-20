@@ -1,0 +1,6 @@
+{
+    "text": "With Claude Code you don't have to write system scripts to get data about your data. Claude makes that fully transparent. For example, I just asked Claude to get me a list of all the parts I've changed since the last release of frontier.root. So far all the releases have been internal, between Claude and myself. After the job was done, and I had the list in hand, I asked Claude to show me the <a href=\"https://gist.github.com/scripting/06b7dc714456e2baf283ab17c3a68af1\">script it wrote</a> to do the work. It was not written in my coding style which is fine, I wasn't meant to see this. In all the years I've been programming we've never come up with a syntax that was anything close to the simplicity of math. It's easy to describe the algorithm mathematically, but look at all the explaining it had to do it in JS. ",
+    "created": "Sun, 13 Sep 2026 13:58:42 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
