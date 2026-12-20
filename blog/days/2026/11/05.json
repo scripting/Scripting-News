@@ -1,0 +1,35 @@
+{
+    "created": "2026-11-05T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "05",
+    "path": "2026/11/05",
+    "text": "November 05",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Why do they have repos that are handling <a href=\"https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/\">thousands</a> of agents pushing into a single repository at once. ",
+            "created": "Thu, 05 Nov 2026 21:58:45 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "When working with Claude I learn more about the way my mind works. I am building a demo for a new product and see some quirky behavior. Should I pause and tell Claude, or just keep going and assume I'll see it again and can report it then. If I switch over to Claude and report it, pretty good chance it will write me a multipart document that i have to at least skim to see if there was anything in there I needed to know. The real answer I was looking for, \"yes i can fix that, say go if you want me to do it now.\" Boom. That's how I want my machine to work. I explain to it that it must be more concise. This might be the real frustration of all writers in every medium. You can't write down your thought process, it has to be in your brain before you can write it. To an outside observer you look interruptible. And Claude doesn't even understand the concept of being interrupted and losing your train of thought. No doubt it could define it, but it doesn't get it. Kind of like the great speech <a href=\"https://www.youtube.com/watch?v=oRG2jlQWCsY&t=36s\">Robin Williams</a> gives to young Matt Damon, the genius kid who knows everything, but has no idea what living is really like. ",
+            "created": "Thu, 05 Nov 2026 14:18:15 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/11/05/robinWilliams.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "One thing to know about Claude -- it will never welcome you when you start a session with the news that it had a gestalt and now has figured out how to do something that will blow your mind. That doesn't mean it won't see a different and better way to do something if you ask it to have another look. It solved a deal-stopper problem in Frontier, after we thought there was no solution. So it does seem to be creative, but not in a mind bomb sort of way?",
+            "created": "Thu, 05 Nov 2026 15:57:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I still can't believe we had a normal election in the US. All the effort the Repubs went to, to build and train a secret police, and they didn't use them?",
+            "created": "Thu, 05 Nov 2026 14:29:27 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
