@@ -1,0 +1,35 @@
+{
+    "created": "2026-12-06T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "06",
+    "path": "2026/12/06",
+    "text": "December 06",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://shownotes.scripting.com/scripting/2026/12/06/schumerStepDownNowAndTakeJeffriesWithYou.html\">Podcast</a>. The Dems are self-destructing, again, taking us with. Schumer must go. First political podcast in a while. ",
+            "created": "Sun, 06 Dec 2026 17:55:09 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We're working on FeedLand now. New version coming. So you might see me writing about it in the next few days. Example -- \"Feedland is RSS as a social network. Given the way things are going, we need to get this update out. There's a concept of <a href=\"https://docs.feedland.com/newsproducts.md\">News product</a> that we completely rewrote to simplify, and have SQLite support and there is an Electron version. It's needed to make the <a href=\"http://scripting.com/2026/12/05.html\">writer's web</a> churn. \" Reading lists are a big feature that few feed-aware products support. So we will compete. The FeedLand user interface is replaceable, so it probably could be used as the back-end for a podcast client as well. I'm tired of the people who run those products ignoring my pleas to let's get a freaking network going here. The fear of innovating is incredible. Why did people get into software at all if they don't want to try out new paradigms? Looking at Google, destroyer of ecosystems, they are. ",
+            "created": "Sun, 06 Dec 2026 16:36:59 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/12/01/bigsanta.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Another good thing about this release, Claude Code has done a complete review of the database code. Found a few bugs as you might imagine. That may be the biggest new feature in FeedLand, this version is developed with the new way of coding. What a relief for me, btw. ",
+            "created": "Sun, 06 Dec 2026 16:41:41 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Update about hosting for BonBon sites. I have got the domain name I'm going to use. I just have to get a session or two invested in BonBon and rss.chat now to get the new service up and running. It actually is up and running but with the wrong name. I'm stretched pretty thin here, but I have a giggling fit a couple of times a day when I see something I imagined a few weeks or even years ago working. That has been the power of Claude. People don't seem to factor this into their thinking. A guy like me, right now in 2026, can do the work of a big company. And it comes out better imho because there are a set of principles about what we do and don't do. Oddly Silicon Valley is giving us the tools to get around the domination of Silicon Valley. ",
+            "created": "Sun, 06 Dec 2026 16:43:38 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
