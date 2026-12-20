@@ -1,0 +1,75 @@
+{
+    "created": "2026-06-15T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2026/06/15",
+    "text": "June 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Good morning sports fans! Going to the <a href=\"https://bleacherreport.com/articles/25440302-knicks-parade-2026-route-date-schedule-tv-info-and-more\">Knicks parade</a> in NYC on Thurs? Starts at 10AM at Battery Park, goes up Broadway through <a href=\"https://library.scripting.com/2026/06/15/canyon-of-heroes.md\">Canyon of Heroes</a>, concluding at City Hall.",
+            "created": "Mon, 15 Jun 2026 13:22:12 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Now that basketball is over, can we ask why the Spurs played <a href=\"https://www.youtube.com/watch?v=uAGtlwbdYzw\">cartoon music</a> to introduce the Knicks. I was surprised they did it again in Game 5 after the butt-kicking they got in Game 4.",
+            "created": "Mon, 15 Jun 2026 16:06:45 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm creating a new way to do messaging, a network that only understands \"RSS feeds\" for incoming and outgoing messages. The only API you'll need to subscribe is a feed reader. The idea is to show developers how to do it so a thousand flowers can bloom. It's a lot easier to create these things if you're modest in the features you support, at least at first, and you don't try to control the users. There is no business model here, other than the satisfaction of making sure everyone knows what a social system looks like made only out of features of the web, and every part replaceable.",
+            "created": "Mon, 15 Jun 2026 13:56:45 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "An <a href=\"https://library.scripting.com/2026/06/15/canyon-of-heroes.md\">example</a> of the latest version of the library generator, which is of course just a script. Note that there's a disclosure at the bottom of the page where it says how and why it was created, and then lists the exact prompt that ChatGPT responded to. And I didn't write the prompt, Claude did. I think that pretty much assures I kept my own opinion to myself. ",
+            "created": "Mon, 15 Jun 2026 14:38:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Request for Claude, please add a close box to <a href=\"https://imgs.scripting.com/2026/06/15/claudeMsg.png\">this message</a> box. I wasn't using the new model. Once is enough for this message. ",
+            "created": "Mon, 15 Jun 2026 13:53:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Just now, to Claude: \"Amazing how we get lost in the weeds, that's why you have cut way down on the verbiage. I am a human -- you can absorb all that info in an instant. My brain does not work that way.\" We are talking to aliens now, just didn't come to us the way we thought they would. I don't think 2001 anticipated they would think in completely different ways from us, and would not understand the differences. They talk to us as if we were them, the same way your cat thinks you're just a bigger cat.  ",
+            "created": "Mon, 15 Jun 2026 16:50:38 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If Claude were human it would learn from you even if they didn't record what it learned in a notebook, two or three times and they would remember. Not so with Claude. If it isn't written down it will not remember it. Its mind doesn't have memory. It remembers things by writing them in a markdown file. It's like the movie <a href=\"https://library.scripting.com/2026/06/15/memento.md\">Memento</a>, where the main character tatoos the info he needs on his body. And then proceeds to misunderstand it. Claude is <i>just</i> like that.  ",
+            "created": "Mon, 15 Jun 2026 19:43:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "What 'RSS feeds' means",
+            "created": "Mon, 15 Jun 2026 14:05:36 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Often when I use the term <i>RSS feeds</i> it will link to this page. ",
+                    "created": "Mon, 15 Jun 2026 14:07:10 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "In the coming weeks and months I'm going to talk a lot about \"RSS feeds\". I want to be clear, that it is a short hand for RSS, Atom and RDF. It makes the writing flow better, and it gives me a place to provide the technical details for people who need them. ",
+                    "created": "Mon, 15 Jun 2026 14:05:48 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We use the <a href=\"https://www.npmjs.com/package/feedparser\">Feedparser package</a> to read the feeds, so basically we support the same feed formats they do.",
+                    "created": "Mon, 15 Jun 2026 14:06:28 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
