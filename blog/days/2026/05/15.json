@@ -1,0 +1,48 @@
+{
+    "created": "2026-05-15T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2026/05/15",
+    "text": "May 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I wish they had an outliner in Claude. I would use it. ;-)",
+            "created": "Fri, 15 May 2026 16:02:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, here's the <a href=\"https://jsonldemo.feedland.org/scripting.jsonl\">JSONL version</a> of Scripting News. It has the same data as the <a href=\"http://scripting.com/\">RSS file</a>, but in the format that AI apps are looking for, so I am told. I thought I'd try to kick this off by pushing an RSS flow through the pipe. It's like using the Grateful Dead to boot up podcasting. I needed something to put out on the wire and I had this feed handy.",
+            "created": "Fri, 15 May 2026 16:12:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Thinking about adding &lt;source:inReplyTo> to the <a href=\"https://source.scripting.com/\">source namespace</a>. Its value is a URL, by default, and has an optional isPermaLink attribute, a boolean, to indicate if it's not a permalink. Works just like the guid element in <a href=\"https://cyber.harvard.edu/rss/rss.html#ltguidgtSubelementOfLtitemgt\">RSS 2.0</a>. I will also add support for that in the FeedLand database, and flow it out through the <a href=\"https://github.com/scripting/feedlandSocket\">socket interface</a>. Actually that's pretty close to a full spec, at least in rss.land where we take simplicity seriously. ;-)",
+            "created": "Fri, 15 May 2026 16:02:44 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Dave's vibe coding amusement park",
+            "created": "Fri, 15 May 2026 15:44:39 GMT",
+            "type": "outline",
+            "description": "I never dreamed I could program this way.",
+            "subs": [
+                {
+                    "text": "I reached a point in my Claude work where now I can do vibe coding, in a world that I used to just be a programmer in. This means if I want to do a heavy lift, I can tell Claude what I want and it can do really big corner turns, which is something I am (as a human) terrible at, and thus resist. Today I redesigned the basic user interface of the app, and didn't read any code, I was just giving orders, and it was doing what I asked, even if every little thing it did would have been a full day's work. It's remarkable how it can do very complex things in a few seconds. ",
+                    "created": "Fri, 15 May 2026 15:46:44 GMT",
+                    "image": "https://imgs.scripting.com/2026/03/26/rssKetchup.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And the web framework i'm working on can do almost all the things I want to do for now, but I want to suck everything into it, and turn the whole thing into a vibe coding amusement park. So many projects I want to do, and so many I want to do with <i>you.</i> ",
+                    "created": "Fri, 15 May 2026 15:46:52 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
