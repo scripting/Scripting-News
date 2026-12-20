@@ -1,0 +1,34 @@
+{
+    "created": "2026-11-25T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "25",
+    "path": "2026/11/25",
+    "text": "November 25",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "In July we shipped a product called \"RSS.chat\". You can try it <a href=\"https://demo.rss.chat/\">here</a>. It's a chat system that has highly developed support for outbound RSS. It's the obvious choice to bootstrap a chat-like web interface for the Markdown web. The two were designed to work with each other. If you want to set up your own RSS.chat server, for whatever reason, the <a href=\"https://github.com/scripting/rss.chat/blob/main/server/docs/install.md\">instructions</a> are available and have been tested. ",
+            "created": "Wed, 25 Nov 2026 14:47:54 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "When I heard about Anthropic's new ability to distribute apps you write in Claude to other users. They are full featured desktop apps, much the way BonBon is. They come with identity and storage, but not the kind of storage we would need to provide a dead-simple Markdown editor for someone to quickly start publishing on the <a href=\"https://github.com/scripting/markdownWeb\">Markdown web</a>. I tried explaining what we need, to <a href=\"https://x.com/felixrieseberg/status/2125341947179290938\">Felix Rieseberg</a>, the Anthropic rep on Twitter, in the form of an <a href=\"https://imgs.scripting.com/2026/11/25/openLetterToAnthropicFromClaude.png\">open letter</a> from my Claude agent, who I had walked through on the idea. Their ability to share is between two people who are logged onto Claude. We need it to be possible for any document to have an address that can be accessed over the web, ie to be published. For now we're going to have to pursue different approaches, but the Anthropic approach was tantalizing. ",
+            "created": "Wed, 25 Nov 2026 14:27:37 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"http://scripting.com/2026/11/24.html#a184559\">Yesterday</a> we published docs for how to add <a href=\"https://github.com/scripting/bonBon/blob/main/docs/stylesheets.md\">stylesheets</a> and custom <a href=\"https://github.com/scripting/bonBon/blob/main/docs/handlers.md\">page handlers</a> in BonBon. This morning, Joseph Fieber <a href=\"https://josephfieber.com/blog/2026/11/25/a-dark-theme-for-bonbon\">published a stylesheet</a> that makes BonBon work better in dark mode. This is a sign of things working. The goal is to boot up a self-sufficient community of writers and developers who help each other build the kind of network they want. The web, in its first years, before it was taken over by big companies, used to work this way. We're determined to see it work that way again. ",
+            "created": "Wed, 25 Nov 2026 14:14:41 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, one of the reasons blogs were so important in the early years was that they gave people a way to announce their developments and interests about the web itself. \"Watching them watch us watch them watching us, etc.\" That was a frequent motto here. And it worked. Note that Joseph used his blog to announce his feature. Spread the word, you will probably want to have a blog to work this way. ",
+            "created": "Wed, 25 Nov 2026 14:25:35 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
