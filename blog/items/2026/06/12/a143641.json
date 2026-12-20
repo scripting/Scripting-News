@@ -1,0 +1,45 @@
+{
+    "text": "Using AI to sort out the noise",
+    "created": "Fri, 12 Jun 2026 14:36:41 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "I am using Claude Code to create a toolset that makes it easy to write internet scripts at the same high level as Frontier. ",
+            "created": "Fri, 12 Jun 2026 14:12:12 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I was looking for a little project it could do, and came up with this. ",
+            "created": "Fri, 12 Jun 2026 14:37:41 GMT",
+            "subs": [
+                {
+                    "text": "I like Wikipedia, but I know it has trouble with transparency. In areas I know well I see one-sided articles that even include ads for products that totally don't belong there. Having an open system like that makes this kind of abuse impossible to manage, there's no one to do it. Esp in web standards, where people create fame for themselves basically by editing those pages, it can get really egregious. Here's a place where AI can help, it has an amazing ability to somehow sort out the truth amidst all the fighting. ",
+                    "created": "Fri, 12 Jun 2026 14:37:46 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "I put together an app with the help of Claude that takes the name of a place, person or thing, and publishes a page on a static site. Each article has a date in its path, so it represents what was known about the item at the time it appeared on my blog. ",
+            "created": "Fri, 12 Jun 2026 14:37:59 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It needs more development, like a template that says what it is, etc. ",
+            "created": "Fri, 12 Jun 2026 14:38:35 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "For nerds, this is what the <a href=\"https://gist.github.com/scripting/1897c81d0c61536228de5bdc0e7d7c9a\">script looks like</a>, it's written in a more debugged version of the scripting language built into Drummer. Claude is good at that kind of work! There's no limit on the amount of complexity it can manage, and there's a lot of that in designing and implementing languages. ",
+            "created": "Fri, 12 Jun 2026 14:38:48 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "And here's an <a href=\"https://library.scripting.com/2026/06/12/upton-sinclair.md\">example</a> of the type of page it generates. ",
+            "created": "Fri, 12 Jun 2026 14:38:56 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
