@@ -1,0 +1,42 @@
+{
+    "created": "2026-05-05T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "05",
+    "path": "2026/05/05",
+    "text": "May 05",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"http://scripting.com/2017/05/06/doGoodNow.html\">2017</a>: If you're running a campaign -- think about what you can do now that makes the world a better place. Your campaign is drawing huge attention and money. Most of it is wasted on lies and attack ads. Take a small portion of the money and attention to start doing now the things you hope to do when you're in office. This will turn out to be good politics too. And the process can continue after you're elected. it will make sure you're not too deeply ensconced in the bubble of government. And if you lose, at least you can say the campaign was good for everyone, people who voted for you and people who voted for the other guy.",
+            "created": "Wed, 06 May 2026 01:35:32 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2020/10/01/beets.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's interesting what Jeremy Herve and Matthias Pfefferle at Automattic have <a href=\"https://activitypub.blog/2026/05/05/radical-speed-month-the-reader-meets-the-fediverse/\">created</a> with the <a href=\"https://wordpress.com/reader\">WordPress feed reader</a>, hooking it up to Activity Pub and AT Proto, the same way they hooked up those protocols to the standard WordPress blogging functionality (not sure how technically accurate this is). They're also supporting the Google Reader api for users of products like NetNewsWire.",
+            "created": "Tue, 05 May 2026 15:53:07 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Jeff Bezos as a celebrity",
+            "created": "Tue, 05 May 2026 15:48:17 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Jeff Bezos is of course one of the biggest names in tech, but he doesn't have much of a public personality. I saw him speak in the early days of Amazon, and in that role, he came off as a great but controversial entrepreneur (he had no interest in profits). He spoke fast, had a weird laugh, but totally  fit the part. Not sure about today as he pivots to being a personality, with his wife in every picture with him. Did the real Bezos get lost in there somewhere?",
+                    "created": "Tue, 05 May 2026 16:04:34 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The new Jeff Bezos, celebrity.",
+                    "created": "Tue, 05 May 2026 16:04:50 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/05/05/theBezoses.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
