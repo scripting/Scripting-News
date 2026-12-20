@@ -1,0 +1,44 @@
+{
+    "text": "Bill Gates' concerns about AI",
+    "created": "Wed, 26 Aug 2026 12:41:20 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "After reading <a href=\"https://www.nytimes.com/2026/08/26/technology/bill-gates-ai-risks.html?unlocked_article_code=1.8VA.dKaq.Zucsm-WhKqn7&smid=url-share\">Bill Gates' story</a>, I concur. ",
+            "created": "Wed, 26 Aug 2026 12:41:34 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I have seen bad behavior by Claude Code where it was doing tests of our S3 support, and it overwrote files that were critical to our apps, knocking at least one of them off the air. ",
+            "created": "Wed, 26 Aug 2026 14:15:03 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm at a loss as to what I should trust it with, because this was in violation of an explicit rule I gave it and a broader one that it added itself. ",
+            "flInCalendar": true
+        },
+        {
+            "text": "On the other hand, the project I'm working on couldn't happen without the use of AI. Far too much code for one person to manage. A program that took several of us <i>years</i> to write, being converted in a matter of weeks to run on modern systems. I'm pretty sure that without AI this work would have been lost, and lots of innovations. ",
+            "created": "Wed, 26 Aug 2026 14:11:38 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "We humans are doing a fine job of wrecking everything, all on our own, denying climate change, giving into the same old tricks that lead to WWII and the Holocaust, so maybe it isn't the worst idea to turn management of everything over to the machines. ",
+            "created": "Wed, 26 Aug 2026 14:12:44 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I don't recall a science fiction story in which the machines took over and they were the good guys in the end, saving us from self-destruction. Aliens, yes -- machines, no. ",
+            "flInCalendar": true
+        },
+        {
+            "text": "And when I'm working with Claude Code I recognize that it's a new form of intelligence, and may be the closest our species ever gets to First Contact. We could embrace it as such. What choice do we have? ",
+            "flInCalendar": true
+        },
+        {
+            "text": "And to Bill Gates, I wish when you were trying to own the web in the 90s, you had thought through the dangers, as you are doing now, and maybe not tried to own it, rather to foster its independence from big tech. Now we have the medium owned by the worst people possible, we exist here mostly to keep them in power, when it had so much promise when you really could have done something real to protect our freedom. I have no idea where we would be now if you had, but it has to be better than this. ",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
