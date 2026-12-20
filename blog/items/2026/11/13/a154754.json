@@ -1,0 +1,39 @@
+{
+    "text": "A Substack experiment",
+    "created": "Fri, 13 Nov 2026 15:47:54 GMT",
+    "type": "outline",
+    "description": "Using Claude Code to give Substack an API for posting.",
+    "subs": [
+        {
+            "text": "I just had one of <i>those</i> ideas. ",
+            "created": "Fri, 13 Nov 2026 15:48:02 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Key fact: Last time I looked Substack didn't have an API for posting a message. They seem to want you to use their editor, or at least copy/paste the text from another source. I am not here at midnight to copy the text of Scripting News and paste it into a dialog. So I wrote my own newsletter software, not a great use of my time then and I have to keep it running, etc. ",
+            "created": "Fri, 13 Nov 2026 15:53:36 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "But now I need a special mail list, there's so much software coming out of the Scripting pipe, we're going to try something new. ",
+            "created": "Fri, 13 Nov 2026 15:49:15 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's the idea -- I bet Claude Code can do it for me. It already reads my RSS 2.0 feed, and if somehow I mark a post as needing to go out immediately (tbd how) their agent could post it to Substack on my behalf, automatically. ",
+            "created": "Fri, 13 Nov 2026 15:50:23 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "So this is a test. I already have a Substack list. 52 souls are signed up, in vain until today -- I never planned to actually use it, but here we are. This could be the first actual post to that list. ",
+            "created": "Fri, 13 Nov 2026 15:48:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<i>Update: It worked. Love it. Still a bit more work to do. </i>",
+            "created": "Fri, 13 Nov 2026 16:10:30 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
