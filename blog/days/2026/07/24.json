@@ -1,0 +1,60 @@
+{
+    "created": "2026-07-24T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "24",
+    "path": "2026/07/24",
+    "text": "July 24",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "RSS.chat worknotes are a <a href=\"https://news.rss.chat/worknotes/rss.xml\">feed</a> now. Updated when there's a new feature or fix. Same info is on the <a href=\"https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md\">worknotes</a> <a href=\"https://github.com/scripting/rss.chat/blob/main/client/code/worknotes.md\">pages</a> in the <a href=\"https://github.com/scripting/rss.chat\">repo</a>.  ",
+            "created": "Fri, 24 Jul 2026 16:43:13 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Dear podcast client devs",
+            "created": "Fri, 24 Jul 2026 14:01:59 GMT",
+            "type": "outline",
+            "description": "The big new idea -- subscribable subscription lists.",
+            "subs": [
+                {
+                    "text": "Podcast client developers -- don't give up like <a href=\"https://www.uncommonapps.nyc/p/podcast-apps-a-framework-for-dying\">this guy</a> did. Yes RSS is delicious but you all haven't done anything new with it since 2004 or so. No wonder the competition is catching up, they're actually delivering new features while you all haven't done a thing. RSS is like other web stuff, if you want to move forward you have to do things that will help your competitors. Stick your neck out, innovate, and smile when your competitors copy it. There is more to do. ",
+                    "created": "Fri, 24 Jul 2026 13:33:48 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<b>Subscribable subscription lists</b> would allow anyone to maintain a list of great podcasts, curated -- like a mutual fund, or a top 20 list. This has always been the problem with podcasting. Find me something good to listen to now. All the shows tend to repeat. I've heard that cast before, I say as I tell Pocket Casts not to add it to my queue. Discovery needs to be easy. This one feature will give me infinite options. And give other developers, not client devs, to enhance the whole field of podcasting. The user would just tell you which sub service they're using, and the rest is code. And not particularly difficult code. ",
+                    "created": "Fri, 24 Jul 2026 14:10:54 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I want to subscribe to a list that's maintained by people who listen to 100s of casts. And when I get tired of them, I'll fire all my guides and add some others.  ",
+                    "created": "Fri, 24 Jul 2026 14:11:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is one step more complex than handling OPML subscription lists for import and export, which you all already do. Now if you don't understand this, and why it's appealing them imho your client <i>deserves</i> to die a honorable death. If your mind is alive, then get with it, and I will help, and btw we can easily create apps that make it easy. We just need nodes on the network whose purpose is to maintain sub lists. ",
+                    "created": "Fri, 24 Jul 2026 14:14:05 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's the deal. I really did put together the system that makes podcasting work. Top to bottom. Would it kill you to listen to what I think the next step is? I can't hurt you, and I don't want to. I just want to see the thing that we all created by unwittingly working together, where you have to be <a href=\"https://www.dictionary.com/browse/overt\">overt</a> in the working together to have a chance of surviving the boredom users feel by these products only getting superficial upgrades. ",
+                    "created": "Fri, 24 Jul 2026 14:00:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's time to rock the f'ing boat! :-)",
+                    "created": "Fri, 24 Jul 2026 14:16:16 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Podcasting forever! ",
+                    "created": "Fri, 24 Jul 2026 14:16:21 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
