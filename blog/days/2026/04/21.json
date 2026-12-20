@@ -1,0 +1,47 @@
+{
+    "created": "2026-04-21T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "21",
+    "path": "2026/04/21",
+    "text": "April 21",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "If the web were a platform for writers, how would it work?",
+            "created": "Wed, 22 Apr 2026 00:26:56 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/09/18/gorilla.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW the \"open\" web has a chance to come back around the AI rewrite of all our software that's underway now. If we build the new systems entirely around web connections, with each part replaceable, we can have as much \"open\" as we want. Products like Bluesky will look like they bet on the wrong horse if we all have choice everywhere. It's not as strange as you think. Opportunities come along every time things change as radically as they are changing now. ",
+            "created": "Wed, 22 Apr 2026 00:36:31 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "ChatGPT images update",
+            "created": "Wed, 22 Apr 2026 00:29:48 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I gave the new <a href=\"https://chatgpt.com/images/\">ChatGPT image maker</a> a whirl, it's supposed to be more thoughtful and realistic. ",
+                    "created": "Wed, 22 Apr 2026 00:29:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The prompt: “A turkey in plastic with supermarket label with text and fine print. The branding is Really Simple brand Turkey. The motto, ‘turkey for simple people.‘“",
+                    "created": "Wed, 22 Apr 2026 00:30:18 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "A really simple brand turkey from ChatGPT.",
+                    "created": "Wed, 22 Apr 2026 00:30:46 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/04/21/reallySimpleTurkey.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
