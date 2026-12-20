@@ -1,0 +1,33 @@
+{
+    "text": "A conference of AI practitioners",
+    "created": "Fri, 07 Aug 2026 16:45:44 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "On <a href=\"https://www.facebook.com/dave.winer.12/posts/pfbid0GzF9WdZSWdok8ZKGr9fB5ZrqgayLQCDyB9qetW7VPTKK3tttFjUiamRCbgskmUmHl?notif_id=1786115092810752&notif_t=feedback_reaction_generic&ref=notif\">Facebook</a> I wrote this in reply to a post by <a href=\"https://www.theverge.com/tech/902721/quicktime-history-apple\">John Worthington</a>, a former <a href=\"https://daringfireball.net/linked/2026/04/02/buck-quicktime-history\">Quicktime developer</a> at Apple. ",
+            "created": "Fri, 07 Aug 2026 16:45:57 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "We're both using AI to build things based on our past experiences and it's a big difference, not without pitfalls, but we're doing something that's never been done before and my thought was that we should have a conference of people doing what we're both doing. ",
+            "created": "Fri, 07 Aug 2026 16:52:21 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Taking a craft we were already expert in, and learning to use AI tools to shoot it into outer space.",
+            "created": "Fri, 07 Aug 2026 16:47:22 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "To give you an idea over the last <i>two weeks</i> Claude Code ported the UserTalk language, the object database, verb set, everything needed to run a Frontier script, of which I happen to have a lot of, and run it in Node.js, an operating environment that didn't exist the last time we worked on the Frontier source. All the work we did over the late 80s and 90s is coming back to life in an enviroment with a future. ",
+            "created": "Fri, 07 Aug 2026 16:47:27 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This is the perfect job for Claude, well specified, and it doesn't need to understand me, I spoke to it via the code i wrote umpteen years ago.",
+            "created": "Fri, 07 Aug 2026 16:48:25 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
