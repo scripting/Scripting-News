@@ -1,0 +1,80 @@
+{
+    "text": "A project I wanted to do with WordPress",
+    "created": "Fri, 26 Jun 2026 13:59:38 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "<i>I was on Slack chatting with a friend from WordCamp Canada last year, and by accident (I guess) Slack sent me the first message they sent after coming home about all the things we'd do. It reminded me of how </i>possible<i> things seemed then, and for a moment I got lost in planning it out, and I absolutely loved what I saw there. But it was sad, because I am sure it will never happen, not until someone inside the community gets the idea, and there really is only one \"someone\" here. Heh. I've been around big companies and communities before, many times. Anyway, I figured I should post this here now, because I have moved toward a WordPress-less web, or WordPress-on-the-Side, but I want to be clear that \"WordLand\" remains in place, free for anyone to use. It's a great way to write for WordPress. And if this project to make web content APIs a web standard, I'm totally on board for helping the world understand how potent an idea it is.</i>",
+            "created": "Fri, 26 Jun 2026 13:59:48 GMT",
+            "image": "https://imgs.scripting.com/2019/03/20/tryHarder.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "So here's the text of the message with light redaction in places. ;-)",
+            "created": "Fri, 26 Jun 2026 14:08:06 GMT",
+            "subs": [
+                {
+                    "text": "it's funny when i got email notice for this post, it sent me the first message you sent after the wordcamp in ottawa. those were more optimistic days. i still have my wordpress work, but now have pivoted to working on the web without the wordpress connection since matt seems to want to go in a different direction, based on all the stuff they've started re AT Proto, which imho is a terrible bet. it would be like the Knicks trying to move from NYC to Mississippi. Why would you do that when so many developers know wordpress and you all have such an excellent api?",
+                    "created": "Fri, 26 Jun 2026 14:02:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "you asked me back then if there's part of your project i'd like to work on, and i said i'd think, and i had an idea just the other day, thought i should share it.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "the wpcom api is fantastic and very few people know about it, even the people in the wp developer community. but it really is the answer -- how will services that work on the social web coordinate? where will users store their data? where will the published results be available to read? wordpress really is the best choice. i have no stake in that, i don't own wordpress, have never made a dime off it, i'm just me, saying that and i have some credibility in this area.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "so here's what i suggest",
+                    "created": "Fri, 26 Jun 2026 14:04:31 GMT",
+                    "flNumberedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "a new simplified version of the api and some example apps, both are already done",
+                            "created": "Fri, 26 Jun 2026 14:04:26 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "a new protocol so that any service can be part of it, we need a way to identify servers that aren't using jetpack or wordpress.com",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "a new name and website, and positioning -- something to roll out.",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "work with independent developers to make their products work",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "co-marketing",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "investment and distribution",
+                            "created": "Fri, 26 Jun 2026 14:04:29 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "i know a lot about all these things, having done them before with some amount of success.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "i'm about to embark on it again with my new product, btw called rss.chat. i think you can imagine what it is based on that name? ",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "but i haven't forgotten about this opportunity. i don't know how much of 1-6 the open source project, but #2 is clearly in your purview. not something people are going to want automattic to do (though I'm sure they could). with the new protocol look what we have! a way to distribute apps on the web so that developers don't have to compete with BigCo's, they can be a person with a hobby, and who knows they may have a big hit and get rich.",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
