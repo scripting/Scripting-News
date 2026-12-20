@@ -1,0 +1,17 @@
+{
+    "created": "2026-01-15T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2026/01/15",
+    "text": "January 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I've been watching <a href=\"https://daytona.scripting.com/search?q=%22Jake%20Savin%22\">Jake Savin</a> for the last couple of months using Claude.ai and ChatGPT to create a <a href=\"https://en.wikipedia.org/wiki/Headless_software\">headless</a> version of Frontier that will run on Linux and current versions of MacOS. Jake worked at <a href=\"https://en.wikipedia.org/wiki/UserLand_Software\">UserLand</a>, but never at the <a href=\"https://github.com/tedchoward/Frontier\">kernel</a> level, which is exactly where he and his (virtual) AI buddies are working. He knew Frontier well, he was a developer at MacWorld, where they used it as the CMS to manage their website. Then he came to work at UserLand where he worked on the CMS itself, and over time became a full contributor to the work we were doing in RSS, XML-RPC, feed reading and podcasting. He's a musician too and the nicest guy to work with. He just got the <a href=\"https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop\">REPL</a> for Frontier running. I'm so proud of his accomplishments, and totally looking forward using the new Frontier for server programming, which is all Linux for me these days. And I also look forward to having Manila and Radio UserLand running on modern hardware, esp so I can demo these apps for my friends in the WordPress community. There's a lot of stuff happening here these days, glad to say I'm working with some incredible people and totally excited about what comes next.",
+            "created": "Thu, 15 Jan 2026 13:55:43 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/01/15/radioUserlandScreenShot.png",
+            "flInCalendar": true
+        }
+    ]
+}
