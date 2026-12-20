@@ -1,0 +1,28 @@
+{
+    "text": "The web is about interop",
+    "created": "Mon, 06 Jul 2026 13:40:45 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "I'm doing a big new thing with RSS, and that's got me thinking a lot about where I want to go after the first round of new functionality. I noticed that <a href=\"https://andrewshell.org/2026/07/announcing-the-rsscloud-server-4-0-release/\">Andrew Shell</a> came out with a new version of his open source <a href=\"https://rpc.rsscloud.io/docs/quick-start\">rssCloud hub server</a>, which we use here, that now supports WebSub. So I decided to find out if it was worth supporting.",
+            "created": "Mon, 06 Jul 2026 13:29:45 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "There isn't very much I'd have to do beyond adding two Atom elements to my feed, and an Atom namespace declaration in the top line of the file. So it's not an easy thing to do, because I don't see the need for Atom to be required for WebSub. How did they come to that conclusion? I can only imagine -- it's not as if RSS was unknown to them (I hope).",
+            "created": "Mon, 06 Jul 2026 13:41:25 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I wish the WebSub group had gotten together with RSS people and come up with a neutral way to include a link to my WebSubHub. Bub, that's just good web sense. You want the max interop asap. Make it easy for people to support what you want them to support. You put personal jealousy ahead of interop, and that should be against the law in the Land of the Web. ",
+            "created": "Mon, 06 Jul 2026 13:42:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://this.how/standards/#1497798753000\">On the web our goal is interop</a>. That's it. We should have worked together. Yeah I wish you wouldn't have done it, and proof you didn't need to is that Andrew was able to build it into his server, with some help from Claude btw. ",
+            "created": "Mon, 06 Jul 2026 13:42:20 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
