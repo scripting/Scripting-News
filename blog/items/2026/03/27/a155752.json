@@ -1,0 +1,41 @@
+{
+    "text": "Today's RSS cleanup",
+    "created": "Fri, 27 Mar 2026 15:57:52 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "Did some work on my RSS feed this morning. ",
+            "created": "Fri, 27 Mar 2026 15:57:59 GMT",
+            "flNumberedSubs": "true",
+            "subs": [
+                {
+                    "text": "There was only one <a href=\"https://source.scripting.com/#1405172297000\">source:account</a> element in <a href=\"http://scripting.com/rss.xml\">my RSS feed</a> and it was to a <a href=\"https://x.com/davewiner\">Twitter account</a> I lost control of a few weeks ago, the account I had there since 2006, that at one time was in the top 10 accounts on Twitter. I changed the account to <a href=\"https://x.com/bullmancuso\">bullmancuso</a> -- one of my many testing sites on Twit, and added my <a href=\"https://mastodon.social/@davew\">Mastodon</a> and <a href=\"https://bsky.app/profile/scripting.com\">Bluesky</a> accounts. I will check the bullmancuso account every so often, but the masto and bluesky ones are several times daily. And the funny thing is that I have far more Bluesky and Mastodon accounts than Twitter accounts. Put that in your press release. ;-)",
+                    "created": "Fri, 27 Mar 2026 15:58:15 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I updated the <a href=\"http://scripting.com/rss.json\">JSON version</a> of the RSS feed, but noticed the Masto and Bluesky accounts (above) hadn't come through, and then on further investigation I realized that I hadn't been keeping it up to date for quite some time! The rule is every time something is added to the XML version I have to also add support for it in the JSON version. This is where Claude came in handy, it gave me a list of all the updates that were needed and I did them. We make a pretty good team imho. The two versions should be in sync now.  ",
+                    "created": "Fri, 27 Mar 2026 15:59:43 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "A note on my <a href=\"https://daytona.scripting.com/search?q=jsonified\">JSONification</a> of RSS. When I first did it <a href=\"http://scripting.com/stories/2010/12/23/throwingMoreJsonOnTheFire.html\">in 2010</a>, it was on a lark. I was tired of hearing how people didn't like XML so could I please switch. So I did and published it, and I think no one used it. The idea of a JSON version of RSS is in the air again, so I brought it up to date. I want to serve it with a different https-friendly address, but probably won't get to that today. ",
+                    "created": "Fri, 27 Mar 2026 16:00:41 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The reason I wanted to work on this today because I have to add RSS-generating code to <a href=\"https://github.com/scripting/wpIdentity\">wpIdentity</a>, so I needed to get warmed up on that part of the world.",
+                    "created": "Fri, 27 Mar 2026 16:03:03 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The new version of the <a href=\"https://github.com/scripting/rss\">daverss</a> package is 0.6.15. ",
+                    "created": "Fri, 27 Mar 2026 16:03:32 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
