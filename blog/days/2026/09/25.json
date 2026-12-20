@@ -1,0 +1,42 @@
+{
+    "created": "2026-09-25T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "25",
+    "path": "2026/09/25",
+    "text": "September 25",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Toni Schneider, CEO of Bluesky, <a href=\"https://bsky.app/profile/toni.bsky.team/post/3mwbrzifgxs2q\">responded</a> to my advice, and a <a href=\"https://demo.rss.chat/?id=567\">short</a> conversation ensued. Someday I hope that thread will be browsable in either app, and could be written in either app (Bluesky or RSS.chat) or any other compatible app, which basically means supporting RSS 2.0 with some new elements to get us to the next level of discourse with just a few little standards, like podcasting, but for text. ",
+            "created": "Fri, 25 Sep 2026 20:55:06 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://github.com/scripting/helloFrontier/issues/15\">Atlantis update</a>. We found docserver.root and the static site builds. As you can see from the screen shot it needs moderizing, luckily we have a much more beautiful design already deployed for Drummer. ",
+            "created": "Fri, 25 Sep 2026 21:30:14 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm contemplating a couple of additions to Frontier in the Atlantis release. Two new formats, JSON and Markdown, have come along and become popular since I last worked on Frontier. Two fantastic open formats, in wide use on the web. From many years of working in JavaScript, I miss JSON in Frontier. Esp JSON constants and the ability to walk through structures as arrays or objects. It's just rational, so I'm thinking we should have a JSON type, and incorporate JSON syntax in UserTalk. Markdown support is actually <i>needed</i> because we don't have code that works in the new environments for doing a wizzy text type. Luckily Markdown is here to fill that need. I've started a <a href=\"https://github.com/scripting/helloFrontier/issues/14\">thread</a> on this, if people have comments. Frontier was famously flamy because we had the ridiculous belief that everyone deserved to be heard anywhere they wanted to. That was not a good idea. These days I use the block command at the first sign of trouble. No second thoughts or chances. ",
+            "created": "Fri, 25 Sep 2026 15:05:36 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "HTTPS is bugging me again. Now that my main desktop is finally a modern Mac, I can see how ugly Google is getting about my poor old blog that goes back to 1994. I think they should make exceptions for historic sites. Go ahead and have your AI do a scan and see that there are no credit cards here, we don't ask who you are. It's just an archive that happens to go back to the beginning of a few things that you all use now and hopefully appreciate. When are these tech companies going to learn the value of a bit of help for the web. This is important. You should not be shutting off the archives of the web, and that is exactly what they're doing. I wrote a <a href=\"https://x.com/davewiner/status/2103474655919005748\">piece</a> about this on X earlier, on being warned that there are terrible things on my blog. It's like a major oil spill, yet another, from Google, and a massive book burning. Why would Google want to get rid of the history of the medium that gave birth to it. ",
+            "created": "Fri, 25 Sep 2026 14:18:35 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/10/08/reallySimpleBooks.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "What Chrome says about my blog. ",
+            "created": "Fri, 25 Sep 2026 14:28:49 GMT",
+            "type": "outline",
+            "inlineImage": "https://imgs.scripting.com/2026/09/25/googlePrompt.png",
+            "flInCalendar": true
+        }
+    ]
+}
