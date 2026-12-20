@@ -1,0 +1,51 @@
+{
+    "created": "2026-10-18T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "18",
+    "path": "2026/10/18",
+    "text": "October 18",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I wrote a piece entitled <a href=\"http://scripting.com/2026/10/06/005559.html\">The Web of Markdown</a> on Oct 6. I have to keep looking it up, but I do remember writing it very quickly and deciding it needed a memorable title, like the ones about textcasting, and podcasting and all the other bits that went on to be something. It's one of those times when it seems to have potential with other developers, they seem to see the same logic in it that I do. A way to disconnect from VC control of the web and try again with the open basis, the un-owned basis. There was a fork here at some point in the last 10 or so years, we just refused to see it as such. And btw it was not a very polite piece, but I wasn't feeling polite when I wrote and decided not to edit the anger out of it. I don't like having been so wrong. But it's a fact and denying it doesn't change it. ",
+            "created": "Sun, 18 Oct 2026 15:55:32 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/10/18/samwellTarly.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Anyway, what this means is we're building a site of files that live in Markdown-Land while what you're reading right now is in HTML-land (although someday soon you will read them in Markdown too, confusing). Chrome is the authority of HTML. It owns the web. We give up. If this were Westeros I would probably be joining the <a href=\"https://en.wikipedia.org/wiki/The_Night_Watch\">Night's Watch</a>. We have work to do and it might be related to what the Other Web wants to do, but it probably (hopefully) doesn't. I will continue to publish in HTML, and it's up to Google and the EFF if the quality of my writing is suitable for their web. I have no say in it, they have not shown up to negotiate or even discuss. They are silent. Somewhat like the maesters of the Citadel? There must be a bigger plan! :-)",
+            "created": "Sun, 18 Oct 2026 16:12:48 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Health care is phone tag in US",
+            "created": "Sun, 18 Oct 2026 20:41:23 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "The healthcare system in the US is grossly inefficient, incredibly bad and getting info to and from patients. ",
+                    "created": "Sun, 18 Oct 2026 20:41:37 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Teach everyone in healthcare to try to use their portals as their first resort of communicating with patients.  ",
+                    "created": "Sun, 18 Oct 2026 20:41:55 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "They waste so much of their time and our time playing phone tag. ",
+                    "created": "Sun, 18 Oct 2026 20:42:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I don't know if it's this way in other countries, but it is universally a phone-voice-based comm system in the US.",
+                    "created": "Sun, 18 Oct 2026 20:42:29 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
