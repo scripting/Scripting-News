@@ -1,0 +1,49 @@
+{
+    "created": "2025-12-09T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "09",
+    "path": "2025/12/09",
+    "text": "December 09",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Ben Werdmuller wrote a <a href=\"https://werd.io/why-rss-matters/\">new perspective</a> on RSS. It's great, just what we need. RSS is <a href=\"http://scripting.com/2025/11/24/141418.html\">of the web</a>, and is the simplest most obvious way to get all the twitter-like systems connected.  ",
+            "created": "Tue, 09 Dec 2025 23:55:47 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "One thing I realized I should point the <a href=\"https://mastodon.social/@davew/115689942761949392\">ActivityPub folks</a> to. I implemented <a href=\"http://scripting.com/2025/04/14/121946.html\">Inbound RSS</a> for WordPress. I was going to request it as a feature from the WordPress community, then realized I could write it fairly quickly with the system I already have built. After all, FeedLand already supports Inbound RSS, that's a lot of what it does, as a feed reader, esp along with the websocket interface it has. I already have complete code for writing to a WordPress site, that's a big part of what WordLand does. WordPress does a fantastic job of outbound RSS, but why not inbound? If Substack, for example, supported inbound, we'd all be using their mail distribution systems, and sharing revenue. Here's the <a href=\"https://github.com/scripting/wpInbound/blob/main/code.js\">source code</a>, MIT license, so <a href=\"https://www.youtube.com/watch?v=l9-v12HyWEA\">party on</a>, Wayne. ",
+            "created": "Tue, 09 Dec 2025 13:41:45 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/12/09/waynesWorld.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Idea: I could probably hook WordLand up to GitHub pretty easily. It's really good at Markdown, btw.",
+            "created": "Tue, 09 Dec 2025 13:39:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I've found that the twitter-like social networks I'm part of have slowed down to almost nothing. Have you experienced something similar? Here's a link to my accounts on <a href=\"https://mastodon.social/@davew/115689881061276051\">mastodon</a>, <a href=\"https://bsky.app/profile/scripting.com/post/3m7ko43y5ms2p\">bluesky</a>, <a href=\"https://github.com/scripting/Scripting-News/issues/346\">github</a>, <a href=\"https://x.com/davewiner/status/1998386891326967836\">twitter</a>. Tell me what you see.   ",
+            "created": "Tue, 09 Dec 2025 13:29:40 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's not 63 degrees",
+            "created": "Tue, 09 Dec 2025 13:23:36 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "That's not 63°F, though at first I thought it was.",
+                    "created": "Tue, 09 Dec 2025 13:23:47 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2025/12/09/sixNotSixty.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
