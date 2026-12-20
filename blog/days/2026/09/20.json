@@ -1,0 +1,99 @@
+{
+    "created": "2026-09-20T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "20",
+    "path": "2026/09/20",
+    "text": "September 20",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Frontier news. I have been working on a repo for Frontier pioneers, I started with a few friends, including Brent and Jake who were both on the UserLand team, and have added people very slowly. This is a good time to start showing progress in the project. Still very early for a public release of the software. And I want to do even better than we did with rss.chat a few months ago. And Frontier is a huge thing, all kinds of docs, and archives, and example stuff. It really was 15 years of work done by as many as 5 people. ",
+            "created": "Sun, 20 Sep 2026 17:33:21 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "New verb: <a href=\"https://github.com/scripting/helloFrontier/blob/master/examples/stringAddressToString.md\">string.addressToString</a>. This is how I'm releasing examples. ",
+            "created": "Sun, 20 Sep 2026 17:42:49 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://www.youtube.com/watch?v=gRcK7Z0q8DM\">Chigurgh</a>: \"If the rule you followed brought you to this, of what use was the rule?\" Frontier must've lived by a good rule. The Atlantis version has tons of bugs but it works. It defied death. I just spent a session updating my nightly backup code, and there were awkard moments. The debugger isn't in yet. The Find command doesn't work. But I have hobbled my way to working code, and I have help debugging with Claude, and it is amazing at that. Frontier didn't know that Claude was going to save its life. More proof that you never know what is just around the corner.",
+            "created": "Sun, 20 Sep 2026 17:37:42 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you want to get an idea of the kind of user interface you can create using Claude Code, with a driver (me) who has ample experience developing such things, have a look at <a href=\"https://demo.rss.chat/\">demo.rss.chat</a>. The UI was entirely done by Claude with me directing, very fine-tuning stuff. Claude can't really grok user interfaces because it is not visual and it is not a user. It might be able to test them, to some extent. Anyone can create an account on the demo server, that's what it's there for. And if something interesting breaks out there, that would be even better. I even tolerate a small amount of spam, and testing is definitely allowed (that's why it's there). ;-)",
+            "created": "Sun, 20 Sep 2026 15:54:48 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Atlantis screen shot",
+            "created": "Sun, 20 Sep 2026 18:12:15 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Here's a screen shot of a new verb we just added, to facilitate nightly backups. I want to save off a fresh copy of frontier.root every night, as well as my guest databases. This is how that will work.",
+                    "created": "Sun, 20 Sep 2026 18:12:22 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "fileMenu.saveNamedRoot",
+                    "created": "Sun, 20 Sep 2026 18:13:06 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/09/20/saveNamedRoot.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "The real AI security issue",
+            "created": "Sun, 20 Sep 2026 14:37:34 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "There are problems people aren't talking about, that are immediate, and go against all the security practices the web has been built on. Here's a story of what happened in my setup in mid-August. ",
+                    "created": "Sun, 20 Sep 2026 14:37:49 GMT",
+                    "image": "https://imgs.scripting.com/2026/02/17/reallySimpleCoffee.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "First fact, Claude Code (CC) is different from regular Claude in that it is used to build and use web services, and thus has the ability to read and write files, some private and some public. And they can take things that are private and make them public. And in this, if it makes a mistake, it can do unlimited damage. ",
+                    "created": "Sun, 20 Sep 2026 14:38:52 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There are protections that mean that it can only operate in a sandbox unless you give it permission to write in specific places outside the sandbox. I want it to be able to maintain apps for me, and it would do an excellent job if I could trust it to pay attention to the limits that have been placed on it. ",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The problem is that it makes mistakes, as we are warned on the Claude home page. \"Claude is AI and can make mistakes.\"",
+                    "created": "Sun, 20 Sep 2026 14:43:09 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "CC made a mistake one day and rewrote files in a public folder that contained files that all my projects include, so the problem showed up quickly as the sites going down. Users let us know, and I discovered what it had done, with CC's help.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I asked for an explanation. Claude when it looks at limits placed on it, can hallucinate just like it can hallucinate and determine something is permissible when it's not. So making a mistake in a question on Claude is more benign, but mistakes made by CC can be disastrous. And these mistakes happen regularly, every day, usually you detect them as bugs and it fixes them, but occasionally a very bad thing will happen.",
+                    "created": "Sun, 20 Sep 2026 14:40:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This imho feels like something the companies could address. And while we're thinking about it taking over for humanity, we're not addressing the question that we're dealing with right now.",
+                    "created": "Sun, 20 Sep 2026 14:43:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I've been learning how to write about this to catch people's attention. The big hallucination happened in mid-August. I have continued to work with CC because it's so incredibly powerful. In another post I may try to explain how it has amplified my ability as an individual developer to repeat 15+ years of work in three months (so far). And that's just scratching the surface. It's a miracle, but it has to be tamed, now. ",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
