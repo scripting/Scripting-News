@@ -1,0 +1,46 @@
+{
+    "text": "XML-RPC links from 2019",
+    "created": "Sun, 18 Jan 2026 15:41:52 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "In 2019, I did an overhaul of XML-RPC, and created a reference implementation in JavaScript, both client and server (Node.js). ",
+            "created": "Sat, 17 Jan 2026 16:24:57 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "The missing links from <a href=\"https://shownotes.scripting.com/scripting/2026/01/17/howXmlrpcStartedUp.html\">yesterday's podcast</a>.",
+            "created": "Sun, 18 Jan 2026 15:44:03 GMT",
+            "flBulletedSubs": "true",
+            "subs": [
+                {
+                    "text": "XML-RPC <a href=\"https://xmlrpc.com/\">website</a>. ",
+                    "created": "Sat, 17 Jan 2026 16:23:54 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "XML-RPC <a href=\"https://github.com/scripting/xml-rpc\">GitHub repo</a>.",
+                    "created": "Sat, 17 Jan 2026 16:24:19 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<a href=\"https://github.com/scripting/xml-rpc\">JavaScript</a> reference implementation.",
+                    "created": "Sun, 18 Jan 2026 15:44:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "New <a href=\"https://xmlrpc.com/docs/xml-rpc-in-json.md\">JSON encoding</a>.",
+                    "created": "Sat, 17 Jan 2026 16:24:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The original website was <a href=\"http://1998.xmlrpc.com/\">preserved</a>.",
+                    "created": "Sat, 17 Jan 2026 16:26:31 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
