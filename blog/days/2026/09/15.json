@@ -1,0 +1,42 @@
+{
+    "created": "2026-09-15T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2026/09/15",
+    "text": "September 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Just got to the place where I'm thinking of what apps I want to be scriptable with Frontier. First I thought of FeedLand of course, and WordPress. NetNewsWire and micro.blog, because they're products from key contributors in the Frontier community with important products today. What about Mastodon? It's got an API. And if that worked, we'd hook into AT Proto. The funny thing is the first web, because much of the new development came from the Mac community, was built around Frontier. System level scripting was also a big deal right alongside the web. But then Jobs, in 1997, rewrote everything, brought in the Unix products, completely disrupted the good thing we had going as independents. That was probably the moment when we stopped building around the idea that you could script all the apps from one place if they had good APIs. All the server apps all had APIs, had to in order to work on the web. We seem to have caught up, and the opportunities to connect things has never been greater. A big door swings open. ",
+            "created": "Tue, 15 Sep 2026 14:12:24 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2019/12/26/frontier.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://imgs.scripting.com/2026/09/15/system.verbs.apps.png\">Screen shot</a> of my current system.verbs.apps table. You can tell from reading it that it's been a long time since I've thought much about scriptable apps. ",
+            "created": "Tue, 15 Sep 2026 14:38:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, the rootupdates process is working now, you can follow changes via an <a href=\"https://bits.codecasting.org/frontier.root/rss.xml\">RSS 2.0 feed</a>, of course. In this version, the feed is the way updates are transmitted. The enclosure on each item is a fat page. And because it's a feed, I can follow it in FeedLand, and the blogroll on scripting.com picks it up too. <a href=\"https://imgs.scripting.com/2026/09/15/frontierUpdates.png\">Screen shot</a>. ",
+            "created": "Tue, 15 Sep 2026 15:11:38 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "In many ways JavaScript is a better language than UserTalk. For example I miss JSON constants. I miss certain language constructs, like conditional assignments. We don't have the idea of a const. On the other hand, JavaScript doesn't have environment features Frontier has. I want to have Atlantis run JavaScript the same way Cancoon (the codename for the kernel of Frontier before this version) ran AppleScript. ",
+            "created": "Tue, 15 Sep 2026 14:01:14 GMT",
+            "type": "outline",
+            "image": "http://images.scripting.com/archiveScriptingCom/2007/02/16/bird.jpg",
+            "flInCalendar": true
+        },
+        {
+            "text": "Until we start working together and for each other it’s going to keep getting worse.",
+            "created": "Tue, 15 Sep 2026 14:12:15 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
