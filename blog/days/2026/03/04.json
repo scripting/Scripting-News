@@ -1,0 +1,29 @@
+{
+    "created": "2026-03-04T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "04",
+    "path": "2026/03/04",
+    "text": "March 04",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "The thing that's amazing about Claude.ai is that it understands how software works. I can talk to it about software the way a football coach would talk to a player about football. I gave it some instructions in English about how the outliner was going to evolve. I asked if it remembered how Rules worked in MORE. Yes, it explained it correctly. Then I said I'd like \"faceless\" rules, where we could edit the source so the outlines looked the way we wanted them to look, using Rules. In the time it took me to write a sentence here, it finished the job. I added a <a href=\"https://this.how/ai/outliner/\">home page</a> for the AI outliner folder with links to the other docs in the folder. Then I did a bunch more changes, I could go on like this forever. It was like working with a team on a product, only the team turns around new versions in seconds, and eventually runs out of space (gets tired?) and I have to start another thread. I just did a transition and it seemed to pick up pretty close to where we left off. I have a lot of ideas here. Expect an explosion of new versions of popular software writing by individual people. We'd better make sure the standards of the web are really well documented.",
+            "created": "Wed, 04 Mar 2026 14:16:25 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2020/08/20/obama.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "What if friends treated their friends as nicely as they treat dogs. When you sensed they needed a little support, you'd look them in the eye and say \"Who's the good girl?\" Rub behind the ears. When they sit give them a treat. Inside of us, everyone, including you, is a little pup who just wants to know they're in the right place doing the right thing.",
+            "created": "Thu, 05 Mar 2026 03:58:10 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We had a problem today with one of the servers, it meant a bunch of services weren't working. Never found the actual problem, but something changed and the misbehaving server started working. Learned a lot about managed databases on Digital Ocean.",
+            "created": "Wed, 04 Mar 2026 21:05:59 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
