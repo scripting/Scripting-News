@@ -1,0 +1,58 @@
+{
+    "created": "2026-11-21T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "21",
+    "path": "2026/11/21",
+    "text": "November 21",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Introducing <a href=\"https://brent.writersweb.org/\">brent.writersweb.org</a>, as <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fbrent.writersweb.org%2F\">viewed</a> in BonBon. <i>Massive.</i>",
+            "created": "Sat, 21 Nov 2026 15:33:47 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "For developers, a <a href=\"https://github.com/scripting/bonBon/blob/main/demos/brentbloginmarkdown/readme.md\">snapshot</a> of the Brent Simmons' site, ported to Markdown. ",
+            "created": "Sat, 21 Nov 2026 15:45:24 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "New Markdown sites",
+            "created": "Sat, 21 Nov 2026 21:32:40 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "New and notable Markdown sites.",
+                    "created": "Sat, 21 Nov 2026 21:36:18 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "<a href=\"https://evdemon.org/blog/\">John Evdemon's blog</a>, as <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fevdemon.org%2Fblog%2F\">viewed</a> in BonBon. Runs on <a href=\"https://withknown.com/\">Known</a>, with a small script that serves each post as Markdown.",
+                            "created": "Sat, 21 Nov 2026 21:37:04 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://josephfieber.com/\">Joseph Fieber's site</a>, as <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fjosephfieber.com%2F\">viewed</a> in BonBon. Converted from WordPress. Written in Obsidian, served by Grav.",
+                            "created": "Sat, 21 Nov 2026 21:38:34 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://rsdoiel.github.io/index.md\">R. S. Doiel's blog</a>, as <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Frsdoiel.github.io%2Findex.md\">viewed</a> in BonBon. Built with his own antennaApp, hosted on GitHub Pages.",
+                            "created": "Sat, 21 Nov 2026 21:40:17 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "We learned about these sites in the <a href=\"https://github.com/scripting/bonBon/issues\">Issues section</a> of the BonBon repo. If you do something nice with Markdown sites, send us a link, and be sure to use the <a href=\"https://demo.bonbonweb.org/\">demo app</a> to test your sites. ",
+                    "created": "Sat, 21 Nov 2026 21:42:18 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
