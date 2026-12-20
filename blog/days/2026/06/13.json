@@ -1,0 +1,77 @@
+{
+    "created": "2026-06-13T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "13",
+    "path": "2026/06/13",
+    "text": "June 13",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://daytona.scripting.com/search?q=%22JY%20Stervinou%22\">JY Stervinou</a> proposed <a href=\"https://dev.blogwarp.com/2026/05/universal-mentions-for-the-social-web/\">Universal Mentions</a>, an interesting new low-tech web-like protocol for mentioning people, places or things via link elements in the head section of any HTML file you want to use as your personal directory. It's an intriguing idea. <a href=\"https://gist.github.com/scripting/5ab81e127f5cb4dc02229864bb86157a\">ChatGPT review</a>, after a few questions. Both JY and ChatGPT use the term \"open web\" which to me has become a red flag. The web is open. No need to say it twice. There's no such thing as a web element that's not open. It's like saying wet water.",
+            "created": "Sun, 14 Jun 2026 00:04:43 GMT",
+            "image": "https://imgs.scripting.com/2026/06/13/reallySimpleSmallShirt.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "The <a href=\"https://giftarticles.feedland.org/rss.xml\">giftarticles feed</a> is now a simple RSS 2.0 feed. It's not pretty, that would require some work with Masotdon, but it does work. ",
+            "created": "Sat, 13 Jun 2026 13:56:31 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The thing about tech, you have to start out small and simple, and carefully add features based on actual real-world-now use cases. Otherwise you end up missing the target, and have to go back and patch it, and it never gets simple. The only way to have a chance is if you start small, learn, and evolve carefully.",
+            "created": "Sat, 13 Jun 2026 14:12:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://x.com/davewiner/status/2065795294936039869\">Imho</a> -- the smartest thing facebook could do is find all the places where it's a silo and start desiloizing them..",
+            "created": "Sat, 13 Jun 2026 13:56:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "AI is a miracle of human science, it took generations to get to the point we're at now, and the rate of development building software on top of it is imho the basis for a revolution. We use computers in all aspects of our lives, and the UI of the software is nowhere near as good as it should be, that's because there are severe limits the human mind has where the AI has apparently none. So if you're down on AI, you should at least understand that there is huge potential here, which is being utilized, will result in much more powerful software that works well with others, instead of locking-in users and locking-out competitors (and their users). We've created a predictably bad system now, predictable because we always create silos when we give big money a chance to call all the shots. We don't get chances to rewrite the rules very often, but this is one of those times. Last one was in the early 1990s with the advent of the web. My plan is to give all the new power back to the web. And looking at what AI companies are doing, that is exactly what they're doing -- they're doing it the right way -- radically simple, easy to clone formats, and easy for users and developers to read. ",
+            "created": "Sat, 13 Jun 2026 13:49:47 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/06/13/reallySimpleBasketball.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Imagine if someone cracked the speed of light. Now we could visit far off galaxies on vacation. Do you think we'd build it or argue about whether we should? Heh I know the human species, we don't do that kind of thinking we just go.",
+            "created": "Sat, 13 Jun 2026 14:54:33 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Really Simple swag",
+            "created": "Sat, 13 Jun 2026 15:51:35 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "New <i>virtual swag</i> to go with the moment. ;-)",
+                    "created": "Sat, 13 Jun 2026 15:51:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Really Simple basketball.",
+                    "created": "Sat, 13 Jun 2026 15:57:06 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/06/13/ballbig.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Really Simple player 27.",
+                    "created": "Sat, 13 Jun 2026 15:55:40 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/06/13/tshirtbig.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: Go New York Go New York Go!",
+                    "created": "Sat, 13 Jun 2026 15:58:05 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
