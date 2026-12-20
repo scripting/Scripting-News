@@ -1,0 +1,46 @@
+{
+    "created": "2026-01-10T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "10",
+    "path": "2026/01/10",
+    "text": "January 10",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://www.nytimes.com/2026/01/10/obituaries/bob-weir-dead-grateful-dead.html?unlocked_article_code=1.DlA.xKXc.U2YioCZ34UoE&smid=url-share\">Bob Weir is gone</a>. ",
+            "created": "Sun, 11 Jan 2026 00:46:10 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Today's song: <a href=\"https://www.youtube.com/watch?v=S-NlpEbusLE\">Playing in the Band</a>. ",
+            "created": "Sun, 11 Jan 2026 00:50:00 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "What’s happening with ICE is like January 6 four years later with billions of dollars behind it and many months of planning and studying history for prior art.",
+            "created": "Sun, 11 Jan 2026 00:45:23 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "As I listened to the <a href=\"https://www.youtube.com/watch?v=8M3GtZ_sqYI\">mayor of Minneapolis</a> speak I thought he was going say \"get the fuck out of Minneapolis\" but of course he couldn't say that and then he said it.",
+            "created": "Sun, 11 Jan 2026 01:00:06 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I'm doing little demos of stuff I'm working on in WordLand, here's a <a href=\"https://www.youtube.com/watch?v=dW8nYtMIS-U\">narrated demo</a> that shows how instant updates are going. As often the recording level is too low, so turn up the volume if you want to hear the comments. A productive Saturday session. ",
+            "created": "Sat, 10 Jan 2026 18:03:00 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://johnjohnston.info/blog/watching-wordland-demo-2026/\">John Johnston</a>, a longtime friend of UserLand and my newer products, asks how WordLand connects with FeedLand. Two ways. 1. FeedLand has an API, still working on it, but it will be public. 2. FeedLand has an outbound <a href=\"https://github.com/scripting/feedlandSocket\">websockets interface</a>, which is already public, so any can use it as their feed reader, and get notice of new items and updates to existing items as soon as FeedLand has the info. And if the site uses rssCloud, as WordPress does and has since 2009, the notices are instantaneous. So to the extent people thought RSS is a slow protocol, it's not. It runs at the speed of the internet. And FeedLand is all about RSS, as you know. ",
+            "created": "Sat, 10 Jan 2026 21:44:55 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
