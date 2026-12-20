@@ -1,0 +1,28 @@
+{
+    "created": "2026-08-05T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "05",
+    "path": "2026/08/05",
+    "text": "August 05",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://demo.rss.chat/?id=387\">RSS.chat now</a> supports <a href=\"https://en.wikipedia.org/wiki/WebSub\">WebSub</a>. This <a href=\"https://github.com/scripting/rss.chat/blob/main/server/code/worknotes.md#8526-302-pm-et-by-cc\">means</a> that posts on RSS.chat will appear instantly in compatible feed reader apps.  ",
+            "created": "Wed, 05 Aug 2026 21:13:55 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I asked Claude for a list of <a href=\"https://imgs.scripting.com/2026/08/05/listoffeedreaders.png\">popular feed readers</a> that hook into WebSub. Turns out it wasn't a simple answer. ",
+            "created": "Thu, 06 Aug 2026 00:36:16 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I've been on quest to see if we could bridge AT Proto and RSS. I love the brightly colored-editors that are popping up inside AT Proto Land, and I want them to play with us in the land of RSS. ",
+            "created": "Thu, 06 Aug 2026 00:37:50 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
