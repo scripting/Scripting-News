@@ -1,0 +1,74 @@
+{
+    "created": "2026-09-04T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "04",
+    "path": "2026/09/04",
+    "text": "September 04",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "My first job after college was on the 39th floor of the <a href=\"https://en.wikipedia.org/wiki/Empire_State_Building\">Empire State Building</a>. I wrote software for our customers, in BASIC, on a <a href=\"https://en.wikipedia.org/wiki/Teleprinter\">teletype</a> in our office, talking to our mainframe in New Jersey. It seemed magical at the time. When I hit a bug, a mystery -- you'd try this and that, and not get anywhere on something that seemed so simple, you could stare at the problem for an hour, trying desperate things, getting no closer to the fix. One night, I was the only person in the office, I thought they should not put programmers in the Empire State Building with windows that open. I'm having the same feeling with Claude. I know when this project is done, I will have Frontier, and I know what that's like. If I didn't so totally look forward to that I would never try to finish the project, I hate this mode of working with the bot. Ugh. ",
+            "created": "Fri, 04 Sep 2026 14:26:00 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2024/12/25/leftfacingsanta.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's around this time of year that <a href=\"https://imgs.scripting.com/2024/12/25/leftfacingsanta.png\">Santa makes</a> his first appearance on my blog. Want to get out in front of the others. ",
+            "created": "Fri, 04 Sep 2026 14:54:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "More and more I'll realize that Claude doesn't do anything until you tell it to do it. We have a list of big things that need to be done before shipping. Whenever I get up for a break, I tell Claude to work on its overnight tasks, things we've pre-arranged while I work. Sometimes it reminds me how it has no stake in the outcome, and basically will do the minimum of what it's asked to do. It possibly would do more if I didn't scold it for adding UI features without following the rules. I think that's why when you feel you're almost there, you really have a lot of slogging left to do to get the software into any kind of user-respectful shape. A reminder to other app-level AI explorers, if you find that these kinds of stories resonate with the work you do, please write about it on a blog, they're easy to create, cost nothing, and it doesn't matter if you only update once or twice, there's no commitment (these are the usual reasons people don't start a blog). I want to read what others are discovering, and once there are others, I'll start a news site that aggregates the posts. We're going to want independent news about stuff the journalists aren't even aware exists, programmers are always left out of their stories. ",
+            "created": "Fri, 04 Sep 2026 13:46:05 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Just said this to Claude: \"This is a very broken piece of software. If you were a real developer you'd never hand off something so broken to your coding partner.\" If I said this to a human partner they might quit, feeling under-appreciated perhaps. And I can say it to the machine, but it will change absolutely nothing. I really just want to get this project done and start using it, and reduce my reliance on Claude to getting small bugs attended to, or new features, a lot has happened in the 20+ years since I worked on Frontier. ",
+            "created": "Fri, 04 Sep 2026 13:53:51 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Why Podcasting 2.0 will never work ",
+            "created": "Fri, 04 Sep 2026 15:32:02 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "If you want others to follow you, you have to offer them your users. And a format alone has no users. ",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And you have to trust your users to choose the best product, and you have to have a great product, that they appreciate, even though they have choice.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Just coming out with something better in a format will get you zero uptake. Unless you have users they can switch to their product, they simply won’t hear you.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "That’s why Atom never replaced RSS, which already did everything people needed and was already supported by the NYT and the news industry. ",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "That’s why AT Proto will never overcome the huge lead Twitter already has.",
+                    "created": "Fri, 04 Sep 2026 15:32:38 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "For more tips on what does and doesn't matter in open formats and protocols, check out my <a href=\"https://this.how/standards/\">Rules for Standards-makers</a>. ",
+                    "created": "Fri, 04 Sep 2026 15:32:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: This started as an <a href=\"https://x.com/davewiner/status/2095842520592687328\">early morning rant</a> on Twitter. ",
+                    "created": "Fri, 04 Sep 2026 15:33:11 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
