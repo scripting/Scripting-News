@@ -1,0 +1,7 @@
+{
+    "text": "Next year I have to go to <a href=\"https://fosdem.org/2026/\">FOSDEM</a>. This year's conference is going on right now in <a href=\"https://en.wikipedia.org/wiki/Brussels\">Brussels</a>. If you're there and reading this -- say a hello for me. I realize the <a href=\"http://scripting.com/2026/01/30/150403.html\">piece</a> I wrote yesterday about the future of the social web is equally relevant now for FOSDEM. My prescription: carefully <a href=\"http://scripting.com/2026/01/30/150403.html#a150735\">start over</a> with a simple peer-to-peer service and build on that foundation. I would use <a href=\"https://github.com/scripting/feedlandSocket\">websockets</a>. You will have to deal with issues of centralization, and at each point decide how much you're willing to trade off ease of use and performance for decentralization. I think you can go pretty far without stripping the gears of users, but there has to be some amount of centralization, identity and storage, being the two biggies. Please read the piece, it's short, <a href=\"http://scripting.com/2026/01/30/150403.html\">bulleted style</a>, highly opinionated, and based on my experience with systems like the ones they're working on. (Who does he think he is? Just a software developer, working hard for a feature-complete web who thinks we've been stuck in a few ruts for a depressingly long time.) ",
+    "created": "Sat, 31 Jan 2026 15:10:31 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2025/09/17/reallySimpleKetchup.png",
+    "flInCalendar": true
+}
