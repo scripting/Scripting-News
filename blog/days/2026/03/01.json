@@ -1,0 +1,73 @@
+{
+    "created": "2026-03-01T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "01",
+    "path": "2026/03/01",
+    "text": "March 01",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "If you followed me <a href=\"https://x.com/davewiner\">on Twitter</a>, please follow me <a href=\"https://bsky.app/profile/scripting.com\">on Bluesky</a> or <a href=\"https://mastodon.social/@davew\">Mastodon</a>. As far as I'm concerned Twitter is gone. Not because I'm religious about this stuff, but my account got hijacked and I can't get it back, so let's close that chapter. It was a great innovative product that also held back progress on the web for 20 years, and it made some people I knew a long time ago fabulously rich, and it would have been nice of them to not do this to us, but what the f, it is what it is. One more thing, guys -- pay your taxes. ",
+            "created": "Sun, 01 Mar 2026 17:33:57 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/03/01/myMomSaysImSpecial.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "A bit of general advice about using ChatGPT et al, never let it rush you. You do the thinking, it does the stuff you ask it to do. If you're not careful it'll quickly start giving you orders. ",
+            "created": "Sun, 01 Mar 2026 15:35:30 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "opmlProjectEditor format",
+            "created": "Sun, 01 Mar 2026 14:33:12 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Some time in 2013 I started editing all my JavaScript projects in the Frontier outliner, and in doing so I designed a format that could contain a whole project. And it worked, I continued building it, and to this day I edit all my projects in this format. It does a lot of work for me automatically, making it possible for me to build more complex stuff. ",
+                    "created": "Sun, 01 Mar 2026 14:12:58 GMT",
+                    "image": "https://imgs.scripting.com/2019/05/16/weTryHarder.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It turns out you can put a lot of code into an outline on today's computers. The outliner in Frontier was designed to perform well on a 1990 Macintosh with 1MB of memory, so you have to do a lot of writing to overload it. ",
+                    "created": "Sun, 01 Mar 2026 14:47:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I am doing a project with Claude.ai which I'm editing of course in OPE format. So I had to teach it how they work so I could give it one of these files, and it would not only be able to understand it, it could make mods and send it back to me in the same format, and with the code more or less formatted the way I like (still working on that). ",
+                    "created": "Sun, 01 Mar 2026 14:35:11 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Yesterday we started the project. I asked Claude to document the format which I called opmlProjectEditor format, which I am now publishing for future reference by myself, other AI bots, and anyone else interested in this. ",
+                    "created": "Sun, 01 Mar 2026 14:36:20 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's a <a href=\"https://gist.github.com/scripting/098f65350dce691f95a65fbbe6570366\">link</a> to the opmlProjectEditor docs on GitHub. ",
+                    "created": "Sun, 01 Mar 2026 14:45:00 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I started a <a href=\"https://this.how/opmlProjectEditor/\">this.how page</a> so I can add more links as this develops. ",
+                    "created": "Sun, 01 Mar 2026 14:48:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Every source.opml file in <a href=\"https://github.com/scripting?tab=repositories\">my projects</a> on GitHub is in this format. Here's an <a href=\"https://github.com/scripting/wpEditorDemo/blob/main/source.opml\">example file</a> in OPML, and here's a <a href=\"https://drummer.land/?url=https://raw.githubusercontent.com/scripting/wpEditorDemo/refs/heads/main/source.opml\">link</a> that opens the file in Drummer to give you an idea what it's like to work in this format. ",
+                    "created": "Sun, 01 Mar 2026 14:53:15 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Archive for Scripting News in <a href=\"https://github.com/scripting/Scripting-News/blob/master/blog/opml/2026/02.opml\">February 2026</a>, in OPML, as always.",
+            "created": "Sun, 01 Mar 2026 14:11:59 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
