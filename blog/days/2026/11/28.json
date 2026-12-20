@@ -1,0 +1,95 @@
+{
+    "created": "2026-11-28T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "28",
+    "path": "2026/11/28",
+    "text": "November 28",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "New <a href=\"https://github.com/scripting/bonBon/tree/main/download\">version</a> of BonBon. <a href=\"https://github.com/scripting/bonBon/blob/main/download/readme.md\">Download</a>. <a href=\"https://github.com/scripting/bonBon/blob/main/worknotes.md#112826-100731-am-by-dw----v0658\">Features/fixes</a>.",
+            "created": "Sat, 28 Nov 2026 15:39:50 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We noticed that a lot of great writing was already flowing through Markdown. So we are creating a web just for that kind of writing.  It will be locked open, like podcasting. ",
+            "created": "Sat, 28 Nov 2026 16:25:17 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fvaultread.bonbonweb.org%2F%3Furl%3Dhttps%253A%252F%252Fgithub.com%252Fobsidianmd%252Fobsidian-help%252Fblob%252Fmaster%252Fen%252FHome.md\">Teaser</a> -- what's coming next. ;-)",
+            "created": "Sat, 28 Nov 2026 17:06:15 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "RSS 2.0 ==> Markdown",
+            "created": "Sat, 28 Nov 2026 15:54:55 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I've been wringing my hands for weeks about how we're going to get beautiful new ideas flowing into BonBon. ",
+                    "created": "Sat, 28 Nov 2026 15:55:15 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Then, this last week, we found the first step down the road. Bring RSS 2.0 feeds into the Markdown web. ",
+                    "created": "Sat, 28 Nov 2026 15:59:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So, here's a <a href=\"https://feedread.bonbonweb.org/?url=https://manton.org/feed.xml\">new app</a>, feedread.bonbonweb.org, you can use to turn a feed into a Markdown home page. And here's that page <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Ffeedread.bonbonweb.org%2F%3Furl%3Dhttps%3A%2F%2Fmanton.org%2Ffeed.xml\">viewed</a> in the BonBon demo app. It's open source, in the <a href=\"https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead\">utils folder</a> in the BonBon repo.",
+                    "created": "Sat, 28 Nov 2026 16:04:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is a simple low tech way to view the home page of a news site or blog. It works. It was patterned after the <a href=\"https://daveverse.org/\">daveverse</a> site that is a mirror of what's on scripting.com. I wanted this to be this simple, so the server app could be easy to understand <a href=\"https://github.com/scripting/bonBon/tree/main/utils/mdFeedRead\">example code</a>. ",
+                    "created": "Sat, 28 Nov 2026 16:05:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Inbound RSS is half the new social web for writers. The other half, unsurprisingly is Outbound RSS, which is far more common. ",
+                    "created": "Sat, 28 Nov 2026 16:09:21 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I started a <a href=\"https://github.com/scripting/bonBon/issues/26\">discussion thread</a> on the BonBon repo, which goes into more detail and is a good place to help explore this idea.",
+                    "created": "Sat, 28 Nov 2026 16:07:22 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Re-inventing Netscape, not Google Reader",
+            "created": "Sat, 28 Nov 2026 16:46:59 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "On Bluesky I was accused of re-inventing Google Reader.  ",
+                    "created": "Sat, 28 Nov 2026 16:47:08 GMT",
+                    "subs": [
+                        {
+                            "text": "not really. we're reinventing netscape navigator, using markdown in place of html.",
+                            "created": "Sat, 28 Nov 2026 16:47:58 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "we noticed that a lot of great writing was already flowing through markdown, despite all the efforts to lock in writing to twitter, bluesky, substack, et al.",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "there <i>are</i> new ideas. and btw google reader was <a href=\"http://scripting.com/davenet/1995/09/03/wemakeshittysoftware.html\">shitty</a>.",
+                            "created": "Sat, 28 Nov 2026 16:48:15 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
