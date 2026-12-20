@@ -1,0 +1,99 @@
+{
+    "text": "Inoreader and dynamic OPML",
+    "created": "Thu, 18 Dec 2025 13:56:13 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "<i>This post was updated thanks to <a href=\"https://github.com/scripting/Scripting-News/issues/348#issuecomment-3672110696\">help</a> from Andrew Shell. </i>",
+            "created": "Thu, 18 Dec 2025 21:42:23 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I have a free account at <a href=\"https://www.inoreader.com/\">Inoreader</a>. I was reminded today that they support dynamic OPML subscription lists, and decided to give it a try.",
+            "created": "Thu, 18 Dec 2025 13:53:18 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "You can <a href=\"https://www.inoreader.com/opml_subscriptions\">subscribe</a> to an OPML subscription list. Exactly the same format we used for importing lists. This means I can use the same feed list in two readers. Or I could share my list with everyone who subscribes to my newsletter. I can update the list, and the flow of news to the subscribers changes too. ",
+            "created": "Thu, 18 Dec 2025 14:45:14 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I tried subscribing to my <a href=\"https://feedland.social/opml?screenname=davewiner&catname=podcasts\">podcast list</a> in Inoreader.",
+            "created": "Thu, 18 Dec 2025 21:32:41 GMT",
+            "flNumberedSubs": "true",
+            "subs": [
+                {
+                    "text": "Put the URL to my podcast list on the clipboard.",
+                    "created": "Thu, 18 Dec 2025 21:33:08 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Go to <a href=\"https://www.inoreader.com/opml_subscriptions\">this page</a> on the Inoreader site. ",
+                    "created": "Thu, 18 Dec 2025 21:33:02 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Click the big blue Subscribe to OPML button. ",
+                    "created": "Thu, 18 Dec 2025 21:34:30 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Paste the URL from the first step into the dialog. ",
+                    "created": "Thu, 18 Dec 2025 21:34:42 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Enter a folder name and description. ",
+                    "created": "Thu, 18 Dec 2025 21:35:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "For synchronization I recommend the second option, full synchronization. ",
+                    "created": "Thu, 18 Dec 2025 21:35:50 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Then click Save, and if it worked, you should see the OPML file in a list. ",
+                    "created": "Thu, 18 Dec 2025 21:36:19 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "It <a href=\"https://imgs.scripting.com/2025/12/18/inoreaderList.png\">worked</a>. I now can see my podcast updates in Inoreader, exactly as if it was in FeedLand. ",
+            "created": "Thu, 18 Dec 2025 21:32:41 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "And when I add new feeds they show up over there, same when I remove. ",
+            "created": "Thu, 18 Dec 2025 21:41:22 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It'll be very interesting to see how it changes over time. I'll let you know! ;-)",
+            "created": "Thu, 18 Dec 2025 21:44:07 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>Links</b>",
+            "created": "Thu, 18 Dec 2025 14:26:18 GMT",
+            "subs": [
+                {
+                    "text": "<a href=\"https://this.how/podcasting/\">Listening lists</a>, as a feature for podcasts.",
+                    "created": "Thu, 18 Dec 2025 14:26:19 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This is <a href=\"https://lists.opml.org/\">where</a> I was accumulating short URLs for subscription lists. Started it in Sept. The <a href=\"https://lists.opml.org/daveblogroll.xml\">short URL</a> for the blogroll.  ",
+                    "created": "Thu, 18 Dec 2025 14:32:41 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
