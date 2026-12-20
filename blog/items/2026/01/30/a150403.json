@@ -1,0 +1,241 @@
+{
+    "text": "Notes for FediForum meetup",
+    "created": "Fri, 30 Jan 2026 15:04:03 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "The FediForum <a href=\"https://fediforum.org/2026-03-growing-open-social-web/\">home page</a> says \"the Open Social Web still has only a tiny fraction of the users of the closed social media platforms, and growing that number significantly has turned out harder than expected.\" This is the premise of their next conference, on <a href=\"https://events.humanitix.com/fediforum-un-workshop-growing-the-open-social-web-2026-03/tickets\">March 2</a>, a little over a month from now. ",
+            "created": "Fri, 30 Jan 2026 15:04:07 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Why don't people switch to Mastodon?",
+            "created": "Fri, 30 Jan 2026 15:07:11 GMT",
+            "subs": [
+                {
+                    "text": "It's hard to use. ",
+                    "created": "Fri, 30 Jan 2026 15:07:31 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Twitter beat RSS because it was so damned hard to subscribe to a feed in RSS, and with Twitter it was a single click. Mastodon has the same problem. You might want to think of coming up with a Mastodon Lite that trades off some of the decentralization for ease of use. Not sure how that would work. But I promise you -- you all are having the same problems we had with RSS. People wouldn't work together, Twitter blew right through that.  ",
+                    "created": "Fri, 30 Jan 2026 15:25:00 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you want to get an idea why adoption is slow for Mastodon, take a typical task, responding to a post, and write down the actual steps you have to go through. It'll be a long list, and every one of those steps is a reason someone will give up and go back to Bluesky or Twitter.  ",
+                    "created": "Fri, 30 Jan 2026 15:25:23 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Does it matter if people use Bluesky? ",
+            "created": "Fri, 30 Jan 2026 15:09:21 GMT",
+            "subs": [
+                {
+                    "text": "What are you actually accomplishing by using Bluesky?",
+                    "created": "Fri, 30 Jan 2026 15:09:30 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's not decentralized. Bluesky could shut down any developer or all developers any time they want. ",
+                    "created": "Fri, 30 Jan 2026 15:10:08 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's not replaceable. Pretty sure it never will be. ",
+                    "created": "Fri, 30 Jan 2026 15:47:34 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "People get confused because they have an API. Twitter has had an API since inception. It broke when Musk took over, but it works again. Bluesky breaks developers too, and if they want to be part of the \"open web\" why didn't they just use the existing standards of the web. ",
+                    "created": "Fri, 30 Jan 2026 15:10:42 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Bluesky at some point decided to clone Twitter, which is fine -- it's actually a better twitter than Twitter is. But once they did that, it becaume impossible for it to be federated, because Twitter has features that can't be federated, that depend on it being centralized. Again the realities of software kick in, you can't do what's impossible.",
+                    "created": "Fri, 30 Jan 2026 15:13:34 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Start over",
+            "created": "Fri, 30 Jan 2026 15:07:35 GMT",
+            "subs": [
+                {
+                    "text": "The only way imho to achieve your goal is to start over.",
+                    "created": "Fri, 30 Jan 2026 15:21:32 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Start with a simple to install server and make it peer-to-peer at the server level from the beginning. ",
+                    "created": "Fri, 30 Jan 2026 15:12:37 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "No features go in that don't work in that mode. Now see what you can make that's social. ",
+                    "created": "Fri, 30 Jan 2026 15:21:51 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Who owns Bluesky?",
+            "created": "Fri, 30 Jan 2026 15:34:41 GMT",
+            "subs": [
+                {
+                    "text": "You have to start thinking about who is behind these companies. ",
+                    "created": "Fri, 30 Jan 2026 15:34:52 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Mastodon I believe is what it appears to be. I don't think you have to worry about anyone breaking developers there.  ",
+                    "created": "Fri, 30 Jan 2026 15:35:11 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "But Bluesky appears to be a pretty normal tech startup, except we know much less about its backers than we usually do. ",
+                    "created": "Fri, 30 Jan 2026 15:36:07 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "They disclosed a $15 million investment two years ago. Have they raised more money? No idea. Do we know who their original backers are? We know who the founders of the Blockchain Capital fund are, but that's all that's publicly known, as far as I can tell.  ",
+                    "created": "Fri, 30 Jan 2026 15:36:40 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Open social web",
+            "created": "Fri, 30 Jan 2026 15:22:36 GMT",
+            "subs": [
+                {
+                    "text": "You should leave out the \"open\" part -- because it's implied by \"web.\"",
+                    "created": "Fri, 30 Jan 2026 15:22:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And imho neither of the products is connected to the web. ",
+                    "created": "Fri, 30 Jan 2026 15:23:08 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "There's more to being on the web than being able to use the product in a web browser. ",
+                    "created": "Fri, 30 Jan 2026 15:24:04 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Why do I keep saying this stuff?",
+            "created": "Fri, 30 Jan 2026 15:48:41 GMT",
+            "subs": [
+                {
+                    "text": "Because I think a social web wouldn't just be nice to have, I think we need it, last year, not next year. (Actually we needed it twenty years ago.)",
+                    "created": "Fri, 30 Jan 2026 15:48:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "You guys have been wandering.",
+                    "created": "Fri, 30 Jan 2026 15:49:06 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And the biggest flaw in your culture is that <b>you don't listen</b>.",
+                    "created": "Fri, 30 Jan 2026 15:49:25 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you want to bootstrap something of significance, you should always be looking for clues of things that will work.",
+                    "created": "Fri, 30 Jan 2026 15:49:35 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Just coming out with something that's a labor of love basically what you have now does not help you find the magic spot where it grows virally on its own. ",
+                    "created": "Fri, 30 Jan 2026 15:49:54 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I speak from decades of experience trying to do products that do what you say you want, sometimes with success. Sometimes with huge success. I know what it's like to find the sweet spot at the right time. ",
+                    "created": "Fri, 30 Jan 2026 15:50:10 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "But I say things you don't want to hear. Like this -- you have not found the answer from a product standpoint.  ",
+                    "created": "Fri, 30 Jan 2026 15:50:30 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "When we look back at this I want to be sure people know I tried. ",
+                    "created": "Fri, 30 Jan 2026 15:50:45 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And ultimately I think we will succeed and I think some of you folk could help. :-)",
+                    "created": "Fri, 30 Jan 2026 15:52:44 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "A pair of good rules",
+            "created": "Fri, 30 Jan 2026 16:01:55 GMT",
+            "subs": [
+                {
+                    "text": "Things that can be decentralized should be. ",
+                    "created": "Fri, 30 Jan 2026 16:00:28 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Things that should be centralized should be. ",
+                    "created": "Fri, 30 Jan 2026 16:00:40 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Want to comment?",
+            "created": "Fri, 30 Jan 2026 17:06:33 GMT",
+            "subs": [
+                {
+                    "text": "I recommend using the <a href=\"https://mastodon.social/@scripting@daveverse.org/115984801400974201\">Mastodon version</a> of this post. ",
+                    "created": "Fri, 30 Jan 2026 17:06:36 GMT",
+                    "subs": [
+                        {
+                            "text": "<a href=\"https://mastodon.social/@scripting@daveverse.org/115984801400974201\">Mastodon</a>.",
+                            "created": "Fri, 30 Jan 2026 17:06:59 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"https://daveverse.org/2026/01/30/notes-for-fediforum-meetup/\">WordPress</a>",
+                            "created": "Fri, 30 Jan 2026 17:07:02 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"http://scripting.com/rss.xml\">RSS feed</a>. ",
+                            "created": "Fri, 30 Jan 2026 17:07:10 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "<a href=\"http://scripting.com/2026/01/30/150403.html\">My blog</a>.",
+                            "created": "Fri, 30 Jan 2026 17:07:05 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
