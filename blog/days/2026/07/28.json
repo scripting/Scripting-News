@@ -1,0 +1,89 @@
+{
+    "created": "2026-07-28T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "28",
+    "path": "2026/07/28",
+    "text": "July 28",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "When the walls came down",
+            "created": "Tue, 28 Jul 2026 11:59:45 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Yesterday's <a href=\"http://scripting.com/2026/07/27.html\">Scripting News</a> was one of the most news-full days in a long time, maybe going back to the rollout of RSS 2.0 in <a href=\"http://scripting.com/2002/09.html\">September 2002</a>. If you look at what's there, a post about re-opening the <a href=\"https://github.com/scripting/frontierOdb\">Frontier object database</a> format would be considered the top item on any other day, but it's the last of the untitled posts for the day. ",
+                    "created": "Tue, 28 Jul 2026 11:50:37 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "At the <a href=\"http://scripting.com/2026/07/27.html#a181535\">top of the page</a>, a surprise that <a href=\"https://pfefferle.dev/\">Matthias Pfefferle</a> at Automattic had built a substantial (and unforeseen!) bridge between WordPress and RSS.chat. It  builds on the new features. This may turn out to be the moment RSS started being accepted as a social web protocol by the insiders, alongside ActivityPub and AT Proto. ",
+                    "created": "Tue, 28 Jul 2026 12:13:31 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Look at what we've done. I stress <i>we. </i>Matthias didn't need to tell us about what he did until it was done. That my friends is how the web works, that's what I've been trying to show you, and now it has been shown. In a way the clock has gone back to the world before Twitter when events like this happened pretty routinely. ",
+                    "created": "Tue, 28 Jul 2026 12:33:02 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Small pieces loosely joined and all parts replaceable. The web in a sentence. That's what you're buying into when you put your work on the web.",
+                    "created": "Tue, 28 Jul 2026 12:15:35 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Anyway, now we've got half of the <a href=\"http://scripting.com/2026/07/27/134952.html\">big picture</a> working. Also yesterday, before I knew what Matthias had been cooking up, I wrote a piece about <a href=\"http://scripting.com/2026/07/27/134952.html\">how I see the network evolving</a>. I predict, if this bootstrap works, we will come back here in a year and say things like \"If he only knew.\" But that's how it goes, you tell your story and leave a record of it, and then later you can go back and see what it looked like as it happened, not as you remember it. ",
+                    "created": "Tue, 28 Jul 2026 11:58:53 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I'm proud that I have a record of <a href=\"http://scripting.com/2002/09.html\">September 2002</a> for you all to scroll through. That was when we knew that RSS was going everywhere. NYT support got us the full support of the news industry, and they worked fast in part because it is really simple. :-) ",
+                    "created": "Tue, 28 Jul 2026 12:17:01 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And almost unnoticed, something even I seem to forget -- this is also a new launch for RSS. We're using old reliable RSS 2.0 as <a href=\"https://cyber.harvard.edu/rss/rss.html\">specified</a> in 2003, even using one of the <a href=\"https://cyber.harvard.edu/rss/rss.html#ltsourcegtSubelementOfLtitemgt\">elements</a> that had never had been much used. Claude suggested it, I never would have thought of it, a perfect fit. What people may realize but don't realize the importance of, that RSS is <a href=\"https://cyber.harvard.edu/rss/rss.html#extendingRss\">extensible</a>. I've accumulated all the extensions I use in my software since the early teens in the <a href=\"https://source.scripting.com/\">source namespace</a>. And that's where the <a href=\"https://source.scripting.com/social.opml\">new stuff</a> went. Guess what folks, RSS got an upgrade. First time in a long time. Perhaps you didn't think that was possible.",
+                    "created": "Tue, 28 Jul 2026 12:04:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I played with a lot of names while \"rss.chat\" was in development but decided the name had to be RSS.something. It deserves a lot more <a href=\"https://rss.chat/?id=426\">love</a> than it has gotten from the tech world. I don't want to hide it, I want it to get a victory <a href=\"https://dailyknicks.com/knicks-championship-parade-note-perfect-end-drought\">parade</a> like the one the <a href=\"https://daytona.scripting.com/search?q=knicks\">Knicks</a> got on Broadway after winning the championship. It's an incredible gift that all that came together the way it did. People think they understand how it happened, but they only understand the BigCo version of how they buried RSS and were proud of it. Well I'm here to tell you that didn't happen. It's still here to pick up the pieces of what's left of the social web, after the VCs got through with it. We're picking up where we left off in 2006.",
+                    "created": "Tue, 28 Jul 2026 12:19:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Because of Claude, we are able to work very fast now as long as we know what we're doing. I'm doing some projects on the side with Claude that are bearing fruit amazingly fast, because we have a very clear idea of what we hope to do. The tools keep getting better, and in this period, the art of creating software has blasted into outer space. It's as if the best transport we had was a horse and buggy and now all of a sudden we have everything we have today, bikes, cars, planes, rocket ships. The challenge is how high do you dare to set your ambition. It seems, based on experience, it doesn't matter how high it is as long as you know where you want to go. ",
+                    "created": "Tue, 28 Jul 2026 11:59:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Journalism only sees the threat. This change is on the level of curing cancer. We may have thought it might be possible someday to do what we're doing now, so amazing that as you watch Claude make it happen you get goosebumps and can't help but laugh out loud. ",
+                    "created": "Tue, 28 Jul 2026 12:07:36 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I thought my career was winding down, but now it feels like it's just getting started.",
+                    "created": "Tue, 28 Jul 2026 12:08:41 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Reminded of a great quote in <a href=\"https://en.wikipedia.org/wiki/The_Godfather_Part_III\">Godfather III</a>, <a href=\"https://www.youtube.com/watch?v=UneS2Uwc6xw&t=58s\">Michael Corleone says</a>: \"Just when I thought I was out, they pull me back in.\"",
+                    "created": "Tue, 28 Jul 2026 12:08:54 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here we go!",
+                    "created": "Tue, 28 Jul 2026 12:08:39 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "PS: A new <a href=\"https://this.how/rsschat/\">this.how page</a> for RSS.chat. It has a little directory to the big spots you might want. ",
+                    "created": "Tue, 28 Jul 2026 17:53:23 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
