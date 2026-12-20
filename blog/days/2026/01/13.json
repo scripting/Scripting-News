@@ -1,0 +1,17 @@
+{
+    "created": "2026-01-13T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "13",
+    "path": "2026/01/13",
+    "text": "January 13",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I had a fantastic meeting today with <a href=\"https://jonathandesrosiers.com/\">Jonathan Desrosiers</a>. I gave him a tour of all the software that makes up WordLand and FeedLand. It was the first time I had done that with anyone from the WordPress community. It started off with a simple story about how I knew I was on the right track when <a href=\"https://techcrunch.com/2024/08/28/tumblr-to-move-its-half-a-billion-blogs-to-wordpress/\">Matt announced</a> they were porting Tumblr to run on top of WordPress as an OS. Which is exactly what I'm doing with my collection of software. Every bit of writing should be a WordPress post, and they should be linked together in arbitrary graphs. It was nice to review that with a serious developer, Jonathan is one of the <a href=\"https://make.wordpress.org/core/2025/11/26/core-committers-check-in-november-2025/\">core committers</a> of the open source WordPress. It helped me see all the different things we can do, and now hope we will do. I feel I understand this community, as a time-traveler from the past I think I understand what we should do next. ",
+            "created": "Tue, 13 Jan 2026 22:40:42 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/01/13/desrosiers.png",
+            "flInCalendar": true
+        }
+    ]
+}
