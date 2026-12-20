@@ -1,0 +1,7 @@
+{
+    "text": "Once again the app that bridges from <a href=\"http://scripting.com/\">scripting.com</a> to <a href=\"https://daveverse.org/\">daveverse.org</a> went down for a couple of days. Just noticed it, kicked the server to get it running again, and all is good, except a couple of pieces show up today that were really posted on Thursday or Friday. The problem as often is the case goes back to <a href=\"https://github.com/scripting/pagePark\">PagePark</a>, the server that runs my <a href=\"https://daytona.scripting.com/search?q=heroku\">Heroku</a>-like server crashed and it doesn't work well from then on, even after it's automatically restarted. Then the thing to do is to reboot the server. It doesn't happen often but when it does it makes the server behave badly. It's up and running again. One day I'll get a few days to fix the problems in PP. ",
+    "created": "Sat, 03 Oct 2026 22:27:53 GMT",
+    "type": "outline",
+    "image": "https://imgs.scripting.com/2017/09/11/paulBunyon.png",
+    "flInCalendar": true
+}
