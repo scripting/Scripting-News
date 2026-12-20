@@ -1,0 +1,39 @@
+{
+    "text": "How to create a standard, 2026 addition",
+    "created": "Tue, 04 Aug 2026 12:46:51 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "TL;DR: What developers need. Enough examples, a validator, and decent docs that value explaining over mathematical elegance. We assume developers can read and think, and if there's doubt look to the examples for guidance. ",
+            "created": "Tue, 04 Aug 2026 12:47:10 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's worth noting we did not take the RSS.chat project to a standards body like the W3C or the IETF. I develop the software first, make sure I'm happy with it, then open it up for other developers to try out, either building something compatible (a reader) or competitive (a writing environment). Hopefully we won't find major problems, but if we do, there's still time to address them. ",
+            "created": "Tue, 04 Aug 2026 12:38:46 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I find that most standards that come out of the standards bodies aren't developed by implementors or with them in mind. They avoid trying to solve any specific problem, rather focusing on the elegance and flexibility of the format. This makes interop much less likely. ",
+            "created": "Tue, 04 Aug 2026 12:49:33 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I saw the differences several times as the web standards were growing up. The ones that were taken over by the W3C ended up missing the point. They could still be used, but they often did <i>anti-interop</i> things in their design. But if they get popular we will build on them anyway. A great example was XML-RPC vs SOAP. We didn't need another way to do RPC on the web, we already had a good one. We didn't need another syndication format, RSS was growing like a weed. We didn't need an alterative to rssCloud, but we got one anyway. ",
+            "created": "Tue, 04 Aug 2026 12:50:14 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "It's as if they forgot that the internet and web were not build by big corporations, who were busy fighting over Windows vs Mac OS. Lotus vs Excel. The internet was built mostly by individuals at universities. The internet caught the tech industry by surprise. So it's no wonder the formats they built were <i>anti-internet.</i> Long story, the point is we're building stuff is mimimalist yet still does a lot of great things. And there won't be a lot of long mathematical sounding definitions, but there will be plenty of examples and a validator, the tools developers need to create interop. ",
+            "created": "Tue, 04 Aug 2026 12:51:14 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "PS: This piece was added to <a href=\"https://this.how/standards/\">Rules for Standards-makers</a> (2017).",
+            "created": "Tue, 04 Aug 2026 12:53:41 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
