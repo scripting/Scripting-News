@@ -1,0 +1,45 @@
+{
+    "text": "WordPress feeds and guids",
+    "created": "Thu, 12 Mar 2026 18:36:05 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "Try entering this into Claude or ChatGPT: ",
+            "created": "Thu, 12 Mar 2026 18:36:26 GMT",
+            "subs": [
+                {
+                    "text": "\"debugging an app that uses wordpress rss feeds and noticed that guids are http but other addresses in the feed are https. this causes trouble.\" ",
+                    "created": "Thu, 12 Mar 2026 21:10:31 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's a <a href=\"https://imgs.scripting.com/2026/03/12/claudeResponse.png\">screen shot</a> of the Claude response.",
+            "created": "Thu, 12 Mar 2026 18:36:17 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "A while back Matt was giving me grief, in a friendly way, about how scripting.com still uses http addresses. I could switch over, but then all the images and included files posted before 2014 or so would break. The minor gain in security on a site that doesn't ask for any private information, is totally not worth throwing out all the work I did on a site that actually has historic importance is just a bad deal. It would be a solving a problem no one but Google has (and it's not even clear what that problem is, and why I should care). There's a principle here too -- letting one company dictate to us how the web works, well I got into the web to get away from that. ",
+            "created": "Thu, 12 Mar 2026 20:17:48 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Anyway, the reason they still use http in a place where one expects https is apparently is the same reason. It would break things that they don't want to break. I'm not suggesting they change it, but somewhere in my codebase somehow the http addresses are getting converted to https, and I haven't (yet) been able to track it down. I'm pretty sure it's a bug I unknowingly introduced. ",
+            "created": "Thu, 12 Mar 2026 21:10:38 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "PS: When I'm calling through the API, I get back a <a href=\"https://gist.github.com/scripting/f30827d884f2c67ba987baab16615e94#file-thepost-json\">record</a> that has a different guid from what's in the feed. Seems like the API and the feed should be in agreement. This is the <a href=\"https://gist.github.com/scripting/f30827d884f2c67ba987baab16615e94#file-getpost-js\">code</a> that gets the post record. My guess to get them into agreement, I'm going to have to hack this, changing https to http. And there is the reason they can't fix this, and just have to live with this mess. I think overall the people who manage the feed and the API are doing a pretty great job, btw. You have to know I wouldn't say that if I didn't believe it. ",
+            "created": "Thu, 12 Mar 2026 22:46:45 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "PPS: I reported the problem once it was fully diagnosed, on the WordPress <a href=\"https://github.com/Automattic/wp-calypso/issues/109266\">repo for Calypso</a>.",
+            "created": "Sat, 14 Mar 2026 16:25:24 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
