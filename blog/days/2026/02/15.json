@@ -1,0 +1,49 @@
+{
+    "created": "2026-02-15T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "15",
+    "path": "2026/02/15",
+    "text": "February 15",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://github.com/scripting/Scripting-News/issues/350\">Braintrust query</a>. Every once in a while I get reports from people who looked something up on my blog's <a href=\"https://daytona.scripting.com/search?q=NaN\">Daytona</a> search engine saying that where they expected dates they see things like this: NaN. The reason you see that is that the archive has a mistake in it, where there was supposed to be a date there was something else. Usually I shrug it off, yes there are mistakes in the archive, 30+ years of OPML files, it's a miracle there aren't more errors. Then I realized since all this stuff is on GitHub, people could help with this, by instead of sending me the report, post a note on GitHub, <a href=\"https://github.com/scripting/Scripting-News/issues/350\">here</a> -- saying you searched for this term and this is what I saw. Provide the term and a screen shot of what you saw. And then other people who have some extra time, could look through the archive, find the post, and then show me what needs to be fixed. I would then fix it, and over time the archive would get fixed. I posted a note <a href=\"https://github.com/scripting/Scripting-News/issues/350\">here</a> on the Scripting News repo, if you want to help, bookmark that link, and when you see an error, post the note and we can get going. ",
+            "created": "Sun, 15 Feb 2026 14:02:24 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/02/15/uncleJerry.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "When <a href=\"https://www.manton.org/\">Manton</a> or <a href=\"https://doc.searls.com/\">Doc</a> show up in my blogroll, and they do update fairly regularly, I always click the wedge to see what they say. I can see the first 300 chars of each post <a href=\"https://imgs.scripting.com/2026/02/15/blogroll.png\">in a popup</a>. If it's interesting I click the link to read the full post and any comments. Now I want it coming back to me. My <a href=\"http://scripting.com/?tab=links\">linkblog</a> is <a href=\"https://micro.blog/dave\">cross-posted</a> to Manton's site -- <a href=\"https://micro.blog/dave\">micro.blog</a>, which has thousands of users. I have no way of knowing if anyone has commented on them, but if there were a feed I'd add it to my blogroll. So it would be great to have a feed of all the comments on my posts on micro.blog. Would fit into my flow perfectly. This goes all the way back to the beginnings of RSS, where we called it \"automated web surfing.\" I don't know where people are talking about my stuff, but a well-placed feed can make up for that. ",
+            "created": "Sun, 15 Feb 2026 14:48:42 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "News must be better defended, decentralized, unownable, all parts replaceable. The current situation was preventable. Same problem the social web has.",
+            "created": "Sun, 15 Feb 2026 14:47:56 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://developer.mozilla.org/en-US/docs/Glossary/NaN\">BTW</a>: NaN stands for Not A Number.",
+            "created": "Sun, 15 Feb 2026 14:11:39 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "He was hiding out in a rock and roll band",
+            "created": "Sun, 15 Feb 2026 21:05:37 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Jerry Garcia as Uncle Sam.",
+                    "created": "Sun, 15 Feb 2026 21:05:44 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/02/15/jerryAsUncleSam.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
