@@ -1,0 +1,41 @@
+{
+    "created": "2026-08-22T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "22",
+    "path": "2026/08/22",
+    "text": "August 22",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Are there <a href=\"https://github.com/scripting/Scripting-News/issues/360\">any other people</a> who are blogging daily about their experiences developing software with Claude Code, Codex or somesuch. I'd like to add them to a list where we follow them. So much innovation happening underneath, I want to hear about what people are learing about creating the next layers. If you know someone doing it, please add a comment to <a href=\"https://github.com/scripting/Scripting-News/issues/360\">this post</a>. Thanks! :-)",
+            "created": "Sat, 22 Aug 2026 13:06:08 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/08/22/plato.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW the codename for the new version of Frontier is Atlantis. And we refer to the old version as Berkeley. I'm getting used to the first one. I liked it as an idea, but I don't like typing it, because for some reason my mind has trouble remembering it. Maybe this is just age creeping up on me. Atlantis. ",
+            "created": "Sat, 22 Aug 2026 13:33:42 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "This project has been pre-occupying me, I wasn't planning on doing this, I was going to turn my attention to FeedLand immediately after finalizing RSS.chat. After running the experiment that proved it could be done, I looked at the two choices: 1. Move forward on creating a social network built only out of the existing web with all parts replaceable, small pieces loosely joined. Or 2. Give new life for Frontier, which is my life's work, even though very few people know about it. It's the reason were able to move so fast on blogging, RSS, podcasting, outliners, etc. A very highly leveraged development and runtime environment. Imho far ahead of anything else. The ideas may possibly now have a way forward. When I put those two items next to each other there was no question, I had to go with bringing Frontier back to something people can use. ",
+            "created": "Sat, 22 Aug 2026 13:35:02 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I think what confused Claude is that we're implementing the odb as a SQLite database. And when you look at a table, you're looking at the result of a query. Previous versions of Frontier implemented the odb as a hash table, that could contain scalars, objects and other tables. The new version has to make that virtuality real, even though it isn't storing the objects that way (maybe it should)? So there is a top level, and it all flows down from there, and it's simple, but if you viewed it through the database, and didn't understand the virtuality it was creating, which I discovered it was very confused about, you might create a disorganized nonsensical piece of software. Now this suggests something interesting, are there any products configured the way Frontier is? Maybe not, otherwise it might have figured this out on its own. Remember how it understands things? By cribbing the code. ;-)",
+            "created": "Sat, 22 Aug 2026 13:28:58 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Two podcasts I can recommend without reservation. ",
+            "created": "Sat, 22 Aug 2026 20:53:28 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
