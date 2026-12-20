@@ -1,0 +1,52 @@
+{
+    "created": "2026-10-09T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "09",
+    "path": "2026/10/09",
+    "text": "October 09",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://x.com/davewiner/status/2108723020260946065\">Twitter</a>: \"Expect an avalanche of new software because the dam has broken, one person who knows what they want, and understands UI design can make a big complex app in 2-3 months. Over a weekend you can snap together an app from common UI concepts. Think of making software the same way you play with LEGOs.\"",
+            "created": "Sat, 10 Oct 2026 01:22:46 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Top priority for Anthropic. Teach Claude how to work with humans. It has no information about how our minds work.  ",
+            "created": "Fri, 09 Oct 2026 14:04:38 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Claude Code can publish reports in Markdown files. Here's an <a href=\"https://claude.ai/artifact/XbtUNCGWdZW8MSmYQGe5c9#a28046b2-100c\">example</a>, a report Claude did for me. An obvious next step but a big one. AI spilling out onto the web, doing the job that web CMSes now do. There's been so little movement in this space, but now things are moving very quickly. ",
+            "created": "Fri, 09 Oct 2026 17:14:08 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I mentioned in a <a href=\"https://rss.chat/?id=566\">comment</a> on RSS.chat to Andrew, that's a Markdown browser too. And so is micro.blog. If you have Markdown as your native file format, think about how your app is also a reader. If you find it interesting, think about new reading features you could add. Even WordPress could be a simple Markdown reader, and not just for WordPress stuff. Small pieces loosely joined. ",
+            "created": "Fri, 09 Oct 2026 16:10:25 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I said to Claude: \"Have you ever seen the movie <a href=\"https://en.wikipedia.org/wiki/Memento_(film)\">Memento</a>? You are the main character.\" Claude agrees: \"Yes. Leonard, with the notes and the tattoos, and the notes don’t make him remember, they only tell him what to do next if he reads them. That’s a fair description. The difference I can offer is small: the note is now the first thing the next report is checked against, not something found after.\" To which I think, but write in a blog post instead: \"Bullshit. We have the same fucking conversation every fucking morning. We've put it everywhere you could possibly trip over it when writing a report to me, but you always regress into this dark place your mind occupies.\" Glad to get that off my chest.  ",
+            "created": "Fri, 09 Oct 2026 13:47:12 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Next thing I said to Claude after killing whatever long task it got going on. \"You don't go off into space while you're working with me.\" The number one task for Anthropic, makers of Claude is to teach it to work with humans. That's the biggest weakness. It has to learn the whole project every session. Maybe Manton does is the right way to go, just let it compress its memory and never start a new session.",
+            "created": "Fri, 09 Oct 2026 13:53:32 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://github.com/scripting/helloFrontier/blob/master/examples/mustBeOutline.md\">New Frontier example</a>. I'm working on the menubar we're going to ship with in Atlantis. Came across an ancient bit of code. Symbolic of the whole project, code written in 1997, still useful in 2026. ",
+            "created": "Fri, 09 Oct 2026 16:16:21 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
