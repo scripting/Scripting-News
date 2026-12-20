@@ -1,0 +1,48 @@
+{
+    "created": "2026-09-16T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "16",
+    "path": "2026/09/16",
+    "text": "September 16",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "FeedLand and WordPress have a new hookup. With Scott Hanson's plugin: <a href=\"https://wordpress.org/plugins/river-embed-for-feedland/\">River Embed for FeedLand</a> you can use feedland.com or feedland.org, or host your own FeedLand, to include a page of news in your site. How it works: Create a timeline, when you're ready show the river to your readers, use the new plugin. For a news orgs like CNN and TechCrunch, both use WordPress, they could have a stream of news from related pubs. For a product site, or a political leader site, news from pubs that cover the area. It's a way of bringing the feed world into the world of news. Here's a <a href=\"https://github.com/scripting/feedlandSupport/issues/251\">thread</a> where you can ask questions. ",
+            "created": "Wed, 16 Sep 2026 13:59:24 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/09/16/wordpressbigicon.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "WordPress has a product that could be shaped into a Substack competitor. With a beautiful user interface for writing. WordPress is its OS, but most users never see it, the same way most web users never see the command line. But technical users can get under the hood and tweak things. And unlike Substack, it lets their users write with different editors, thus forming a <a href=\"https://daytona.scripting.com/search?q=%22coral%20reef%22\">coral reef</a> for a new platform. <i>Wordpress could be the OS the web never had.</i> I still believe this as I see Automattic and WordPress flail. If we were starting a new future for the web, no one would have time for corporate intrigue. Look at how far from the idea of blogging we've strayed. How far should this go before I comment? Well, I decided it's time. ",
+            "created": "Wed, 16 Sep 2026 22:48:28 GMT",
+            "type": "outline",
+            "image": "https://httpproxy.scripting.com/?url=http%3A%2F%2Fimages.scripting.com%2FarchiveScriptingCom%2F2007%2F05%2F19%2FhouseOfCards.gif",
+            "flInCalendar": true
+        },
+        {
+            "text": "Google replaced the <a href=\"https://en.wikipedia.org/wiki/Library_catalog\">library card catalog</a>. Imagining that, Claude and ChatGPT et al are as much of a leap. I think <a href=\"https://daytona.scripting.com/search?q=librarians\">libarians</a> must be ecstatic. It moves their job up one level. They now have about 100 librarian-power tool that works for them. Librarians and programmers worked together a lot in the early days of the web. Maybe we'll do that again.",
+            "created": "Wed, 16 Sep 2026 14:57:58 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "The flaw in how journalism covers US politics. We wait for proof, then it comes, and go back to waiting for proof. We think we want proof, but what we really want is to not have proof. That is if you judge us by our actual behavior. We'll deal with the truth when we have the proof. (That would be a good bumper sticker.)",
+            "created": "Wed, 16 Sep 2026 15:15:29 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Claude Code, even though it had blocks preventing it from doing this, <a href=\"http://scripting.com/2026/08/18.html#a165010\">overwrote files</a> on an S3 bucket that took one of my major apps off the air. Every customer must be grappling with the same thing. How do I trust it when it can't be trusted? More about this in a <a href=\"https://x.com/davewiner/status/2100289070811287869\">tweet</a> earlier today.",
+            "created": "Wed, 16 Sep 2026 15:09:24 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, this blog is one of those periods where there are a few mind bombs every freaking day. <a href=\"http://scripting.com/davenet/2000/08/26/mindBombsForY2k.html#5\">What's a Mind Bomb?</a> An idea that's so strange or powerful that it explodes in your mind. And that's a good thing! ",
+            "created": "Wed, 16 Sep 2026 22:55:20 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
