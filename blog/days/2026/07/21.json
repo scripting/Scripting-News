@@ -1,0 +1,60 @@
+{
+    "created": "2026-07-21T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "21",
+    "path": "2026/07/21",
+    "text": "July 21",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://rss.chat/?id=359\">RSS.chat</a> -- I don't have enough places to fit all the ideas these days. But we have been digging and the pieces fit together pretty well.",
+            "created": "Tue, 21 Jul 2026 14:37:16 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Three-part ecosystem",
+            "created": "Tue, 21 Jul 2026 13:43:09 GMT",
+            "type": "outline",
+            "description": "Small pieces loosely joined, all parts replaceable.",
+            "subs": [
+                {
+                    "text": "There are three parts to the rss.chat ecosystem. ",
+                    "created": "Tue, 21 Jul 2026 13:42:52 GMT",
+                    "type": "outline",
+                    "flNumberedSubs": "true",
+                    "image": "https://imgs.scripting.com/2026/05/19/reallySimpleNet.png",
+                    "subs": [
+                        {
+                            "text": "Writing. Today's rss.chat  <a href=\"https://demo.rss.chat/\">product</a> is a group writing system, designed for a school department, a team of developers, a family, a magazine or group blog, or just as well, a single author. I don't think it would work well with 1000 users, because it doesn't implement the concept of \"follow.\" And imho it's important that the people are colleagues, family or friends, people invested in real world relationships with each other, so they don't drop a turd in the conversation and just expect to walk away. I've found that dynamic works most of the time. But important point -- all kinds of writing tools can exist. Any social app can to be part of this, all they'd have to do is support inbound and outbound RSS and \"textcasting\". Small pieces loosely joined and every part replaceable. And we do it with the web, we don't try to invent a new web. I will keep beating that drum because it's the difference between using twenty editors or one. As a writer I know that one is the best, with choice among 20 editors, because maybe somedays I feel like writing in a different editor. To make the web a real writing environment, you have to think like a writer. ;-)",
+                            "created": "Tue, 21 Jul 2026 13:43:20 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Reading. This can be as simple as a current-day reader like Feedly or NetNewsWire, or more, using the new <a href=\"https://source.scripting.com/\">features</a> in RSS.chat feeds.",
+                            "created": "Tue, 21 Jul 2026 13:47:35 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "The unknown: We're allocating in our minds (Claude and I) room for a fair number of unforeseen products created by independent software devs in the cracks between reading and writing, and in a larger world (search, navigating through structures, etc. We have really good thread support baked into the protocol. And a <a href=\"https://source.scripting.com/social.opml\">bit of docs</a> about how the pieces fit together.",
+                            "created": "Tue, 21 Jul 2026 13:48:45 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                },
+                {
+                    "text": "I'm thinking in these terms because I'm starting to work on how my reader will work. I have some ideas, not sure when I'll be ready to write about them. And to be clear there will be no requirement that you use our writing tool to use our reader or vice versa. ",
+                    "created": "Tue, 21 Jul 2026 14:02:08 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<i>Every part replaceable. </i>",
+                    "created": "Tue, 21 Jul 2026 14:41:41 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
