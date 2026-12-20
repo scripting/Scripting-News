@@ -1,0 +1,145 @@
+{
+    "created": "2026-04-03T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "03",
+    "path": "2026/04/03",
+    "text": "April 03",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "WordPress could have an active developer community creating writing tools for WordPress users. I also want WordPress to form the foundation of a new social network, one that supports <i>all</i> the writing features of the web. With really nice user interfaces for people to choose from. That's a new ecosystem. It may form around ChatGPT and Claude etc. Or it could start with WordPress. I think I can get this bootstrapped, but I need people to work with. That's the summary of what I'm about at this point in 2026. ",
+            "created": "Fri, 03 Apr 2026 15:45:34 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Feature request for WordPress. If an item doesn't have a title, you can do better than (no title) in the Posts list. Grab the first N chars of the body, or add a tool tip with the same text. I write a lot of \"singular\" posts, ie posts without titles. This is <a href=\"https://imgs.scripting.com/2026/04/03/noTitlePosts.png\">what I see</a> on the Posts page.  ",
+            "created": "Fri, 03 Apr 2026 14:09:13 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Does EmDash have a feed reader built in??",
+            "created": "Fri, 03 Apr 2026 13:44:11 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Suggestion for feed reader devs. Put a <a href=\"https://imgs.scripting.com/2026/04/03/feedInfoPage.png\">Check Now</a> button on the page for a single feed. It shouldn't overburden your system because it's just doing an HTTP read and a little parsing. Not much more work than reloading a page in the browser. The benefit is you can see a current view of the news according to a specific feed without waiting. Makes the web roughly instantaneous for every feed, even ones that don't support rssCloud. <a href=\"https://feedland.com/?feedurl=https%3A%2F%2Fwww.statnews.com%2Ffeed%2F\">FeedLand has</a> such a button. ",
+            "created": "Fri, 03 Apr 2026 13:40:57 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Good morning campers",
+            "created": "Fri, 03 Apr 2026 13:51:48 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Things are changing a lot. Huge flow of ideas, and some catching up to do. Mind bombs in every direction.",
+                    "created": "Fri, 03 Apr 2026 13:51:51 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Last night while watching sports I learned via ChatGPT about MCP. ",
+                    "created": "Fri, 03 Apr 2026 13:52:07 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Here's what it can do and people *are* using it for this",
+                    "created": "Fri, 03 Apr 2026 13:52:20 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "You could turn ChatGPT into an easy editor for WordPress posts.",
+                    "created": "Fri, 03 Apr 2026 13:52:34 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Just as I have developed the habit of getting it to create a handoff.md file when I'm done with a session, I could write something with ChatGPT helping, I don't ever do that myself but i might, if it were easy. and when I'm ready to publish, I'd say \"Please publish this on my daveverse site now.\" I might specify a category or two, or set defaults, it's good at that stuff. I've taught Claude to write code in my style, so I can maintain it (to answer Aral Balkan's <a href=\"https://mastodon.social/@aral@mastodon.ar.al/116339834665877181\">question</a> on Mastodon).",
+                    "created": "Fri, 03 Apr 2026 13:52:46 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Little hierarchies everywhere",
+            "created": "Fri, 03 Apr 2026 13:31:20 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "We create little hierarchies everywhere we go.  ",
+                    "created": "Fri, 03 Apr 2026 13:21:30 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "So many places. I have no room for new ones, yet I have to make room because there are people there I want to work with. Now I have to manage it. ",
+                    "created": "Fri, 03 Apr 2026 13:32:43 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If an alien came to Earth and asked why we don't just create a way for a little hierarchy in one place to appear where ever you want it. ",
+                    "created": "Fri, 03 Apr 2026 13:31:49 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "It's not out of reach, it would take two or three developers with enough imaginative users to get the ball rolling. ",
+                    "created": "Fri, 03 Apr 2026 13:32:55 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Write down the features you'd have to support, concisely and simply, and provide conventions for making those hierarchies accessible through a very simple format, in JSON or XML or anything <a href=\"https://en.wikipedia.org/wiki/Isomorphism\">isomorphic</a>, and then we start building. ",
+                    "created": "Fri, 03 Apr 2026 13:33:17 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And start releasing apps that work together. That's what I want to do. ",
+                    "created": "Fri, 03 Apr 2026 13:33:27 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "WordLand is supposed to be the first such app. But maybe I need to go even simpler for example code. Thinking about it.",
+                    "created": "Fri, 03 Apr 2026 13:33:41 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "The aliens were confused by the inefficent way we were organizing our ideas. ",
+                    "created": "Fri, 03 Apr 2026 13:36:57 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/04/03/aliensObserve.png",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "Can AI bots write maintainable code?",
+            "created": "Fri, 03 Apr 2026 13:14:58 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "This is something we can and should research. ",
+                    "created": "Fri, 03 Apr 2026 13:15:23 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Let's give one of the ai apps a fairly good idea for an app we want to use, and help it -- not by coding, just by answering questions about how it will work, and Iterating over the product until it works like we want it. Sometihng simple, like perhaps a text editor for Mastodon. Something that isn't squished in a tiny little text box, and has icons for bold, underline, links, etc. It could be useful. ",
+                    "created": "Fri, 03 Apr 2026 13:15:32 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Then let's look at the code with an open mind. I think i've given it enough examples of good maintainable code that I could get it to produce maintainable code. ",
+                    "created": "Fri, 03 Apr 2026 13:16:29 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "<i>This was in reply to a <a href=\"https://mastodon.social/@aral@mastodon.ar.al/116339834665877181\">Mastodon post</a> by Aral Balkan. </i>",
+                    "created": "Fri, 03 Apr 2026 13:16:48 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
