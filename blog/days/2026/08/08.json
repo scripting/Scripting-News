@@ -1,0 +1,23 @@
+{
+    "created": "2026-08-08T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "08",
+    "path": "2026/08/08",
+    "text": "August 08",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "I want to connect <b>RSS to AT Proto</b>, both ways, inbound and out. Toward that end, today I <a href=\"https://github.com/scripting/Scripting-News/issues/359\">helped Leaflet</a>, a very nice <a href=\"https://leaflet.pub/\">editor</a> for AT Proto, make their outbound RSS feed better. We should have all our best editors, everywhere, hooked up over popular web standards. And I want my posts to show up not only in Bluesky but also in <a href=\"https://standard.site/\">standard.site</a>. I was able to do that with micro.blog which is the <a href=\"https://daytona.scripting.com/search?q=%22swiss%20army%20knife%22\">swiss army knife</a> of interop in the web of the 2020's. Getting independent developers working with each other is my mission, because first you have to have <a href=\"http://scripting.com/2021/12/16/153331.html?title=myProductIsInterop\">interop</a> between the people before you can get interop between the apps.",
+            "created": "Sat, 08 Aug 2026 21:56:40 GMT",
+            "type": "outline",
+            "image": "http://scripting.com/images/2021/03/30/grannySmithApple.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's the <a href=\"https://pdsls.dev/at://did:plc:oety7qbfx7x6exn2ytrwikmr/site.standard.document/3mslhd5zxkg22\">sign of success</a>. (<a href=\"https://imgs.scripting.com/2026/08/08/atprotoScreenshot.png\">screen shot</a>.) I wrote a <a href=\"https://demo.rss.chat/?id=395\">post on demo.rss.chat</a> was automatically cross-posted to Bluesky via micro.blog. Because the post has a title, it was routed to <a href=\"https://standard.site/\">standard.site</a>. What does that mean? I still don't really understand, when I do I will explain it here. But part of the answer is that we now have a <a href=\"https://pdsls.dev/at://did:plc:oety7qbfx7x6exn2ytrwikmr/site.standard.document/3mslhd5zxkg22\">data structure</a> in <i>atmosphere</i> that <a href=\"https://imgs.scripting.com/2026/08/08/atprotoScreenshot.png\">looks like</a> an RSS item with different names for things. Are there feed readers in AT-Proto-Land? If so, can we ping one of them to say hey there's a new post in the standard.site world, so please show it to subscribers? And I keep wondering, why not just make all of Bluesky capable of handling the features standard.site calls for. Twenty years is too long to have such a limited view of what text is. See \"textcasting\" for more dogma. ",
+            "created": "Sat, 08 Aug 2026 22:04:55 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        }
+    ]
+}
