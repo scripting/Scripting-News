@@ -1,0 +1,44 @@
+{
+    "text": "My year with Claude Code",
+    "created": "Wed, 02 Sep 2026 21:21:10 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "<i>Everyone is introducing themselves on the Berkman community mail list, at the beginning of the fall semester, and here's the story I am telling.</i>",
+            "created": "Wed, 02 Sep 2026 21:21:27 GMT",
+            "image": "https://imgs.scripting.com/2025/12/23/veritas.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "Good morning. My name is Dave Winer. I was at Berkman in 2003-04, worked on blogging, podcasting, RSS, political blogging and the connection to journalism. We had a couple of Bloggercons at Harvard, had a wonderful time, miss it terribly, wish we could have it back. ",
+            "created": "Wed, 02 Sep 2026 21:25:32 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I've spent the whole of this year working in Claude Code on a couple of programming projects, one which which I had been struggling with for a couple of years, coming up with a user interface for a Twitter-like system that runs on the web for real, without any of the limits that the silos have (that help them enforce the boundaries of the silo). Just using HTML, Markdown, RSS, WebSockets. Turns out you can make a pretty nice system, but the going is slow because it's just me and Claude, on the other hand, what a huge difference in territory we can cover. This is the kind of stuff that's never covered in the reporting, even when there are massive changes happening in how software is developed, people don't seem to be studying it. I'm sharing all I learn as I learn it on my blog -- at <a href=\"http://scripting.com/\">scripting.com</a>.",
+            "created": "Wed, 02 Sep 2026 21:27:22 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Also attempting a massive coding job at the same time, getting UserLand Frontier to run on current OSes. It's my life's work, but it was very much in danger of being lost, along with all the software I did before the web. Now we're close to getting it to run in a stable mode, here the challenge has been to teach Claude how a new type of software works, it keeps trying to snap back to systems that are already out there and widely deployed. It doesn't do \"pioneering\" at all, it needs a human to guide it. And the human guide has to be a developer with a lot of experience. ",
+            "created": "Wed, 02 Sep 2026 21:27:51 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "What I desperately want to do is bootstrap a network of people who work at the level I'm working, and write about it. Taking ideas that are well-explored in software in the pre-AI period, and seeing what we can do that we couldn't before.",
+            "created": "Wed, 02 Sep 2026 21:29:42 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "The models have been getting increasingly better, you can really feel the difference. ",
+            "created": "Wed, 02 Sep 2026 21:29:15 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Next year promises to be better, if only via the improvements that will be made by the platform vendors, but it's likely that good app developers will be able to move the leading edge forward much more quickly and users should feel this, if all goes well, real soon now.",
+            "created": "Wed, 02 Sep 2026 21:30:00 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
