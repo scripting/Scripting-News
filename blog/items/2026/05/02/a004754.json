@@ -1,0 +1,152 @@
+{
+    "text": "Open proposal to A8C teams-of-two",
+    "created": "Sun, 03 May 2026 00:47:54 GMT",
+    "type": "outline",
+    "subs": [
+        {
+            "text": "I've heard that Automattic is running a special deal where developers inside the company can take a month off to do their own project to make WordPress better for users. ",
+            "created": "Sat, 02 May 2026 13:55:10 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I would like to propose that in the spirit of interop and the web that we work together on a project. I have a specific one in mind. ",
+            "created": "Sat, 02 May 2026 14:41:53 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>Background</b>",
+            "created": "Sat, 02 May 2026 13:56:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "My product, \"FeedLand\" can make single page websites with news from a specific group of feeds. They're easy to set up, all you have to do is subscribe to the feeds, map them to a category, and then set up the shell, and FeedLand takes care of the rest. You probably want to assign a domain too. ;-)",
+            "created": "Sat, 02 May 2026 13:56:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>My WordPress news site</b>",
+            "created": "Sat, 02 May 2026 14:07:25 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Here's such a single-page site, for WordPress news. ",
+            "created": "Sat, 02 May 2026 13:57:20 GMT",
+            "subs": [
+                {
+                    "text": "<a href=\"https://wp.feedland.org/\">https://wp.feedland.org/</a>",
+                    "created": "Sat, 02 May 2026 13:57:32 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "And here's the OPML subscription list,",
+            "created": "Sat, 02 May 2026 14:08:04 GMT",
+            "subs": [
+                {
+                    "text": "<a href=\"https://feedland.social/opml?screenname=davewiner&catname=wordpress\">https://feedland.social/opml?screenname=davewiner&catname=wordpress</a>",
+                    "created": "Sat, 02 May 2026 14:08:12 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "The OPML is automatically updated every time a feed is added or removed. This is what we call \"dynamic OPML.\" You can import it to any feed reader, and re-import it to reflect changes.",
+            "created": "Sat, 02 May 2026 13:58:03 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This is also a nice thing to automate, so users don't have to repeat the import manually, there's no reason the software can't do it. If you make a feed reader or podcast client you could let users subscribe to OPML feeds. That would imho break open the podcast client market in a very good way.",
+            "created": "Sat, 02 May 2026 14:30:13 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "BTW, feedland.social is a server I use for development at this time. No one else can create an account there. Use feedland.com if you want to try out the product. ",
+            "created": "Sat, 02 May 2026 14:39:43 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>I want more feeds</b>",
+            "created": "Sat, 02 May 2026 14:10:10 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I know there are more feeds about WordPress out there. I want to get them added to \"wp.feedland.org\", so we're presenting more comprehensive news about WordPress. I can't imagine anything that would be more useful to WordPress users. ",
+            "created": "Sat, 02 May 2026 13:57:33 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "There's so much happening, and honestly a lot of confusion too, and we know in the near future there will be a lot of new products shipped by the teams-of-two. Think of all the news that will generate!",
+            "created": "Sat, 02 May 2026 14:16:15 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>It's recursive!</b>",
+            "created": "Sat, 02 May 2026 14:16:31 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "This project would be immediatlely useful for following the project itself. ",
+            "created": "Sat, 02 May 2026 14:01:54 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "I remember from the early days when blogging booted up that these were the most valued experiments. I did a site that reflected changes in all blogs we monitored called <a href=\"https://web.archive.org/web/20000303173908/http://weblogs.com/\">weblogs.com</a>, and it instantly became the backbone of the blogger's web. And that was followed by RSS that did it on the item level, not the site level and brought in all the big news orgs because it fit their format better.",
+            "created": "Sat, 02 May 2026 14:17:09 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "All good software projects are recursive and this one is no exception. ;-)",
+            "created": "Sat, 02 May 2026 14:16:36 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>Let's grow the list together</b>",
+            "created": "Sat, 02 May 2026 14:02:54 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Import my OPML feed to your favorite feed reader and use it yourself to get an idea of what kind of info we're getting. Or just follow my site, and send me an email when you see one that should be in the list. I'll start a thread on GitHub where you can do this. ",
+            "created": "Sat, 02 May 2026 14:03:12 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "We can grow this very quickly, imho -- once people hear that there's a great distribution system for news about all of WordPress, they'll get on board and start new blogs to share what we learned.",
+            "created": "Sat, 02 May 2026 14:04:03 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>Challenge</b>",
+            "created": "Sat, 02 May 2026 14:11:42 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "Let's make information and ideas flow around the WordPress community much better than it does now.",
+            "created": "Sat, 02 May 2026 14:13:21 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "For a company that makes a great idea-sharing network, you guys use a lot of other people's products where your product would work even better imho. ",
+            "created": "Sat, 02 May 2026 14:11:45 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "And let's start working together, don't let corporate boundaries get in the way of good ideas helping make WordPress more useful and competitive.",
+            "created": "Sat, 02 May 2026 14:31:15 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "<b>Comments, links?</b>",
+            "created": "Sat, 02 May 2026 14:32:00 GMT",
+            "flInCalendar": true
+        },
+        {
+            "text": "If you have a link WordPress news site that you feel should be included, or a comment or suggestion re this proposal, or an idea you think I could help with, please post it <a href=\"https://github.com/scripting/feedlandSupport/issues/252\">here</a> .",
+            "created": "Sat, 02 May 2026 14:32:03 GMT",
+            "flInCalendar": true
+        }
+    ],
+    "flInCalendar": true
+}
