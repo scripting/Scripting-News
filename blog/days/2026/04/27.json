@@ -1,0 +1,50 @@
+{
+    "created": "2026-04-27T04:00:00.000Z",
+    "flInCalendar": true,
+    "name": "27",
+    "path": "2026/04/27",
+    "text": "April 27",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "Busy day working on new RSS-based project. Still diggin! ",
+            "created": "Mon, 27 Apr 2026 20:06:26 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "What makes the web?",
+            "created": "Tue, 28 Apr 2026 01:04:14 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I’ve been trying to come up with a simple test that lets you know whether some software is on the web or if it just can be made to appear in a web browser. So here we go.",
+                    "created": "Tue, 28 Apr 2026 01:03:46 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "If you can hook up a piece of the app to the a piece of another app then it’s on the web. ",
+                    "created": "Tue, 28 Apr 2026 01:04:09 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "This comes from the basic feature of linking, which is the unique feature of the web. ",
+                    "created": "Tue, 28 Apr 2026 01:05:11 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Every other feature that makes the web the web in my experience allows two things to be part of each other.",
+                    "created": "Tue, 28 Apr 2026 01:05:21 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Comment <a href=\"https://mastodon.social/@davew/116479335885459729\">here</a>. ",
+                    "created": "Tue, 28 Apr 2026 01:07:13 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
