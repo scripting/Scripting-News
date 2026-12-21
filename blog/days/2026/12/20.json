@@ -1,0 +1,86 @@
+{
+    "created": "2026-12-20T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "20",
+    "path": "2026/12/20",
+    "text": "December 20",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://feedland.org/\">feedland.org</a> is back. Here are <a href=\"https://github.com/scripting/feedland2/issues/11\">some notes</a> on what's going on. ",
+            "created": "Sun, 20 Dec 2026 16:55:41 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "I want to get <a href=\"https://demo.bonbonweb.org/\">back to BonBon</a> so badly. Then I want to move my Scripting News blog into that space. The land of Markdown also has RSS 2.0 feeds, in both directions. You can built it into HMTL systems that way, and if they include <a href=\"https://source.scripting.com/#1774630285000\">source:markdown</a> elements, the bridge between webs will be welcoming and web-like. I've been writing about a social web that runs only on standards of the web, Markdown, RSS 2.0, OPML, WebSockets. No need to reinvent the web, it's there and works and <i>no one owns it. </i>It's a far better alternative to all the other ways of doing it that have been proposed. ",
+            "created": "Sun, 20 Dec 2026 18:14:55 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/11/06/bonbon.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "In the last week, working with Claude Code, we did a review of all the servers I'm running, all on Digital Ocean. We found that several had been compromised, and we moved all the apps on those servers to new servers, not from the source on the servers, but from the originals. At first I had to do all the manual work, because I didn't have a Claude Code project that was responsible for the overall server structure for my web presence. The work was very stressful, required absolute precision, and is the furthest thing from the kind of work I love to do, creating new user experiences. Creating the new helper app, which I call PagePark-Claude, was the biggest part of this project, creating a project that I could delegate to. Now I can ask questions about any or all of my apps, and not have to go to any servers or run any scripts. I just ask Claude. A vast improvement over the pre-Claude days. When I say I can't switch off Claude, this is why. If I hadn't had Claude at least somewhat up the curve on what's going on here, I would have given up. Maybe moved the more recent apps to a new server arrangement. Glad I didn't have to do that. And while I was doing that awful work I had to contend with the fact that my only way of updating users was to post to a site that is being slimed by a supposedly reliable tech company, Google. It really does hurt my pride in this work, to know that the public is being told it's insufficient. I remind myself despite their intent, it actually reflects badly on them, not me.",
+            "created": "Sun, 20 Dec 2026 15:21:39 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "We’d better start organizing understanding for what AIs actually are. Most of the people talking about them have no clue. They’re describing what was in 30 year old science fiction movies, old Star Trek episodes. It’s like a cultural hallucination. Some of what the authors saw are turning out, but not the actual experience of working with these creatures.  ",
+            "created": "Sun, 20 Dec 2026 18:29:30 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "<a href=\"https://www.manton.org/2026/12/19/dave-winer-asks-why-the.html\">Manton responded</a> to my post from <a href=\"http://scripting.com/2026/12/19.html#a231850\">yesterday</a>. ",
+            "created": "Sun, 20 Dec 2026 15:27:49 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "No one owns facts",
+            "created": "Sun, 20 Dec 2026 15:08:54 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "I read this typical <a href=\"https://x.com/halvarflake/status/2134228476383133908\">post</a> claiming that \"Let's be very blunt: Frontier labs bootstrapped the first useful LLMs by stealing/violating everybody's copyright, and appropriating the sum of human knowledge.\"",
+                    "created": "Sun, 20 Dec 2026 15:08:57 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "My brief <a href=\"https://x.com/davewiner/status/2134300479408443565\">response</a>, lightly edited, follows.",
+                    "created": "Sun, 20 Dec 2026 15:09:34 GMT",
+                    "subs": [
+                        {
+                            "text": "Being blunt right back at you...",
+                            "created": "Sun, 20 Dec 2026 15:11:34 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Some of human knowledge isn't copyrighted, and some of us want to contribute the to corpus of human knowledge. You don't get to speak for all of us.",
+                            "created": "Sun, 20 Dec 2026 15:10:39 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "If you're writing a news story or an academic paper, you don't own the knowledge in the writing, you may have a copyright on the expression of the facts. And yet the AIs appear not to use the expression, or even quote it, they just want the information, and they'll consider all sources and usually get it right, much better than journalism and Wikipedia. and they do link to their sources, which is appreciated, and that's a lot imho.",
+                            "created": "Sun, 20 Dec 2026 15:10:55 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Knowledge in itself is important, and giving everyone access to knowledge is also important. We've never had such a complete view of the world as the one that AI gives us. Now that may not last, probably as humans control what the AIs do, imho a much greater concern than the AIs taking over the world. More likely is the humans who control the AIs will control us. ",
+                            "created": "Sun, 20 Dec 2026 15:12:49 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "It would be nice if we could get together and instead of inflaming people with exaggerations, we figured out if people's property rights actually were violated and in what ways.",
+                            "created": "Sun, 20 Dec 2026 15:14:11 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
