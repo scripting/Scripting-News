@@ -1,0 +1,6 @@
+{
+    "text": "A feedland.com user <a href=\"https://github.com/scripting/feedland2/issues/11#issuecomment-7910793264\">asks</a> if it will be restored as <a href=\"https://feedland.org/\">feedland.org</a> has. The answer is yes. It'll be back soon, not sure exactly when. Initially, we took both servers offline when we found a security problem. We also took this opportunity to upgrade feedland.org to the latest version of the software, changed the database from MySQL to SQLite and restored the accounts, subscription lists, and prefs, so you can sign on with your previous account, and there should be nothing to import. Pick up more or less exactly where you left off. We're also starting a new source distribution system, all from one repo, and that now includes the client software, feedlandHome. ",
+    "created": "Mon, 21 Dec 2026 14:43:57 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
