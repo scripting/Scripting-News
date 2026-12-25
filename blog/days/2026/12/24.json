@@ -1,0 +1,130 @@
+{
+    "created": "2026-12-24T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "24",
+    "path": "2026/12/24",
+    "text": "December 24",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "It's around this time of year that I consider if there's a <a href=\"https://daytona.scripting.com/search?q=boty\">BOTY</a> this year, and to write a piece explaining why I think one site deserves the honor. I have an idea. It's probably not going to be literally a blog, though I'm sure they use blog software to write it. (They do, WordPress.) I don't know who the people are who do the work there, so It's not \"the unedited voice of a person.\" But it still, without naming it, reflects the values of blogging and happens to be on a topic I find very interesting, and it's not sports related. (Sports blogs are circumspect these days because of the pervasiveness of gambling.) But it's not time yet to write the piece, I want to consider other possibilities. ",
+            "created": "Thu, 24 Dec 2026 16:36:30 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2026/12/01/bigsanta.png",
+            "flInCalendar": true
+        },
+        {
+            "text": "We rushed to start the FeedLand 2 release process because we need to close a security hole in the app, and rather than restore feedland.org to the old version, I decided let's be brave, and restart it with the new one. That way we could develop a pattern for releasing features and fixes with a sizeable enough community to provide real feedback and hopefully some kudos. I figured we could do it because Claude is writing the code now, and in that area it is amazingly dependable. When I'm writing the code I know I'm going to start with bugs, fix them and then move on. But that doesn't happen now. ",
+            "created": "Thu, 24 Dec 2026 17:27:09 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "People are adding AT Proto support to their RSS feed reader apps. Imho it <a href=\"https://bsky.app/profile/scripting.com/post/3n5gj6kgvok2u\">should</a> be the other way around. Bluesky fills out their outbound RSS support, easily done and no extra work for feed readers, and a sign of respect for the web that was there when they started up. The web is all about interop.",
+            "created": "Thu, 24 Dec 2026 16:35:02 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Rudy Kiesler with Lester Maddox",
+            "created": "Thu, 24 Dec 2026 22:42:34 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "My brother sent me a picture taken in the 60s of my grandfather Rudy Kiesler and <a href=\"https://en.wikipedia.org/wiki/Lester_Maddox\">Lester Maddox</a>, I believe in Waycross, Georgia where he was opening a new garment factory. ",
+                    "created": "Thu, 24 Dec 2026 22:42:47 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "He has a good smile, and you'd think he needed a haircut but hair was cut longer back then. You know, The Beatles. Pretty sure I was there, possibly in the audience. I was his first grandchild, so was spoiled this way. We stayed at the Holiday Inn in Waycross and I remember they had a pool and I happily spent a lot of time in it. ",
+                    "created": "Thu, 24 Dec 2026 22:48:28 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "My grandmother Lucie Kiesler was there too. The most remarkable thing about the trip was we flew there on Eastern Airlines, and it was amazing, I remember that feeling. Kind of like getting my first color Macintosh, but way better actually. And when we returned home I was a hero in my class, the first kid to fly on an airplane. I could say that shows you how old I am, or better, how fast technology moved. Commercial flight was not an everyday or everybody experience in the 60s.",
+                    "created": "Thu, 24 Dec 2026 22:52:44 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "My grandfather, Rudy Kiesler (left) and Lester Maddox.",
+                    "created": "Thu, 24 Dec 2026 22:50:27 GMT",
+                    "inlineImage": "https://imgs.scripting.com/2026/12/24/rudyKieslerLesterMaddox.png",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Bonus factoid: On <a href=\"https://en.wikipedia.org/wiki/Arno_Schmidt\">Wikipedia</a> it is said: \"Lucie had emigrated to the US in 1939, together with her husband Rudy Kiesler, a Jewish German communist.\" Now here's the funny part. My grandfather was not a communist as far as I knew. He did vote straight Democrat, and was a National League baseball fan (Dodgers then Mets), but he was more like Archie Bunker than a communist? I would love to hear the story behind that. ;-)",
+                    "created": "Thu, 24 Dec 2026 22:54:40 GMT",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        },
+        {
+            "text": "A holiday message for 2026",
+            "created": "Thu, 24 Dec 2026 15:45:26 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Happy holidays everybody. ",
+                    "created": "Thu, 24 Dec 2026 15:33:37 GMT",
+                    "type": "outline",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Some rambling observations about family and friends, the Knicks and programming, and self-acceptance on the road to fulfillment and happiness. ",
+                    "created": "Thu, 24 Dec 2026 15:53:35 GMT",
+                    "flBulletedSubs": "true",
+                    "subs": [
+                        {
+                            "text": "Remember no one is exactly who you believe they are. And vice versa.  If people love you they probably aren't trying to hurt you, even if they do. And if they are doing that, step back, and try to remember that their judgement isn't the true you, it's just their story of who you are. ",
+                            "created": "Thu, 24 Dec 2026 15:45:41 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Get rid of the idea that you're inferior or superior to anyone. People aren't greater than or less than that way. ",
+                            "created": "Thu, 24 Dec 2026 15:46:19 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "If you're a Knicks fan, as I am, remember that the players are in a completely different space that neither of us can imagine. They have friends and family who aren't professional basketball players, and don't understand how much it's a head sport. Only their coaches and team mates really get it.",
+                            "created": "Thu, 24 Dec 2026 15:46:33 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Now when people see a Knick player they think he's something that he's not, a champion. That was last year. ",
+                            "created": "Thu, 24 Dec 2026 15:47:29 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "I remember a time, when I was a little older than they are now, when I felt like I couldn't do sometihng unless a quorum of my friends supported it. That must be something like what they're experiencing. I know I'm rambling. But the big win streak at the end of the last season had <i>something</i> to do with their skills as athletes, but that wasn't most of what was at work. It was their trust in themselves and their mates to form a cohesive and very rare thing called champion. They still have the same skills a year later, presumably, but you can't wish the psychic stuff of being a champion into existence. It either happens or it doesn't. ",
+                            "created": "Thu, 24 Dec 2026 15:48:00 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "I've had something like that experience in my life, no one in the world other than a fellow software developer has the slightest idea what I do, even people who are very close. They can't know me unless they know how that works. I can't separate my creative work from who I am. Think about the same idea for Jalen Brunson or any of last year's Knicks. My friends saw what I do as sitting in front of the computer for hours and hours at a time. And then getting up and talking nonsense, even though I was trying hard to make my story understandable. Never got through on that level to anyone who wasn't a developer. ",
+                            "created": "Thu, 24 Dec 2026 15:48:56 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Rambling on, maybe it's a good time to teach students what it means to be a software developer, how you approach problems, and think about what the next step is. We're decades into this now, so there is a skill to be taught there. It's relevant because one of the basic functions of AI is enabling non-programmers to develop functional software people can use. Knowing how to do that now could be a big career-lifteer, possibly.",
+                            "created": "Thu, 24 Dec 2026 15:50:08 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "Anyway -- believe in yourself, build trust with yourself, look for situations where they let you be yourself. Look for people who love you for who you are, without trying to turn you into something you're not.",
+                            "created": "Thu, 24 Dec 2026 15:51:30 GMT",
+                            "flInCalendar": true
+                        },
+                        {
+                            "text": "And if you celebrate Christmas, I hope you have a very happy one, and eat lots of delicious food and watch great sports on TV, and think good thoughts about the year about to be gone and the new one coming into view. ",
+                            "created": "Thu, 24 Dec 2026 15:52:07 GMT",
+                            "flInCalendar": true
+                        }
+                    ],
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}
