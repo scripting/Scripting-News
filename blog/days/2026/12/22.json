@@ -1,0 +1,68 @@
+{
+    "created": "2026-12-22T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "22",
+    "path": "2026/12/22",
+    "text": "December 22",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "<a href=\"https://feedland.net/rss.xml\">New feed</a> for FeedLand updates. We figured it should have a really nice feed, given what it does. ",
+            "created": "Tue, 22 Dec 2026 22:03:20 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "New FeedLand feature, already testing it on feedland.org. When FeedLand exports a subscription list, it also includes any reading lists you might be subscribed to. Example: my <a href=\"https://feedland.org/opml?screenname=dave\">subs list</a> from feedland.org. The reading lists are at the end, each represented by an <a href=\"https://opml.org/spec2.opml#1629042832000\">include</a> node. A feed reader that understands <a href=\"https://daytona.scripting.com/search?q=%22reading%20list%22\">reading lists</a> (or dynamic OPML, same thing) can just subscribe to the lists. If it doesn't it can import the list and subscribe to each feed. This is part of wanting to move the land of feeds forward, not just establish FeedLand as a product developers are aware of and look at. BTW, we're going to use feedland.org as our test model. ",
+            "created": "Tue, 22 Dec 2026 16:18:21 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "A am now able to work on two of my apps at the same time. I have a recurring error in the server app that builds my blog from my outline, it looks like from my end the server is crashing, so I switch to PagePark Claude which is responsible for random apps I haven't worked on yet in Claude, and tell it what happened, then return to FeedLand, in a few minutes time. It looked into it, found the issue, but will wait to build it until I am fully focused on it. This has been a big improvement to how it used to work.",
+            "created": "Tue, 22 Dec 2026 16:09:58 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Happy holidays everybody!",
+            "created": "Tue, 22 Dec 2026 16:04:25 GMT",
+            "type": "outline",
+            "subs": [
+                {
+                    "text": "Whatever awaits us in 2027, let's enjoy the remainder of 2026. ",
+                    "created": "Tue, 22 Dec 2026 16:04:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "AI is still our friend, but everything is crazy, and we still are living the life here in the USA somehow and I can't explain, but what the heck, hope you're all doing wellllll! ;-)",
+                    "created": "Tue, 22 Dec 2026 16:06:28 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And please to the young Dems just elected to Congress, kick the asses of the old school Dems who are too scared to actually do anything to make the US great again.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "You know it's funny, when a mid-level manager at Apple says they're not trying to crush you, they are trying crushing you.",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And as HL Mencken is supposed to have said -- when they say it ain't about the money, it's about the money. :-)",
+                    "created": "Tue, 22 Dec 2026 16:05:12 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "And when you hear someone wants to Make America Great Again what they really mean is they're trying to snow you while they take all our money and retire to the West Indies or Moscow, never to be heard from again.",
+                    "created": "Tue, 22 Dec 2026 16:05:40 GMT",
+                    "flInCalendar": true
+                },
+                {
+                    "text": "Happy Holidays dear friends! ;-)",
+                    "flInCalendar": true
+                }
+            ],
+            "flInCalendar": true
+        }
+    ]
+}

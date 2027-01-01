@@ -1,0 +1,29 @@
+{
+    "created": "2026-12-21T05:00:00.000Z",
+    "flInCalendar": true,
+    "name": "21",
+    "path": "2026/12/21",
+    "text": "December 21",
+    "type": "calendarDay",
+    "subs": [
+        {
+            "text": "We just archived the <a href=\"https://github.com/scripting/Scripting-News/tree/master/blog/earlyScriptingNews/davenet\">full DaveNet</a> on GitHub.  ",
+            "created": "Mon, 21 Dec 2026 19:10:36 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "A feedland.com user <a href=\"https://github.com/scripting/feedland2/issues/11#issuecomment-7910793264\">asks</a> if it will be restored as <a href=\"https://feedland.org/\">feedland.org</a> has. The answer is yes. It'll be back soon, not sure exactly when. Initially, we took both servers offline when we found a security problem. We also took this opportunity to upgrade feedland.org to the latest version of the software, changed the database from MySQL to SQLite and restored the accounts, subscription lists, and prefs, so you can sign on with your previous account, and there should be nothing to import. Pick up more or less exactly where you left off. We're also starting a new source distribution system, all from one repo, and that now includes the client software, feedlandHome. ",
+            "created": "Mon, 21 Dec 2026 14:43:57 GMT",
+            "type": "outline",
+            "flInCalendar": true
+        },
+        {
+            "text": "Also note that FeedLand's open source license is changing from LGPL to MIT, bringing it in line with all my other open source projects. I didn't see any reason this code should be licensed under different terms from everything else I've published. To be clear, I'm not only doing a product here but am trying to reboot active development around RSS 2.0. There still is a lot of room to build more powerful networks out of RSS 2.0, specifically the ability to subscribe to a subscription list, a feature that FeedLand implements in both directions. Everyone, starting with podcast clients, should implement this. I should have kept pushing RSS forward, but there were easier ways that didn't confront the flameage that followed RSS everywhere. I never should have given into that. Now I think we've learned how to work around the problems. And, especially with the advent of AI coding systems, it's not clear that there is a whole lot of value to source code any longer, and actually that's okay with me. My main interest continues to be around the <i>uses</i> of the tech more than the tech itself. ",
+            "created": "Mon, 21 Dec 2026 14:51:47 GMT",
+            "type": "outline",
+            "image": "https://imgs.scripting.com/2025/12/09/loveRSS.png",
+            "flInCalendar": true
+        }
+    ]
+}

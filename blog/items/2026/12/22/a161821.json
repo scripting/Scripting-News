@@ -1,0 +1,6 @@
+{
+    "text": "New FeedLand feature, already testing it on feedland.org. When FeedLand exports a subscription list, it also includes any reading lists you might be subscribed to. Example: my <a href=\"https://feedland.org/opml?screenname=dave\">subs list</a> from feedland.org. The reading lists are at the end, each represented by an <a href=\"https://opml.org/spec2.opml#1629042832000\">include</a> node. A feed reader that understands <a href=\"https://daytona.scripting.com/search?q=%22reading%20list%22\">reading lists</a> (or dynamic OPML, same thing) can just subscribe to the lists. If it doesn't it can import the list and subscribe to each feed. This is part of wanting to move the land of feeds forward, not just establish FeedLand as a product developers are aware of and look at. BTW, we're going to use feedland.org as our test model. ",
+    "created": "Tue, 22 Dec 2026 16:18:21 GMT",
+    "type": "outline",
+    "flInCalendar": true
+}
